@@ -1,0 +1,877 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:agro="https://example.org/agrologic-ai#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#prevention_c5dd84b8d2c56e714dfa178a25354008a98b6994f3f1032e4b73fbc2fc403515">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Prevention"/>
+    <rdfs:label xml:lang="en">Protect nursery seedlings with insect-proof netting</rdfs:label>
+    <agro:identifier>c5dd84b8d2c56e714dfa178a25354008a98b6994f3f1032e4b73fbc2fc403515</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#disease_chilli_powdery_mildew">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Disease"/>
+    <rdfs:label xml:lang="en">Powdery Mildew</rdfs:label>
+    <agro:identifier>chilli_powdery_mildew</agro:identifier>
+    <agro:affectsCrop rdf:resource="https://example.org/agrologic-ai#crop_chilli"/>
+    <agro:hasPathogenType rdf:resource="https://example.org/agrologic-ai#pathogentype_fungal"/>
+    <agro:hasSymptom rdf:resource="https://example.org/agrologic-ai#symptom_white_powdery_growth"/>
+    <agro:hasSymptom rdf:resource="https://example.org/agrologic-ai#symptom_yellow_leaf_patches"/>
+    <agro:hasSymptom rdf:resource="https://example.org/agrologic-ai#symptom_brown_leaf_patches"/>
+    <agro:hasSymptom rdf:resource="https://example.org/agrologic-ai#symptom_premature_leaf_drop"/>
+    <agro:hasTreatment rdf:resource="https://example.org/agrologic-ai#treatment_20c811eec8ab53b1c25f18e0479935d07b4f684d246220db49c988eb30c2e7bd"/>
+    <agro:hasTreatment rdf:resource="https://example.org/agrologic-ai#treatment_65f07fb40e2295637041d8a49d2d7d6536f5c39821d0d86375e18029c11bb920"/>
+    <agro:hasPrevention rdf:resource="https://example.org/agrologic-ai#prevention_64c5294fab5c1edb72014b494ff6ae95ff56a42041414dcb4f0a6c2fe85d9047"/>
+    <agro:hasPrevention rdf:resource="https://example.org/agrologic-ai#prevention_1db938c8d690e6b6275358696c661b6f01ae71d781fdabe279949737ab0172c8"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#disease_potato_late_blight">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Disease"/>
+    <rdfs:label xml:lang="en">Late Blight</rdfs:label>
+    <agro:identifier>potato_late_blight</agro:identifier>
+    <agro:affectsCrop rdf:resource="https://example.org/agrologic-ai#crop_potato"/>
+    <agro:hasPathogenType rdf:resource="https://example.org/agrologic-ai#pathogentype_oomycete"/>
+    <agro:hasSymptom rdf:resource="https://example.org/agrologic-ai#symptom_water_soaked_leaf_spots"/>
+    <agro:hasSymptom rdf:resource="https://example.org/agrologic-ai#symptom_dark_leaf_lesions"/>
+    <agro:hasSymptom rdf:resource="https://example.org/agrologic-ai#symptom_white_leaf_underside_growth"/>
+    <agro:hasSymptom rdf:resource="https://example.org/agrologic-ai#symptom_brown_tuber_rot"/>
+    <agro:hasTreatment rdf:resource="https://example.org/agrologic-ai#treatment_f51be723216896170a69da22d560fae91e70348a429160583ccbc5f411ba701d"/>
+    <agro:hasTreatment rdf:resource="https://example.org/agrologic-ai#treatment_cb3737c876f6e8bf469d9cb3ef436b2d234cd657005fff181839dc720bdc0a23"/>
+    <agro:hasPrevention rdf:resource="https://example.org/agrologic-ai#prevention_b91a78280b6c84c876b9495e843e1b61d6c82b92c42e59e6aba13014a0223c9c"/>
+    <agro:hasPrevention rdf:resource="https://example.org/agrologic-ai#prevention_3a41d5936d8af04e36aad982c39590fcbe07757c4c3df598eebccdfd3d1c0283"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#symptom_permanent_wilting">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Symptom"/>
+    <rdfs:label xml:lang="en">Permanent Wilting</rdfs:label>
+    <agro:identifier>permanent_wilting</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#disease_rice_blast">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Disease"/>
+    <rdfs:label xml:lang="en">Rice Blast</rdfs:label>
+    <agro:identifier>rice_blast</agro:identifier>
+    <agro:affectsCrop rdf:resource="https://example.org/agrologic-ai#crop_rice"/>
+    <agro:hasPathogenType rdf:resource="https://example.org/agrologic-ai#pathogentype_fungal"/>
+    <agro:hasSymptom rdf:resource="https://example.org/agrologic-ai#symptom_spindle_shaped_lesions"/>
+    <agro:hasSymptom rdf:resource="https://example.org/agrologic-ai#symptom_grey_lesion_centres"/>
+    <agro:hasSymptom rdf:resource="https://example.org/agrologic-ai#symptom_brown_lesion_margins"/>
+    <agro:hasSymptom rdf:resource="https://example.org/agrologic-ai#symptom_neck_rot"/>
+    <agro:hasTreatment rdf:resource="https://example.org/agrologic-ai#treatment_1e901adc5b556ec787e0c1e4cf535d14b4931f04ac3b4c5eaf3913ac436d5c3e"/>
+    <agro:hasTreatment rdf:resource="https://example.org/agrologic-ai#treatment_f695113f7ceb616da85a49dd19a4e0537668e2a61efefac87049ee2d96ff7b11"/>
+    <agro:hasPrevention rdf:resource="https://example.org/agrologic-ai#prevention_f8bc6e1907c56c8e204a74b273189eae1ce05f3746874fe8b6a47e71582fc115"/>
+    <agro:hasPrevention rdf:resource="https://example.org/agrologic-ai#prevention_e873ff58b0f61d3279be7ce167e707785e10c159b69d5fa31ca6461fc0a7aef5"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#symptom_leaf_tip_drying">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Symptom"/>
+    <rdfs:label xml:lang="en">Leaf Tip Drying</rdfs:label>
+    <agro:identifier>leaf_tip_drying</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#crop_tomato">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Crop"/>
+    <rdfs:label xml:lang="en">Tomato</rdfs:label>
+    <agro:identifier>tomato</agro:identifier>
+    <agro:scientificName>Solanum lycopersicum</agro:scientificName>
+    <agro:cropCategory>vegetable</agro:cropCategory>
+    <agro:affectedBy rdf:resource="https://example.org/agrologic-ai#disease_tomato_early_blight"/>
+    <agro:affectedBy rdf:resource="https://example.org/agrologic-ai#disease_tomato_late_blight"/>
+    <agro:affectedBy rdf:resource="https://example.org/agrologic-ai#disease_tomato_bacterial_wilt"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#treatment_986e05c33ee34383d29b4d2960b920ba65718473a0d6f0b3d5ae752970a5e866">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Treatment"/>
+    <rdfs:label xml:lang="en">Remove infected plants following local agricultural guidance</rdfs:label>
+    <agro:identifier>986e05c33ee34383d29b4d2960b920ba65718473a0d6f0b3d5ae752970a5e866</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#disease_tomato_late_blight">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Disease"/>
+    <rdfs:label xml:lang="en">Late Blight</rdfs:label>
+    <agro:identifier>tomato_late_blight</agro:identifier>
+    <agro:affectsCrop rdf:resource="https://example.org/agrologic-ai#crop_tomato"/>
+    <agro:hasPathogenType rdf:resource="https://example.org/agrologic-ai#pathogentype_oomycete"/>
+    <agro:hasSymptom rdf:resource="https://example.org/agrologic-ai#symptom_water_soaked_leaf_spots"/>
+    <agro:hasSymptom rdf:resource="https://example.org/agrologic-ai#symptom_dark_leaf_lesions"/>
+    <agro:hasSymptom rdf:resource="https://example.org/agrologic-ai#symptom_white_leaf_underside_growth"/>
+    <agro:hasSymptom rdf:resource="https://example.org/agrologic-ai#symptom_brown_fruit_lesions"/>
+    <agro:hasTreatment rdf:resource="https://example.org/agrologic-ai#treatment_0cb9714c1f8fea6eec2fe8eb2ab6cf0b1b47c470ec3d966fb9012e9721d5ec99"/>
+    <agro:hasTreatment rdf:resource="https://example.org/agrologic-ai#treatment_02be2d024ac73b6ad3911bae3380118de932d7eec7875bf791814999f375ad0e"/>
+    <agro:hasPrevention rdf:resource="https://example.org/agrologic-ai#prevention_26ca590df681ad78eef0971958f7dee90c22accec0a61ebfb3fc99ed82b2e80d"/>
+    <agro:hasPrevention rdf:resource="https://example.org/agrologic-ai#prevention_87835945dd7b35c5dd391f9911e55177a50ad2d2bc29859ca49c8e689ebd91ae"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#disease_rice_brown_spot">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Disease"/>
+    <rdfs:label xml:lang="en">Brown Spot</rdfs:label>
+    <agro:identifier>rice_brown_spot</agro:identifier>
+    <agro:affectsCrop rdf:resource="https://example.org/agrologic-ai#crop_rice"/>
+    <agro:hasPathogenType rdf:resource="https://example.org/agrologic-ai#pathogentype_fungal"/>
+    <agro:hasSymptom rdf:resource="https://example.org/agrologic-ai#symptom_circular_brown_spots"/>
+    <agro:hasSymptom rdf:resource="https://example.org/agrologic-ai#symptom_oval_leaf_lesions"/>
+    <agro:hasSymptom rdf:resource="https://example.org/agrologic-ai#symptom_dark_lesion_margins"/>
+    <agro:hasSymptom rdf:resource="https://example.org/agrologic-ai#symptom_grain_discoloration"/>
+    <agro:hasTreatment rdf:resource="https://example.org/agrologic-ai#treatment_297c86201e085fcd84c7f4490adb5382bb752fad32172bb160aec74ed2d0edcc"/>
+    <agro:hasTreatment rdf:resource="https://example.org/agrologic-ai#treatment_f5c05c98b0bb5c2bceeedfcf0ed4171584934ea48bfffe22b2c045249433f0e0"/>
+    <agro:hasPrevention rdf:resource="https://example.org/agrologic-ai#prevention_1876adce36d8a8701135d119b8d905f1638223246d1b95c1970494d9a69e80ba"/>
+    <agro:hasPrevention rdf:resource="https://example.org/agrologic-ai#prevention_01c94839ff95f416e12cf61e76c9a3b4599bee077daa9127cbede3a5d437866a"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#symptom_stunted_growth">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Symptom"/>
+    <rdfs:label xml:lang="en">Stunted Growth</rdfs:label>
+    <agro:identifier>stunted_growth</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#prevention_64c5294fab5c1edb72014b494ff6ae95ff56a42041414dcb4f0a6c2fe85d9047">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Prevention"/>
+    <rdfs:label xml:lang="en">Select resistant cultivars where available</rdfs:label>
+    <agro:identifier>64c5294fab5c1edb72014b494ff6ae95ff56a42041414dcb4f0a6c2fe85d9047</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#treatment_fdaa0ce1284d2a78dabfd6ae1466bd1c482a61476c08714399ca23db9ad3f8d1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Treatment"/>
+    <rdfs:label xml:lang="en">Seek advice on approved fungicide treatment</rdfs:label>
+    <agro:identifier>fdaa0ce1284d2a78dabfd6ae1466bd1c482a61476c08714399ca23db9ad3f8d1</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#disease_rice_bacterial_leaf_blight">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Disease"/>
+    <rdfs:label xml:lang="en">Bacterial Leaf Blight</rdfs:label>
+    <agro:identifier>rice_bacterial_leaf_blight</agro:identifier>
+    <agro:affectsCrop rdf:resource="https://example.org/agrologic-ai#crop_rice"/>
+    <agro:hasPathogenType rdf:resource="https://example.org/agrologic-ai#pathogentype_bacterial"/>
+    <agro:hasSymptom rdf:resource="https://example.org/agrologic-ai#symptom_water_soaked_leaf_margins"/>
+    <agro:hasSymptom rdf:resource="https://example.org/agrologic-ai#symptom_yellow_leaf_streaks"/>
+    <agro:hasSymptom rdf:resource="https://example.org/agrologic-ai#symptom_leaf_tip_drying"/>
+    <agro:hasSymptom rdf:resource="https://example.org/agrologic-ai#symptom_seedling_wilting"/>
+    <agro:hasTreatment rdf:resource="https://example.org/agrologic-ai#treatment_9b24bc13a5c228c5264a31a1707b4af988c3f358f54f2215b48c0bf44ab59544"/>
+    <agro:hasTreatment rdf:resource="https://example.org/agrologic-ai#treatment_5ef2cd2052f8b79f091896c6ddd82ffed92bfb3c2360ce7f1f0f08e733d02701"/>
+    <agro:hasPrevention rdf:resource="https://example.org/agrologic-ai#prevention_b5d30e74410f11379f5eef34a0295a5e11cea564968c3bd689e587be5047a8b9"/>
+    <agro:hasPrevention rdf:resource="https://example.org/agrologic-ai#prevention_87ba378e6a6bdb55c9d5f50a9c3c9454248a1462b6e8dee9fc906f7bf351f340"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#treatment_9b24bc13a5c228c5264a31a1707b4af988c3f358f54f2215b48c0bf44ab59544">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Treatment"/>
+    <rdfs:label xml:lang="en">Avoid excessive nitrogen application</rdfs:label>
+    <agro:identifier>9b24bc13a5c228c5264a31a1707b4af988c3f358f54f2215b48c0bf44ab59544</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#disease_potato_common_scab">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Disease"/>
+    <rdfs:label xml:lang="en">Common Scab</rdfs:label>
+    <agro:identifier>potato_common_scab</agro:identifier>
+    <agro:affectsCrop rdf:resource="https://example.org/agrologic-ai#crop_potato"/>
+    <agro:hasPathogenType rdf:resource="https://example.org/agrologic-ai#pathogentype_bacterial"/>
+    <agro:hasSymptom rdf:resource="https://example.org/agrologic-ai#symptom_corky_tuber_lesions"/>
+    <agro:hasSymptom rdf:resource="https://example.org/agrologic-ai#symptom_rough_tuber_surface"/>
+    <agro:hasSymptom rdf:resource="https://example.org/agrologic-ai#symptom_raised_tuber_scabs"/>
+    <agro:hasSymptom rdf:resource="https://example.org/agrologic-ai#symptom_pitted_tuber_scabs"/>
+    <agro:hasTreatment rdf:resource="https://example.org/agrologic-ai#treatment_a5f18bf073e25de75485f0b1ba627fd8fe1941bbf657e91afef6363873503a7e"/>
+    <agro:hasTreatment rdf:resource="https://example.org/agrologic-ai#treatment_b6ee87bbfb8607c29509b551f4ca2a77a9f531f65e992552948f11be439866e5"/>
+    <agro:hasPrevention rdf:resource="https://example.org/agrologic-ai#prevention_70202639a6790ee4e86e435aaf954033f0e9642e610c6d60153714cc24f509c1"/>
+    <agro:hasPrevention rdf:resource="https://example.org/agrologic-ai#prevention_0b1e3558c8bbe11ca48e020172ed8298cbea029e672765e6cee34fcfbab4e640"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#symptom_leaf_curling">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Symptom"/>
+    <rdfs:label xml:lang="en">Leaf Curling</rdfs:label>
+    <agro:identifier>leaf_curling</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#prevention_1db938c8d690e6b6275358696c661b6f01ae71d781fdabe279949737ab0172c8">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Prevention"/>
+    <rdfs:label xml:lang="en">Inspect foliage regularly for early symptoms</rdfs:label>
+    <agro:identifier>1db938c8d690e6b6275358696c661b6f01ae71d781fdabe279949737ab0172c8</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#symptom_premature_leaf_drop">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Symptom"/>
+    <rdfs:label xml:lang="en">Premature Leaf Drop</rdfs:label>
+    <agro:identifier>premature_leaf_drop</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#symptom_circular_brown_spots">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Symptom"/>
+    <rdfs:label xml:lang="en">Circular Brown Spots</rdfs:label>
+    <agro:identifier>circular_brown_spots</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#disease_tomato_early_blight">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Disease"/>
+    <rdfs:label xml:lang="en">Early Blight</rdfs:label>
+    <agro:identifier>tomato_early_blight</agro:identifier>
+    <agro:affectsCrop rdf:resource="https://example.org/agrologic-ai#crop_tomato"/>
+    <agro:hasPathogenType rdf:resource="https://example.org/agrologic-ai#pathogentype_fungal"/>
+    <agro:hasSymptom rdf:resource="https://example.org/agrologic-ai#symptom_concentric_ring_spots"/>
+    <agro:hasSymptom rdf:resource="https://example.org/agrologic-ai#symptom_dark_leaf_spots"/>
+    <agro:hasSymptom rdf:resource="https://example.org/agrologic-ai#symptom_leaf_yellowing"/>
+    <agro:hasSymptom rdf:resource="https://example.org/agrologic-ai#symptom_stem_lesions"/>
+    <agro:hasTreatment rdf:resource="https://example.org/agrologic-ai#treatment_6fdc9331157764b1c550d7b6590dee2915f90d996744feb4ff5cfea6ebe220ab"/>
+    <agro:hasTreatment rdf:resource="https://example.org/agrologic-ai#treatment_fdaa0ce1284d2a78dabfd6ae1466bd1c482a61476c08714399ca23db9ad3f8d1"/>
+    <agro:hasPrevention rdf:resource="https://example.org/agrologic-ai#prevention_11901d92f112de5610b2f271b0089699f1fac08c27f42b7c1efe3b8aaa0589aa"/>
+    <agro:hasPrevention rdf:resource="https://example.org/agrologic-ai#prevention_81772df812ad0b345d5364c39216453c7aa94e9f0058d1176a6b42aae5bb0808"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#treatment_f5c05c98b0bb5c2bceeedfcf0ed4171584934ea48bfffe22b2c045249433f0e0">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Treatment"/>
+    <rdfs:label xml:lang="en">Reduce crop water stress</rdfs:label>
+    <agro:identifier>f5c05c98b0bb5c2bceeedfcf0ed4171584934ea48bfffe22b2c045249433f0e0</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#symptom_raised_tuber_scabs">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Symptom"/>
+    <rdfs:label xml:lang="en">Raised Tuber Scabs</rdfs:label>
+    <agro:identifier>raised_tuber_scabs</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#prevention_87ba378e6a6bdb55c9d5f50a9c3c9454248a1462b6e8dee9fc906f7bf351f340">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Prevention"/>
+    <rdfs:label xml:lang="en">Maintain balanced fertilizer application</rdfs:label>
+    <agro:identifier>87ba378e6a6bdb55c9d5f50a9c3c9454248a1462b6e8dee9fc906f7bf351f340</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#prevention_bb715a0fa33968e01b2e1c821e2850a4df5fc2e19e9ff7dbe027158d757fd7c8">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Prevention"/>
+    <rdfs:label xml:lang="en">Rotate with suitable non-host crops</rdfs:label>
+    <agro:identifier>bb715a0fa33968e01b2e1c821e2850a4df5fc2e19e9ff7dbe027158d757fd7c8</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#treatment_8086566c9f161062d5c363e93cf57fa78f1e9bab555e852a17bb7c17d69a9c89">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Treatment"/>
+    <rdfs:label xml:lang="en">Remove severely infected plants following agricultural guidance</rdfs:label>
+    <agro:identifier>8086566c9f161062d5c363e93cf57fa78f1e9bab555e852a17bb7c17d69a9c89</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#pathogentype_viral">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#PathogenType"/>
+    <rdfs:label xml:lang="en">Viral</rdfs:label>
+    <agro:identifier>viral</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#disease_chilli_leaf_curl">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Disease"/>
+    <rdfs:label xml:lang="en">Viral Leaf Curl</rdfs:label>
+    <agro:identifier>chilli_leaf_curl</agro:identifier>
+    <agro:affectsCrop rdf:resource="https://example.org/agrologic-ai#crop_chilli"/>
+    <agro:hasPathogenType rdf:resource="https://example.org/agrologic-ai#pathogentype_viral"/>
+    <agro:hasSymptom rdf:resource="https://example.org/agrologic-ai#symptom_leaf_curling"/>
+    <agro:hasSymptom rdf:resource="https://example.org/agrologic-ai#symptom_leaf_puckering"/>
+    <agro:hasSymptom rdf:resource="https://example.org/agrologic-ai#symptom_reduced_leaf_size"/>
+    <agro:hasSymptom rdf:resource="https://example.org/agrologic-ai#symptom_stunted_growth"/>
+    <agro:hasTreatment rdf:resource="https://example.org/agrologic-ai#treatment_8086566c9f161062d5c363e93cf57fa78f1e9bab555e852a17bb7c17d69a9c89"/>
+    <agro:hasTreatment rdf:resource="https://example.org/agrologic-ai#treatment_35520e9d137e655efdd9935f98bd4b200342e00993c2093f912b22ef04caff60"/>
+    <agro:hasPrevention rdf:resource="https://example.org/agrologic-ai#prevention_c5dd84b8d2c56e714dfa178a25354008a98b6994f3f1032e4b73fbc2fc403515"/>
+    <agro:hasPrevention rdf:resource="https://example.org/agrologic-ai#prevention_f9c104e84d5383d2ba012fa55997cbcaa5d6e9c4809b11445ae553832c2149d6"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#crop_potato">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Crop"/>
+    <rdfs:label xml:lang="en">Potato</rdfs:label>
+    <agro:identifier>potato</agro:identifier>
+    <agro:scientificName>Solanum tuberosum</agro:scientificName>
+    <agro:cropCategory>tuber</agro:cropCategory>
+    <agro:affectedBy rdf:resource="https://example.org/agrologic-ai#disease_potato_early_blight"/>
+    <agro:affectedBy rdf:resource="https://example.org/agrologic-ai#disease_potato_late_blight"/>
+    <agro:affectedBy rdf:resource="https://example.org/agrologic-ai#disease_potato_common_scab"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#symptom_dark_leaf_lesions">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Symptom"/>
+    <rdfs:label xml:lang="en">Dark Leaf Lesions</rdfs:label>
+    <agro:identifier>dark_leaf_lesions</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#prevention_13413d606ef2bbde5b69ce9556c8b7d660a5a959aaeabac4a8218476493df8a8">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Prevention"/>
+    <rdfs:label xml:lang="en">Practise crop rotation</rdfs:label>
+    <agro:identifier>13413d606ef2bbde5b69ce9556c8b7d660a5a959aaeabac4a8218476493df8a8</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#symptom_brown_lesion_margins">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Symptom"/>
+    <rdfs:label xml:lang="en">Brown Lesion Margins</rdfs:label>
+    <agro:identifier>brown_lesion_margins</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#disease_chilli_anthracnose">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Disease"/>
+    <rdfs:label xml:lang="en">Anthracnose</rdfs:label>
+    <agro:identifier>chilli_anthracnose</agro:identifier>
+    <agro:affectsCrop rdf:resource="https://example.org/agrologic-ai#crop_chilli"/>
+    <agro:hasPathogenType rdf:resource="https://example.org/agrologic-ai#pathogentype_fungal"/>
+    <agro:hasSymptom rdf:resource="https://example.org/agrologic-ai#symptom_sunken_fruit_lesions"/>
+    <agro:hasSymptom rdf:resource="https://example.org/agrologic-ai#symptom_circular_fruit_spots"/>
+    <agro:hasSymptom rdf:resource="https://example.org/agrologic-ai#symptom_dark_fruit_lesions"/>
+    <agro:hasSymptom rdf:resource="https://example.org/agrologic-ai#symptom_fruit_rot"/>
+    <agro:hasTreatment rdf:resource="https://example.org/agrologic-ai#treatment_325a4ebe24638a4679480699580e766d84969868c67374554b2a581855fb40d4"/>
+    <agro:hasTreatment rdf:resource="https://example.org/agrologic-ai#treatment_d7c8ffae662892abec50b6831b54b0ca8aca41e4c647f13d885be88063026227"/>
+    <agro:hasPrevention rdf:resource="https://example.org/agrologic-ai#prevention_d127fbd6a7a58b1d8715a2152b42699ceec8a55d6f9e9654f1c4c140142df6e8"/>
+    <agro:hasPrevention rdf:resource="https://example.org/agrologic-ai#prevention_be99803557e136eb9921e11e00c0fd18b63f8e50ea582ae119055e402f155135"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#treatment_20c811eec8ab53b1c25f18e0479935d07b4f684d246220db49c988eb30c2e7bd">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Treatment"/>
+    <rdfs:label xml:lang="en">Monitor affected foliage and disease progression</rdfs:label>
+    <agro:identifier>20c811eec8ab53b1c25f18e0479935d07b4f684d246220db49c988eb30c2e7bd</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#treatment_65f07fb40e2295637041d8a49d2d7d6536f5c39821d0d86375e18029c11bb920">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Treatment"/>
+    <rdfs:label xml:lang="en">Seek advice on approved powdery mildew control</rdfs:label>
+    <agro:identifier>65f07fb40e2295637041d8a49d2d7d6536f5c39821d0d86375e18029c11bb920</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <rdfs:label>AgroLogic AI Ontology</rdfs:label>
+    <owl:versionInfo>1.0.0</owl:versionInfo>
+    <rdfs:comment>Educational agricultural advisory ontology. Disease rules and recommendations require agricultural validation before field deployment.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#pathogentype_oomycete">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#PathogenType"/>
+    <rdfs:label xml:lang="en">Oomycete</rdfs:label>
+    <agro:identifier>oomycete</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#disease_potato_early_blight">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Disease"/>
+    <rdfs:label xml:lang="en">Early Blight</rdfs:label>
+    <agro:identifier>potato_early_blight</agro:identifier>
+    <agro:affectsCrop rdf:resource="https://example.org/agrologic-ai#crop_potato"/>
+    <agro:hasPathogenType rdf:resource="https://example.org/agrologic-ai#pathogentype_fungal"/>
+    <agro:hasSymptom rdf:resource="https://example.org/agrologic-ai#symptom_concentric_ring_spots"/>
+    <agro:hasSymptom rdf:resource="https://example.org/agrologic-ai#symptom_dark_leaf_spots"/>
+    <agro:hasSymptom rdf:resource="https://example.org/agrologic-ai#symptom_leaf_yellowing"/>
+    <agro:hasSymptom rdf:resource="https://example.org/agrologic-ai#symptom_older_leaf_damage"/>
+    <agro:hasTreatment rdf:resource="https://example.org/agrologic-ai#treatment_72a23c24694cac4a858b092b25a784bc4d9134ecc24913b4fd194cb5a544717d"/>
+    <agro:hasTreatment rdf:resource="https://example.org/agrologic-ai#treatment_fdaa0ce1284d2a78dabfd6ae1466bd1c482a61476c08714399ca23db9ad3f8d1"/>
+    <agro:hasPrevention rdf:resource="https://example.org/agrologic-ai#prevention_13413d606ef2bbde5b69ce9556c8b7d660a5a959aaeabac4a8218476493df8a8"/>
+    <agro:hasPrevention rdf:resource="https://example.org/agrologic-ai#prevention_72a23c24694cac4a858b092b25a784bc4d9134ecc24913b4fd194cb5a544717d"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#prevention_3a41d5936d8af04e36aad982c39590fcbe07757c4c3df598eebccdfd3d1c0283">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Prevention"/>
+    <rdfs:label xml:lang="en">Select locally recommended resistant varieties</rdfs:label>
+    <agro:identifier>3a41d5936d8af04e36aad982c39590fcbe07757c4c3df598eebccdfd3d1c0283</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#crop_chilli">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Crop"/>
+    <rdfs:label xml:lang="en">Chilli</rdfs:label>
+    <agro:identifier>chilli</agro:identifier>
+    <agro:scientificName>Capsicum annuum</agro:scientificName>
+    <agro:cropCategory>vegetable</agro:cropCategory>
+    <agro:affectedBy rdf:resource="https://example.org/agrologic-ai#disease_chilli_anthracnose"/>
+    <agro:affectedBy rdf:resource="https://example.org/agrologic-ai#disease_chilli_leaf_curl"/>
+    <agro:affectedBy rdf:resource="https://example.org/agrologic-ai#disease_chilli_powdery_mildew"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#symptom_pitted_tuber_scabs">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Symptom"/>
+    <rdfs:label xml:lang="en">Pitted Tuber Scabs</rdfs:label>
+    <agro:identifier>pitted_tuber_scabs</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#prevention_70202639a6790ee4e86e435aaf954033f0e9642e610c6d60153714cc24f509c1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Prevention"/>
+    <rdfs:label xml:lang="en">Use disease-free seed tubers</rdfs:label>
+    <agro:identifier>70202639a6790ee4e86e435aaf954033f0e9642e610c6d60153714cc24f509c1</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#prevention_1876adce36d8a8701135d119b8d905f1638223246d1b95c1970494d9a69e80ba">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Prevention"/>
+    <rdfs:label xml:lang="en">Use certified healthy seed</rdfs:label>
+    <agro:identifier>1876adce36d8a8701135d119b8d905f1638223246d1b95c1970494d9a69e80ba</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#treatment_297c86201e085fcd84c7f4490adb5382bb752fad32172bb160aec74ed2d0edcc">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Treatment"/>
+    <rdfs:label xml:lang="en">Correct nutrient deficiencies based on soil assessment</rdfs:label>
+    <agro:identifier>297c86201e085fcd84c7f4490adb5382bb752fad32172bb160aec74ed2d0edcc</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#symptom_seedling_wilting">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Symptom"/>
+    <rdfs:label xml:lang="en">Seedling Wilting</rdfs:label>
+    <agro:identifier>seedling_wilting</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#pathogentype_bacterial">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#PathogenType"/>
+    <rdfs:label xml:lang="en">Bacterial</rdfs:label>
+    <agro:identifier>bacterial</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#symptom_sunken_fruit_lesions">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Symptom"/>
+    <rdfs:label xml:lang="en">Sunken Fruit Lesions</rdfs:label>
+    <agro:identifier>sunken_fruit_lesions</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#treatment_02be2d024ac73b6ad3911bae3380118de932d7eec7875bf791814999f375ad0e">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Treatment"/>
+    <rdfs:label xml:lang="en">Avoid moving infected plant material to healthy areas</rdfs:label>
+    <agro:identifier>02be2d024ac73b6ad3911bae3380118de932d7eec7875bf791814999f375ad0e</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#affectedBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/agrologic-ai#Crop"/>
+    <rdfs:range rdf:resource="https://example.org/agrologic-ai#Disease"/>
+    <owl:inverseOf rdf:resource="https://example.org/agrologic-ai#affectsCrop"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#affectsCrop">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/agrologic-ai#Disease"/>
+    <rdfs:range rdf:resource="https://example.org/agrologic-ai#Crop"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#symptom_bacterial_ooze">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Symptom"/>
+    <rdfs:label xml:lang="en">Bacterial Ooze</rdfs:label>
+    <agro:identifier>bacterial_ooze</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#treatment_72a23c24694cac4a858b092b25a784bc4d9134ecc24913b4fd194cb5a544717d">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Treatment"/>
+    <rdfs:label xml:lang="en">Maintain balanced crop nutrition</rdfs:label>
+    <agro:identifier>72a23c24694cac4a858b092b25a784bc4d9134ecc24913b4fd194cb5a544717d</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#cropCategory">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="https://example.org/agrologic-ai#Crop"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#prevention_87835945dd7b35c5dd391f9911e55177a50ad2d2bc29859ca49c8e689ebd91ae">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Prevention"/>
+    <rdfs:label xml:lang="en">Monitor crops during cool and humid weather</rdfs:label>
+    <agro:identifier>87835945dd7b35c5dd391f9911e55177a50ad2d2bc29859ca49c8e689ebd91ae</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#treatment_cb3737c876f6e8bf469d9cb3ef436b2d234cd657005fff181839dc720bdc0a23">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Treatment"/>
+    <rdfs:label xml:lang="en">Avoid using infected tubers as planting material</rdfs:label>
+    <agro:identifier>cb3737c876f6e8bf469d9cb3ef436b2d234cd657005fff181839dc720bdc0a23</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#hasPathogenType">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/agrologic-ai#Disease"/>
+    <rdfs:range rdf:resource="https://example.org/agrologic-ai#PathogenType"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#treatment_6fdc9331157764b1c550d7b6590dee2915f90d996744feb4ff5cfea6ebe220ab">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Treatment"/>
+    <rdfs:label xml:lang="en">Remove affected foliage where practical</rdfs:label>
+    <agro:identifier>6fdc9331157764b1c550d7b6590dee2915f90d996744feb4ff5cfea6ebe220ab</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#symptom_neck_rot">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Symptom"/>
+    <rdfs:label xml:lang="en">Neck Rot</rdfs:label>
+    <agro:identifier>neck_rot</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#symptom_sudden_wilting">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Symptom"/>
+    <rdfs:label xml:lang="en">Sudden Wilting</rdfs:label>
+    <agro:identifier>sudden_wilting</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#treatment_1bf008a6b625fb142f07b7c235bc63f0a14ab91c8341477c1ef401705dfb8eb7">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Treatment"/>
+    <rdfs:label xml:lang="en">Avoid spreading contaminated soil and water</rdfs:label>
+    <agro:identifier>1bf008a6b625fb142f07b7c235bc63f0a14ab91c8341477c1ef401705dfb8eb7</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#crop_rice">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Crop"/>
+    <rdfs:label xml:lang="en">Rice</rdfs:label>
+    <agro:identifier>rice</agro:identifier>
+    <agro:scientificName>Oryza sativa</agro:scientificName>
+    <agro:cropCategory>cereal</agro:cropCategory>
+    <agro:affectedBy rdf:resource="https://example.org/agrologic-ai#disease_rice_blast"/>
+    <agro:affectedBy rdf:resource="https://example.org/agrologic-ai#disease_rice_bacterial_leaf_blight"/>
+    <agro:affectedBy rdf:resource="https://example.org/agrologic-ai#disease_rice_brown_spot"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#prevention_d127fbd6a7a58b1d8715a2152b42699ceec8a55d6f9e9654f1c4c140142df6e8">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Prevention"/>
+    <rdfs:label xml:lang="en">Use healthy disease-free planting material</rdfs:label>
+    <agro:identifier>d127fbd6a7a58b1d8715a2152b42699ceec8a55d6f9e9654f1c4c140142df6e8</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#prevention_be99803557e136eb9921e11e00c0fd18b63f8e50ea582ae119055e402f155135">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Prevention"/>
+    <rdfs:label xml:lang="en">Maintain field sanitation</rdfs:label>
+    <agro:identifier>be99803557e136eb9921e11e00c0fd18b63f8e50ea582ae119055e402f155135</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#treatment_f51be723216896170a69da22d560fae91e70348a429160583ccbc5f411ba701d">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Treatment"/>
+    <rdfs:label xml:lang="en">Seek urgent agricultural advice on disease containment</rdfs:label>
+    <agro:identifier>f51be723216896170a69da22d560fae91e70348a429160583ccbc5f411ba701d</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#prevention_e873ff58b0f61d3279be7ce167e707785e10c159b69d5fa31ca6461fc0a7aef5">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Prevention"/>
+    <rdfs:label xml:lang="en">Use certified disease-free seed paddy</rdfs:label>
+    <agro:identifier>e873ff58b0f61d3279be7ce167e707785e10c159b69d5fa31ca6461fc0a7aef5</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#prevention_72a23c24694cac4a858b092b25a784bc4d9134ecc24913b4fd194cb5a544717d">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Prevention"/>
+    <rdfs:label xml:lang="en">Maintain balanced crop nutrition</rdfs:label>
+    <agro:identifier>72a23c24694cac4a858b092b25a784bc4d9134ecc24913b4fd194cb5a544717d</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#symptom_brown_tuber_rot">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Symptom"/>
+    <rdfs:label xml:lang="en">Brown Tuber Rot</rdfs:label>
+    <agro:identifier>brown_tuber_rot</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#prevention_0b1e3558c8bbe11ca48e020172ed8298cbea029e672765e6cee34fcfbab4e640">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Prevention"/>
+    <rdfs:label xml:lang="en">Plan crop rotation and appropriate soil management</rdfs:label>
+    <agro:identifier>0b1e3558c8bbe11ca48e020172ed8298cbea029e672765e6cee34fcfbab4e640</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#symptom_leaf_puckering">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Symptom"/>
+    <rdfs:label xml:lang="en">Leaf Puckering</rdfs:label>
+    <agro:identifier>leaf_puckering</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#symptom_vascular_discoloration">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Symptom"/>
+    <rdfs:label xml:lang="en">Vascular Discoloration</rdfs:label>
+    <agro:identifier>vascular_discoloration</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#treatment_d7c8ffae662892abec50b6831b54b0ca8aca41e4c647f13d885be88063026227">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Treatment"/>
+    <rdfs:label xml:lang="en">Seek advice on approved disease control</rdfs:label>
+    <agro:identifier>d7c8ffae662892abec50b6831b54b0ca8aca41e4c647f13d885be88063026227</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#prevention_b5d30e74410f11379f5eef34a0295a5e11cea564968c3bd689e587be5047a8b9">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Prevention"/>
+    <rdfs:label xml:lang="en">Select resistant rice varieties</rdfs:label>
+    <agro:identifier>b5d30e74410f11379f5eef34a0295a5e11cea564968c3bd689e587be5047a8b9</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#symptom_water_soaked_leaf_spots">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Symptom"/>
+    <rdfs:label xml:lang="en">Water Soaked Leaf Spots</rdfs:label>
+    <agro:identifier>water_soaked_leaf_spots</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#symptom_circular_fruit_spots">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Symptom"/>
+    <rdfs:label xml:lang="en">Circular Fruit Spots</rdfs:label>
+    <agro:identifier>circular_fruit_spots</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#symptom_grey_lesion_centres">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Symptom"/>
+    <rdfs:label xml:lang="en">Grey Lesion Centres</rdfs:label>
+    <agro:identifier>grey_lesion_centres</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#hasSymptom">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/agrologic-ai#Disease"/>
+    <rdfs:range rdf:resource="https://example.org/agrologic-ai#Symptom"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#prevention_26ca590df681ad78eef0971958f7dee90c22accec0a61ebfb3fc99ed82b2e80d">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Prevention"/>
+    <rdfs:label xml:lang="en">Use healthy planting material</rdfs:label>
+    <agro:identifier>26ca590df681ad78eef0971958f7dee90c22accec0a61ebfb3fc99ed82b2e80d</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#Crop">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Crop</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#prevention_3287d9c0104c761831186a36505fce863424f376e13dd690aafa3e9f0281f18c">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Prevention"/>
+    <rdfs:label xml:lang="en">Grow locally recommended wilt-resistant varieties</rdfs:label>
+    <agro:identifier>3287d9c0104c761831186a36505fce863424f376e13dd690aafa3e9f0281f18c</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#disease_tomato_bacterial_wilt">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Disease"/>
+    <rdfs:label xml:lang="en">Bacterial Wilt</rdfs:label>
+    <agro:identifier>tomato_bacterial_wilt</agro:identifier>
+    <agro:affectsCrop rdf:resource="https://example.org/agrologic-ai#crop_tomato"/>
+    <agro:hasPathogenType rdf:resource="https://example.org/agrologic-ai#pathogentype_bacterial"/>
+    <agro:hasSymptom rdf:resource="https://example.org/agrologic-ai#symptom_sudden_wilting"/>
+    <agro:hasSymptom rdf:resource="https://example.org/agrologic-ai#symptom_permanent_wilting"/>
+    <agro:hasSymptom rdf:resource="https://example.org/agrologic-ai#symptom_bacterial_ooze"/>
+    <agro:hasSymptom rdf:resource="https://example.org/agrologic-ai#symptom_vascular_discoloration"/>
+    <agro:hasTreatment rdf:resource="https://example.org/agrologic-ai#treatment_986e05c33ee34383d29b4d2960b920ba65718473a0d6f0b3d5ae752970a5e866"/>
+    <agro:hasTreatment rdf:resource="https://example.org/agrologic-ai#treatment_1bf008a6b625fb142f07b7c235bc63f0a14ab91c8341477c1ef401705dfb8eb7"/>
+    <agro:hasPrevention rdf:resource="https://example.org/agrologic-ai#prevention_3287d9c0104c761831186a36505fce863424f376e13dd690aafa3e9f0281f18c"/>
+    <agro:hasPrevention rdf:resource="https://example.org/agrologic-ai#prevention_bb715a0fa33968e01b2e1c821e2850a4df5fc2e19e9ff7dbe027158d757fd7c8"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#symptom_yellow_leaf_streaks">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Symptom"/>
+    <rdfs:label xml:lang="en">Yellow Leaf Streaks</rdfs:label>
+    <agro:identifier>yellow_leaf_streaks</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#symptom_oval_leaf_lesions">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Symptom"/>
+    <rdfs:label xml:lang="en">Oval Leaf Lesions</rdfs:label>
+    <agro:identifier>oval_leaf_lesions</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#treatment_a5f18bf073e25de75485f0b1ba627fd8fe1941bbf657e91afef6363873503a7e">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Treatment"/>
+    <rdfs:label xml:lang="en">Maintain suitable soil moisture during tuber development</rdfs:label>
+    <agro:identifier>a5f18bf073e25de75485f0b1ba627fd8fe1941bbf657e91afef6363873503a7e</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#treatment_1e901adc5b556ec787e0c1e4cf535d14b4931f04ac3b4c5eaf3913ac436d5c3e">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Treatment"/>
+    <rdfs:label xml:lang="en">Avoid excessive nitrogen fertilizer</rdfs:label>
+    <agro:identifier>1e901adc5b556ec787e0c1e4cf535d14b4931f04ac3b4c5eaf3913ac436d5c3e</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#treatment_0cb9714c1f8fea6eec2fe8eb2ab6cf0b1b47c470ec3d966fb9012e9721d5ec99">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Treatment"/>
+    <rdfs:label xml:lang="en">Seek prompt agricultural advice to limit disease spread</rdfs:label>
+    <agro:identifier>0cb9714c1f8fea6eec2fe8eb2ab6cf0b1b47c470ec3d966fb9012e9721d5ec99</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#symptom_dark_fruit_lesions">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Symptom"/>
+    <rdfs:label xml:lang="en">Dark Fruit Lesions</rdfs:label>
+    <agro:identifier>dark_fruit_lesions</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#Prevention">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Prevention</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#symptom_grain_discoloration">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Symptom"/>
+    <rdfs:label xml:lang="en">Grain Discoloration</rdfs:label>
+    <agro:identifier>grain_discoloration</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#prevention_f8bc6e1907c56c8e204a74b273189eae1ce05f3746874fe8b6a47e71582fc115">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Prevention"/>
+    <rdfs:label xml:lang="en">Grow locally recommended resistant rice varieties</rdfs:label>
+    <agro:identifier>f8bc6e1907c56c8e204a74b273189eae1ce05f3746874fe8b6a47e71582fc115</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#symptom_white_powdery_growth">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Symptom"/>
+    <rdfs:label xml:lang="en">White Powdery Growth</rdfs:label>
+    <agro:identifier>white_powdery_growth</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#treatment_b6ee87bbfb8607c29509b551f4ca2a77a9f531f65e992552948f11be439866e5">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Treatment"/>
+    <rdfs:label xml:lang="en">Assess soil pH before the next cultivation season</rdfs:label>
+    <agro:identifier>b6ee87bbfb8607c29509b551f4ca2a77a9f531f65e992552948f11be439866e5</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#scientificName">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="https://example.org/agrologic-ai#Crop"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#pathogentype_fungal">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#PathogenType"/>
+    <rdfs:label xml:lang="en">Fungal</rdfs:label>
+    <agro:identifier>fungal</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#symptom_rough_tuber_surface">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Symptom"/>
+    <rdfs:label xml:lang="en">Rough Tuber Surface</rdfs:label>
+    <agro:identifier>rough_tuber_surface</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#symptom_concentric_ring_spots">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Symptom"/>
+    <rdfs:label xml:lang="en">Concentric Ring Spots</rdfs:label>
+    <agro:identifier>concentric_ring_spots</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#treatment_325a4ebe24638a4679480699580e766d84969868c67374554b2a581855fb40d4">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Treatment"/>
+    <rdfs:label xml:lang="en">Remove infected fruits from the cultivation area</rdfs:label>
+    <agro:identifier>325a4ebe24638a4679480699580e766d84969868c67374554b2a581855fb40d4</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#Symptom">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Symptom</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#prevention_f9c104e84d5383d2ba012fa55997cbcaa5d6e9c4809b11445ae553832c2149d6">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Prevention"/>
+    <rdfs:label xml:lang="en">Control weed hosts and monitor whitefly populations</rdfs:label>
+    <agro:identifier>f9c104e84d5383d2ba012fa55997cbcaa5d6e9c4809b11445ae553832c2149d6</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#hasTreatment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/agrologic-ai#Disease"/>
+    <rdfs:range rdf:resource="https://example.org/agrologic-ai#Treatment"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#treatment_35520e9d137e655efdd9935f98bd4b200342e00993c2093f912b22ef04caff60">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Treatment"/>
+    <rdfs:label xml:lang="en">Manage whitefly vectors using integrated pest management</rdfs:label>
+    <agro:identifier>35520e9d137e655efdd9935f98bd4b200342e00993c2093f912b22ef04caff60</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#Treatment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Treatment</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#Disease">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Disease</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#hasPrevention">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/agrologic-ai#Disease"/>
+    <rdfs:range rdf:resource="https://example.org/agrologic-ai#Prevention"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#symptom_brown_fruit_lesions">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Symptom"/>
+    <rdfs:label xml:lang="en">Brown Fruit Lesions</rdfs:label>
+    <agro:identifier>brown_fruit_lesions</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#prevention_11901d92f112de5610b2f271b0089699f1fac08c27f42b7c1efe3b8aaa0589aa">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Prevention"/>
+    <rdfs:label xml:lang="en">Rotate crops with suitable non-host plants</rdfs:label>
+    <agro:identifier>11901d92f112de5610b2f271b0089699f1fac08c27f42b7c1efe3b8aaa0589aa</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#symptom_water_soaked_leaf_margins">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Symptom"/>
+    <rdfs:label xml:lang="en">Water Soaked Leaf Margins</rdfs:label>
+    <agro:identifier>water_soaked_leaf_margins</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#symptom_brown_leaf_patches">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Symptom"/>
+    <rdfs:label xml:lang="en">Brown Leaf Patches</rdfs:label>
+    <agro:identifier>brown_leaf_patches</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#prevention_01c94839ff95f416e12cf61e76c9a3b4599bee077daa9127cbede3a5d437866a">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Prevention"/>
+    <rdfs:label xml:lang="en">Maintain suitable soil fertility</rdfs:label>
+    <agro:identifier>01c94839ff95f416e12cf61e76c9a3b4599bee077daa9127cbede3a5d437866a</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#symptom_fruit_rot">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Symptom"/>
+    <rdfs:label xml:lang="en">Fruit Rot</rdfs:label>
+    <agro:identifier>fruit_rot</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#symptom_dark_leaf_spots">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Symptom"/>
+    <rdfs:label xml:lang="en">Dark Leaf Spots</rdfs:label>
+    <agro:identifier>dark_leaf_spots</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#symptom_corky_tuber_lesions">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Symptom"/>
+    <rdfs:label xml:lang="en">Corky Tuber Lesions</rdfs:label>
+    <agro:identifier>corky_tuber_lesions</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#symptom_spindle_shaped_lesions">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Symptom"/>
+    <rdfs:label xml:lang="en">Spindle Shaped Lesions</rdfs:label>
+    <agro:identifier>spindle_shaped_lesions</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#symptom_older_leaf_damage">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Symptom"/>
+    <rdfs:label xml:lang="en">Older Leaf Damage</rdfs:label>
+    <agro:identifier>older_leaf_damage</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#prevention_b91a78280b6c84c876b9495e843e1b61d6c82b92c42e59e6aba13014a0223c9c">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Prevention"/>
+    <rdfs:label xml:lang="en">Plant certified disease-free seed tubers</rdfs:label>
+    <agro:identifier>b91a78280b6c84c876b9495e843e1b61d6c82b92c42e59e6aba13014a0223c9c</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#treatment_f695113f7ceb616da85a49dd19a4e0537668e2a61efefac87049ee2d96ff7b11">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Treatment"/>
+    <rdfs:label xml:lang="en">Consult an agricultural officer about approved disease control</rdfs:label>
+    <agro:identifier>f695113f7ceb616da85a49dd19a4e0537668e2a61efefac87049ee2d96ff7b11</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#identifier">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#PathogenType">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>PathogenType</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#treatment_5ef2cd2052f8b79f091896c6ddd82ffed92bfb3c2360ce7f1f0f08e733d02701">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Treatment"/>
+    <rdfs:label xml:lang="en">Seek agricultural advice on field water management</rdfs:label>
+    <agro:identifier>5ef2cd2052f8b79f091896c6ddd82ffed92bfb3c2360ce7f1f0f08e733d02701</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#symptom_stem_lesions">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Symptom"/>
+    <rdfs:label xml:lang="en">Stem Lesions</rdfs:label>
+    <agro:identifier>stem_lesions</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#prevention_81772df812ad0b345d5364c39216453c7aa94e9f0058d1176a6b42aae5bb0808">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Prevention"/>
+    <rdfs:label xml:lang="en">Reduce prolonged leaf wetness</rdfs:label>
+    <agro:identifier>81772df812ad0b345d5364c39216453c7aa94e9f0058d1176a6b42aae5bb0808</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#symptom_yellow_leaf_patches">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Symptom"/>
+    <rdfs:label xml:lang="en">Yellow Leaf Patches</rdfs:label>
+    <agro:identifier>yellow_leaf_patches</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#symptom_dark_lesion_margins">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Symptom"/>
+    <rdfs:label xml:lang="en">Dark Lesion Margins</rdfs:label>
+    <agro:identifier>dark_lesion_margins</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#symptom_leaf_yellowing">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Symptom"/>
+    <rdfs:label xml:lang="en">Leaf Yellowing</rdfs:label>
+    <agro:identifier>leaf_yellowing</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#symptom_white_leaf_underside_growth">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Symptom"/>
+    <rdfs:label xml:lang="en">White Leaf Underside Growth</rdfs:label>
+    <agro:identifier>white_leaf_underside_growth</agro:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/agrologic-ai#symptom_reduced_leaf_size">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/agrologic-ai#Symptom"/>
+    <rdfs:label xml:lang="en">Reduced Leaf Size</rdfs:label>
+    <agro:identifier>reduced_leaf_size</agro:identifier>
+  </rdf:Description>
+</rdf:RDF>

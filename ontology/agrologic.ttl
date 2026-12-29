@@ -1,0 +1,749 @@
+@prefix agro: <https://example.org/agrologic-ai#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://example.org/agrologic-ai> a owl:Ontology ;
+    rdfs:label "AgroLogic AI Ontology" ;
+    rdfs:comment "Educational agricultural advisory ontology. Disease rules and recommendations require agricultural validation before field deployment." ;
+    owl:versionInfo "1.0.0" .
+
+agro:affectedBy a owl:ObjectProperty ;
+    rdfs:domain agro:Crop ;
+    rdfs:range agro:Disease ;
+    owl:inverseOf agro:affectsCrop .
+
+agro:cropCategory a owl:DatatypeProperty ;
+    rdfs:domain agro:Crop ;
+    rdfs:range xsd:string .
+
+agro:hasPathogenType a owl:ObjectProperty ;
+    rdfs:domain agro:Disease ;
+    rdfs:range agro:PathogenType .
+
+agro:hasPrevention a owl:ObjectProperty ;
+    rdfs:domain agro:Disease ;
+    rdfs:range agro:Prevention .
+
+agro:hasSymptom a owl:ObjectProperty ;
+    rdfs:domain agro:Disease ;
+    rdfs:range agro:Symptom .
+
+agro:hasTreatment a owl:ObjectProperty ;
+    rdfs:domain agro:Disease ;
+    rdfs:range agro:Treatment .
+
+agro:identifier a owl:DatatypeProperty ;
+    rdfs:range xsd:string .
+
+agro:scientificName a owl:DatatypeProperty ;
+    rdfs:domain agro:Crop ;
+    rdfs:range xsd:string .
+
+agro:affectsCrop a owl:ObjectProperty ;
+    rdfs:domain agro:Disease ;
+    rdfs:range agro:Crop .
+
+agro:disease_chilli_anthracnose a owl:NamedIndividual,
+        agro:Disease ;
+    rdfs:label "Anthracnose"@en ;
+    agro:affectsCrop agro:crop_chilli ;
+    agro:hasPathogenType agro:pathogentype_fungal ;
+    agro:hasPrevention agro:prevention_be99803557e136eb9921e11e00c0fd18b63f8e50ea582ae119055e402f155135,
+        agro:prevention_d127fbd6a7a58b1d8715a2152b42699ceec8a55d6f9e9654f1c4c140142df6e8 ;
+    agro:hasSymptom agro:symptom_circular_fruit_spots,
+        agro:symptom_dark_fruit_lesions,
+        agro:symptom_fruit_rot,
+        agro:symptom_sunken_fruit_lesions ;
+    agro:hasTreatment agro:treatment_325a4ebe24638a4679480699580e766d84969868c67374554b2a581855fb40d4,
+        agro:treatment_d7c8ffae662892abec50b6831b54b0ca8aca41e4c647f13d885be88063026227 ;
+    agro:identifier "chilli_anthracnose" .
+
+agro:disease_chilli_leaf_curl a owl:NamedIndividual,
+        agro:Disease ;
+    rdfs:label "Viral Leaf Curl"@en ;
+    agro:affectsCrop agro:crop_chilli ;
+    agro:hasPathogenType agro:pathogentype_viral ;
+    agro:hasPrevention agro:prevention_c5dd84b8d2c56e714dfa178a25354008a98b6994f3f1032e4b73fbc2fc403515,
+        agro:prevention_f9c104e84d5383d2ba012fa55997cbcaa5d6e9c4809b11445ae553832c2149d6 ;
+    agro:hasSymptom agro:symptom_leaf_curling,
+        agro:symptom_leaf_puckering,
+        agro:symptom_reduced_leaf_size,
+        agro:symptom_stunted_growth ;
+    agro:hasTreatment agro:treatment_35520e9d137e655efdd9935f98bd4b200342e00993c2093f912b22ef04caff60,
+        agro:treatment_8086566c9f161062d5c363e93cf57fa78f1e9bab555e852a17bb7c17d69a9c89 ;
+    agro:identifier "chilli_leaf_curl" .
+
+agro:disease_chilli_powdery_mildew a owl:NamedIndividual,
+        agro:Disease ;
+    rdfs:label "Powdery Mildew"@en ;
+    agro:affectsCrop agro:crop_chilli ;
+    agro:hasPathogenType agro:pathogentype_fungal ;
+    agro:hasPrevention agro:prevention_1db938c8d690e6b6275358696c661b6f01ae71d781fdabe279949737ab0172c8,
+        agro:prevention_64c5294fab5c1edb72014b494ff6ae95ff56a42041414dcb4f0a6c2fe85d9047 ;
+    agro:hasSymptom agro:symptom_brown_leaf_patches,
+        agro:symptom_premature_leaf_drop,
+        agro:symptom_white_powdery_growth,
+        agro:symptom_yellow_leaf_patches ;
+    agro:hasTreatment agro:treatment_20c811eec8ab53b1c25f18e0479935d07b4f684d246220db49c988eb30c2e7bd,
+        agro:treatment_65f07fb40e2295637041d8a49d2d7d6536f5c39821d0d86375e18029c11bb920 ;
+    agro:identifier "chilli_powdery_mildew" .
+
+agro:disease_potato_common_scab a owl:NamedIndividual,
+        agro:Disease ;
+    rdfs:label "Common Scab"@en ;
+    agro:affectsCrop agro:crop_potato ;
+    agro:hasPathogenType agro:pathogentype_bacterial ;
+    agro:hasPrevention agro:prevention_0b1e3558c8bbe11ca48e020172ed8298cbea029e672765e6cee34fcfbab4e640,
+        agro:prevention_70202639a6790ee4e86e435aaf954033f0e9642e610c6d60153714cc24f509c1 ;
+    agro:hasSymptom agro:symptom_corky_tuber_lesions,
+        agro:symptom_pitted_tuber_scabs,
+        agro:symptom_raised_tuber_scabs,
+        agro:symptom_rough_tuber_surface ;
+    agro:hasTreatment agro:treatment_a5f18bf073e25de75485f0b1ba627fd8fe1941bbf657e91afef6363873503a7e,
+        agro:treatment_b6ee87bbfb8607c29509b551f4ca2a77a9f531f65e992552948f11be439866e5 ;
+    agro:identifier "potato_common_scab" .
+
+agro:disease_potato_early_blight a owl:NamedIndividual,
+        agro:Disease ;
+    rdfs:label "Early Blight"@en ;
+    agro:affectsCrop agro:crop_potato ;
+    agro:hasPathogenType agro:pathogentype_fungal ;
+    agro:hasPrevention agro:prevention_13413d606ef2bbde5b69ce9556c8b7d660a5a959aaeabac4a8218476493df8a8,
+        agro:prevention_72a23c24694cac4a858b092b25a784bc4d9134ecc24913b4fd194cb5a544717d ;
+    agro:hasSymptom agro:symptom_concentric_ring_spots,
+        agro:symptom_dark_leaf_spots,
+        agro:symptom_leaf_yellowing,
+        agro:symptom_older_leaf_damage ;
+    agro:hasTreatment agro:treatment_72a23c24694cac4a858b092b25a784bc4d9134ecc24913b4fd194cb5a544717d,
+        agro:treatment_fdaa0ce1284d2a78dabfd6ae1466bd1c482a61476c08714399ca23db9ad3f8d1 ;
+    agro:identifier "potato_early_blight" .
+
+agro:disease_potato_late_blight a owl:NamedIndividual,
+        agro:Disease ;
+    rdfs:label "Late Blight"@en ;
+    agro:affectsCrop agro:crop_potato ;
+    agro:hasPathogenType agro:pathogentype_oomycete ;
+    agro:hasPrevention agro:prevention_3a41d5936d8af04e36aad982c39590fcbe07757c4c3df598eebccdfd3d1c0283,
+        agro:prevention_b91a78280b6c84c876b9495e843e1b61d6c82b92c42e59e6aba13014a0223c9c ;
+    agro:hasSymptom agro:symptom_brown_tuber_rot,
+        agro:symptom_dark_leaf_lesions,
+        agro:symptom_water_soaked_leaf_spots,
+        agro:symptom_white_leaf_underside_growth ;
+    agro:hasTreatment agro:treatment_cb3737c876f6e8bf469d9cb3ef436b2d234cd657005fff181839dc720bdc0a23,
+        agro:treatment_f51be723216896170a69da22d560fae91e70348a429160583ccbc5f411ba701d ;
+    agro:identifier "potato_late_blight" .
+
+agro:disease_rice_bacterial_leaf_blight a owl:NamedIndividual,
+        agro:Disease ;
+    rdfs:label "Bacterial Leaf Blight"@en ;
+    agro:affectsCrop agro:crop_rice ;
+    agro:hasPathogenType agro:pathogentype_bacterial ;
+    agro:hasPrevention agro:prevention_87ba378e6a6bdb55c9d5f50a9c3c9454248a1462b6e8dee9fc906f7bf351f340,
+        agro:prevention_b5d30e74410f11379f5eef34a0295a5e11cea564968c3bd689e587be5047a8b9 ;
+    agro:hasSymptom agro:symptom_leaf_tip_drying,
+        agro:symptom_seedling_wilting,
+        agro:symptom_water_soaked_leaf_margins,
+        agro:symptom_yellow_leaf_streaks ;
+    agro:hasTreatment agro:treatment_5ef2cd2052f8b79f091896c6ddd82ffed92bfb3c2360ce7f1f0f08e733d02701,
+        agro:treatment_9b24bc13a5c228c5264a31a1707b4af988c3f358f54f2215b48c0bf44ab59544 ;
+    agro:identifier "rice_bacterial_leaf_blight" .
+
+agro:disease_rice_blast a owl:NamedIndividual,
+        agro:Disease ;
+    rdfs:label "Rice Blast"@en ;
+    agro:affectsCrop agro:crop_rice ;
+    agro:hasPathogenType agro:pathogentype_fungal ;
+    agro:hasPrevention agro:prevention_e873ff58b0f61d3279be7ce167e707785e10c159b69d5fa31ca6461fc0a7aef5,
+        agro:prevention_f8bc6e1907c56c8e204a74b273189eae1ce05f3746874fe8b6a47e71582fc115 ;
+    agro:hasSymptom agro:symptom_brown_lesion_margins,
+        agro:symptom_grey_lesion_centres,
+        agro:symptom_neck_rot,
+        agro:symptom_spindle_shaped_lesions ;
+    agro:hasTreatment agro:treatment_1e901adc5b556ec787e0c1e4cf535d14b4931f04ac3b4c5eaf3913ac436d5c3e,
+        agro:treatment_f695113f7ceb616da85a49dd19a4e0537668e2a61efefac87049ee2d96ff7b11 ;
+    agro:identifier "rice_blast" .
+
+agro:disease_rice_brown_spot a owl:NamedIndividual,
+        agro:Disease ;
+    rdfs:label "Brown Spot"@en ;
+    agro:affectsCrop agro:crop_rice ;
+    agro:hasPathogenType agro:pathogentype_fungal ;
+    agro:hasPrevention agro:prevention_01c94839ff95f416e12cf61e76c9a3b4599bee077daa9127cbede3a5d437866a,
+        agro:prevention_1876adce36d8a8701135d119b8d905f1638223246d1b95c1970494d9a69e80ba ;
+    agro:hasSymptom agro:symptom_circular_brown_spots,
+        agro:symptom_dark_lesion_margins,
+        agro:symptom_grain_discoloration,
+        agro:symptom_oval_leaf_lesions ;
+    agro:hasTreatment agro:treatment_297c86201e085fcd84c7f4490adb5382bb752fad32172bb160aec74ed2d0edcc,
+        agro:treatment_f5c05c98b0bb5c2bceeedfcf0ed4171584934ea48bfffe22b2c045249433f0e0 ;
+    agro:identifier "rice_brown_spot" .
+
+agro:disease_tomato_bacterial_wilt a owl:NamedIndividual,
+        agro:Disease ;
+    rdfs:label "Bacterial Wilt"@en ;
+    agro:affectsCrop agro:crop_tomato ;
+    agro:hasPathogenType agro:pathogentype_bacterial ;
+    agro:hasPrevention agro:prevention_3287d9c0104c761831186a36505fce863424f376e13dd690aafa3e9f0281f18c,
+        agro:prevention_bb715a0fa33968e01b2e1c821e2850a4df5fc2e19e9ff7dbe027158d757fd7c8 ;
+    agro:hasSymptom agro:symptom_bacterial_ooze,
+        agro:symptom_permanent_wilting,
+        agro:symptom_sudden_wilting,
+        agro:symptom_vascular_discoloration ;
+    agro:hasTreatment agro:treatment_1bf008a6b625fb142f07b7c235bc63f0a14ab91c8341477c1ef401705dfb8eb7,
+        agro:treatment_986e05c33ee34383d29b4d2960b920ba65718473a0d6f0b3d5ae752970a5e866 ;
+    agro:identifier "tomato_bacterial_wilt" .
+
+agro:disease_tomato_early_blight a owl:NamedIndividual,
+        agro:Disease ;
+    rdfs:label "Early Blight"@en ;
+    agro:affectsCrop agro:crop_tomato ;
+    agro:hasPathogenType agro:pathogentype_fungal ;
+    agro:hasPrevention agro:prevention_11901d92f112de5610b2f271b0089699f1fac08c27f42b7c1efe3b8aaa0589aa,
+        agro:prevention_81772df812ad0b345d5364c39216453c7aa94e9f0058d1176a6b42aae5bb0808 ;
+    agro:hasSymptom agro:symptom_concentric_ring_spots,
+        agro:symptom_dark_leaf_spots,
+        agro:symptom_leaf_yellowing,
+        agro:symptom_stem_lesions ;
+    agro:hasTreatment agro:treatment_6fdc9331157764b1c550d7b6590dee2915f90d996744feb4ff5cfea6ebe220ab,
+        agro:treatment_fdaa0ce1284d2a78dabfd6ae1466bd1c482a61476c08714399ca23db9ad3f8d1 ;
+    agro:identifier "tomato_early_blight" .
+
+agro:disease_tomato_late_blight a owl:NamedIndividual,
+        agro:Disease ;
+    rdfs:label "Late Blight"@en ;
+    agro:affectsCrop agro:crop_tomato ;
+    agro:hasPathogenType agro:pathogentype_oomycete ;
+    agro:hasPrevention agro:prevention_26ca590df681ad78eef0971958f7dee90c22accec0a61ebfb3fc99ed82b2e80d,
+        agro:prevention_87835945dd7b35c5dd391f9911e55177a50ad2d2bc29859ca49c8e689ebd91ae ;
+    agro:hasSymptom agro:symptom_brown_fruit_lesions,
+        agro:symptom_dark_leaf_lesions,
+        agro:symptom_water_soaked_leaf_spots,
+        agro:symptom_white_leaf_underside_growth ;
+    agro:hasTreatment agro:treatment_02be2d024ac73b6ad3911bae3380118de932d7eec7875bf791814999f375ad0e,
+        agro:treatment_0cb9714c1f8fea6eec2fe8eb2ab6cf0b1b47c470ec3d966fb9012e9721d5ec99 ;
+    agro:identifier "tomato_late_blight" .
+
+agro:pathogentype_viral a owl:NamedIndividual,
+        agro:PathogenType ;
+    rdfs:label "Viral"@en ;
+    agro:identifier "viral" .
+
+agro:prevention_01c94839ff95f416e12cf61e76c9a3b4599bee077daa9127cbede3a5d437866a a owl:NamedIndividual,
+        agro:Prevention ;
+    rdfs:label "Maintain suitable soil fertility"@en ;
+    agro:identifier "01c94839ff95f416e12cf61e76c9a3b4599bee077daa9127cbede3a5d437866a" .
+
+agro:prevention_0b1e3558c8bbe11ca48e020172ed8298cbea029e672765e6cee34fcfbab4e640 a owl:NamedIndividual,
+        agro:Prevention ;
+    rdfs:label "Plan crop rotation and appropriate soil management"@en ;
+    agro:identifier "0b1e3558c8bbe11ca48e020172ed8298cbea029e672765e6cee34fcfbab4e640" .
+
+agro:prevention_11901d92f112de5610b2f271b0089699f1fac08c27f42b7c1efe3b8aaa0589aa a owl:NamedIndividual,
+        agro:Prevention ;
+    rdfs:label "Rotate crops with suitable non-host plants"@en ;
+    agro:identifier "11901d92f112de5610b2f271b0089699f1fac08c27f42b7c1efe3b8aaa0589aa" .
+
+agro:prevention_13413d606ef2bbde5b69ce9556c8b7d660a5a959aaeabac4a8218476493df8a8 a owl:NamedIndividual,
+        agro:Prevention ;
+    rdfs:label "Practise crop rotation"@en ;
+    agro:identifier "13413d606ef2bbde5b69ce9556c8b7d660a5a959aaeabac4a8218476493df8a8" .
+
+agro:prevention_1876adce36d8a8701135d119b8d905f1638223246d1b95c1970494d9a69e80ba a owl:NamedIndividual,
+        agro:Prevention ;
+    rdfs:label "Use certified healthy seed"@en ;
+    agro:identifier "1876adce36d8a8701135d119b8d905f1638223246d1b95c1970494d9a69e80ba" .
+
+agro:prevention_1db938c8d690e6b6275358696c661b6f01ae71d781fdabe279949737ab0172c8 a owl:NamedIndividual,
+        agro:Prevention ;
+    rdfs:label "Inspect foliage regularly for early symptoms"@en ;
+    agro:identifier "1db938c8d690e6b6275358696c661b6f01ae71d781fdabe279949737ab0172c8" .
+
+agro:prevention_26ca590df681ad78eef0971958f7dee90c22accec0a61ebfb3fc99ed82b2e80d a owl:NamedIndividual,
+        agro:Prevention ;
+    rdfs:label "Use healthy planting material"@en ;
+    agro:identifier "26ca590df681ad78eef0971958f7dee90c22accec0a61ebfb3fc99ed82b2e80d" .
+
+agro:prevention_3287d9c0104c761831186a36505fce863424f376e13dd690aafa3e9f0281f18c a owl:NamedIndividual,
+        agro:Prevention ;
+    rdfs:label "Grow locally recommended wilt-resistant varieties"@en ;
+    agro:identifier "3287d9c0104c761831186a36505fce863424f376e13dd690aafa3e9f0281f18c" .
+
+agro:prevention_3a41d5936d8af04e36aad982c39590fcbe07757c4c3df598eebccdfd3d1c0283 a owl:NamedIndividual,
+        agro:Prevention ;
+    rdfs:label "Select locally recommended resistant varieties"@en ;
+    agro:identifier "3a41d5936d8af04e36aad982c39590fcbe07757c4c3df598eebccdfd3d1c0283" .
+
+agro:prevention_64c5294fab5c1edb72014b494ff6ae95ff56a42041414dcb4f0a6c2fe85d9047 a owl:NamedIndividual,
+        agro:Prevention ;
+    rdfs:label "Select resistant cultivars where available"@en ;
+    agro:identifier "64c5294fab5c1edb72014b494ff6ae95ff56a42041414dcb4f0a6c2fe85d9047" .
+
+agro:prevention_70202639a6790ee4e86e435aaf954033f0e9642e610c6d60153714cc24f509c1 a owl:NamedIndividual,
+        agro:Prevention ;
+    rdfs:label "Use disease-free seed tubers"@en ;
+    agro:identifier "70202639a6790ee4e86e435aaf954033f0e9642e610c6d60153714cc24f509c1" .
+
+agro:prevention_72a23c24694cac4a858b092b25a784bc4d9134ecc24913b4fd194cb5a544717d a owl:NamedIndividual,
+        agro:Prevention ;
+    rdfs:label "Maintain balanced crop nutrition"@en ;
+    agro:identifier "72a23c24694cac4a858b092b25a784bc4d9134ecc24913b4fd194cb5a544717d" .
+
+agro:prevention_81772df812ad0b345d5364c39216453c7aa94e9f0058d1176a6b42aae5bb0808 a owl:NamedIndividual,
+        agro:Prevention ;
+    rdfs:label "Reduce prolonged leaf wetness"@en ;
+    agro:identifier "81772df812ad0b345d5364c39216453c7aa94e9f0058d1176a6b42aae5bb0808" .
+
+agro:prevention_87835945dd7b35c5dd391f9911e55177a50ad2d2bc29859ca49c8e689ebd91ae a owl:NamedIndividual,
+        agro:Prevention ;
+    rdfs:label "Monitor crops during cool and humid weather"@en ;
+    agro:identifier "87835945dd7b35c5dd391f9911e55177a50ad2d2bc29859ca49c8e689ebd91ae" .
+
+agro:prevention_87ba378e6a6bdb55c9d5f50a9c3c9454248a1462b6e8dee9fc906f7bf351f340 a owl:NamedIndividual,
+        agro:Prevention ;
+    rdfs:label "Maintain balanced fertilizer application"@en ;
+    agro:identifier "87ba378e6a6bdb55c9d5f50a9c3c9454248a1462b6e8dee9fc906f7bf351f340" .
+
+agro:prevention_b5d30e74410f11379f5eef34a0295a5e11cea564968c3bd689e587be5047a8b9 a owl:NamedIndividual,
+        agro:Prevention ;
+    rdfs:label "Select resistant rice varieties"@en ;
+    agro:identifier "b5d30e74410f11379f5eef34a0295a5e11cea564968c3bd689e587be5047a8b9" .
+
+agro:prevention_b91a78280b6c84c876b9495e843e1b61d6c82b92c42e59e6aba13014a0223c9c a owl:NamedIndividual,
+        agro:Prevention ;
+    rdfs:label "Plant certified disease-free seed tubers"@en ;
+    agro:identifier "b91a78280b6c84c876b9495e843e1b61d6c82b92c42e59e6aba13014a0223c9c" .
+
+agro:prevention_bb715a0fa33968e01b2e1c821e2850a4df5fc2e19e9ff7dbe027158d757fd7c8 a owl:NamedIndividual,
+        agro:Prevention ;
+    rdfs:label "Rotate with suitable non-host crops"@en ;
+    agro:identifier "bb715a0fa33968e01b2e1c821e2850a4df5fc2e19e9ff7dbe027158d757fd7c8" .
+
+agro:prevention_be99803557e136eb9921e11e00c0fd18b63f8e50ea582ae119055e402f155135 a owl:NamedIndividual,
+        agro:Prevention ;
+    rdfs:label "Maintain field sanitation"@en ;
+    agro:identifier "be99803557e136eb9921e11e00c0fd18b63f8e50ea582ae119055e402f155135" .
+
+agro:prevention_c5dd84b8d2c56e714dfa178a25354008a98b6994f3f1032e4b73fbc2fc403515 a owl:NamedIndividual,
+        agro:Prevention ;
+    rdfs:label "Protect nursery seedlings with insect-proof netting"@en ;
+    agro:identifier "c5dd84b8d2c56e714dfa178a25354008a98b6994f3f1032e4b73fbc2fc403515" .
+
+agro:prevention_d127fbd6a7a58b1d8715a2152b42699ceec8a55d6f9e9654f1c4c140142df6e8 a owl:NamedIndividual,
+        agro:Prevention ;
+    rdfs:label "Use healthy disease-free planting material"@en ;
+    agro:identifier "d127fbd6a7a58b1d8715a2152b42699ceec8a55d6f9e9654f1c4c140142df6e8" .
+
+agro:prevention_e873ff58b0f61d3279be7ce167e707785e10c159b69d5fa31ca6461fc0a7aef5 a owl:NamedIndividual,
+        agro:Prevention ;
+    rdfs:label "Use certified disease-free seed paddy"@en ;
+    agro:identifier "e873ff58b0f61d3279be7ce167e707785e10c159b69d5fa31ca6461fc0a7aef5" .
+
+agro:prevention_f8bc6e1907c56c8e204a74b273189eae1ce05f3746874fe8b6a47e71582fc115 a owl:NamedIndividual,
+        agro:Prevention ;
+    rdfs:label "Grow locally recommended resistant rice varieties"@en ;
+    agro:identifier "f8bc6e1907c56c8e204a74b273189eae1ce05f3746874fe8b6a47e71582fc115" .
+
+agro:prevention_f9c104e84d5383d2ba012fa55997cbcaa5d6e9c4809b11445ae553832c2149d6 a owl:NamedIndividual,
+        agro:Prevention ;
+    rdfs:label "Control weed hosts and monitor whitefly populations"@en ;
+    agro:identifier "f9c104e84d5383d2ba012fa55997cbcaa5d6e9c4809b11445ae553832c2149d6" .
+
+agro:symptom_bacterial_ooze a owl:NamedIndividual,
+        agro:Symptom ;
+    rdfs:label "Bacterial Ooze"@en ;
+    agro:identifier "bacterial_ooze" .
+
+agro:symptom_brown_fruit_lesions a owl:NamedIndividual,
+        agro:Symptom ;
+    rdfs:label "Brown Fruit Lesions"@en ;
+    agro:identifier "brown_fruit_lesions" .
+
+agro:symptom_brown_leaf_patches a owl:NamedIndividual,
+        agro:Symptom ;
+    rdfs:label "Brown Leaf Patches"@en ;
+    agro:identifier "brown_leaf_patches" .
+
+agro:symptom_brown_lesion_margins a owl:NamedIndividual,
+        agro:Symptom ;
+    rdfs:label "Brown Lesion Margins"@en ;
+    agro:identifier "brown_lesion_margins" .
+
+agro:symptom_brown_tuber_rot a owl:NamedIndividual,
+        agro:Symptom ;
+    rdfs:label "Brown Tuber Rot"@en ;
+    agro:identifier "brown_tuber_rot" .
+
+agro:symptom_circular_brown_spots a owl:NamedIndividual,
+        agro:Symptom ;
+    rdfs:label "Circular Brown Spots"@en ;
+    agro:identifier "circular_brown_spots" .
+
+agro:symptom_circular_fruit_spots a owl:NamedIndividual,
+        agro:Symptom ;
+    rdfs:label "Circular Fruit Spots"@en ;
+    agro:identifier "circular_fruit_spots" .
+
+agro:symptom_corky_tuber_lesions a owl:NamedIndividual,
+        agro:Symptom ;
+    rdfs:label "Corky Tuber Lesions"@en ;
+    agro:identifier "corky_tuber_lesions" .
+
+agro:symptom_dark_fruit_lesions a owl:NamedIndividual,
+        agro:Symptom ;
+    rdfs:label "Dark Fruit Lesions"@en ;
+    agro:identifier "dark_fruit_lesions" .
+
+agro:symptom_dark_lesion_margins a owl:NamedIndividual,
+        agro:Symptom ;
+    rdfs:label "Dark Lesion Margins"@en ;
+    agro:identifier "dark_lesion_margins" .
+
+agro:symptom_fruit_rot a owl:NamedIndividual,
+        agro:Symptom ;
+    rdfs:label "Fruit Rot"@en ;
+    agro:identifier "fruit_rot" .
+
+agro:symptom_grain_discoloration a owl:NamedIndividual,
+        agro:Symptom ;
+    rdfs:label "Grain Discoloration"@en ;
+    agro:identifier "grain_discoloration" .
+
+agro:symptom_grey_lesion_centres a owl:NamedIndividual,
+        agro:Symptom ;
+    rdfs:label "Grey Lesion Centres"@en ;
+    agro:identifier "grey_lesion_centres" .
+
+agro:symptom_leaf_curling a owl:NamedIndividual,
+        agro:Symptom ;
+    rdfs:label "Leaf Curling"@en ;
+    agro:identifier "leaf_curling" .
+
+agro:symptom_leaf_puckering a owl:NamedIndividual,
+        agro:Symptom ;
+    rdfs:label "Leaf Puckering"@en ;
+    agro:identifier "leaf_puckering" .
+
+agro:symptom_leaf_tip_drying a owl:NamedIndividual,
+        agro:Symptom ;
+    rdfs:label "Leaf Tip Drying"@en ;
+    agro:identifier "leaf_tip_drying" .
+
+agro:symptom_neck_rot a owl:NamedIndividual,
+        agro:Symptom ;
+    rdfs:label "Neck Rot"@en ;
+    agro:identifier "neck_rot" .
+
+agro:symptom_older_leaf_damage a owl:NamedIndividual,
+        agro:Symptom ;
+    rdfs:label "Older Leaf Damage"@en ;
+    agro:identifier "older_leaf_damage" .
+
+agro:symptom_oval_leaf_lesions a owl:NamedIndividual,
+        agro:Symptom ;
+    rdfs:label "Oval Leaf Lesions"@en ;
+    agro:identifier "oval_leaf_lesions" .
+
+agro:symptom_permanent_wilting a owl:NamedIndividual,
+        agro:Symptom ;
+    rdfs:label "Permanent Wilting"@en ;
+    agro:identifier "permanent_wilting" .
+
+agro:symptom_pitted_tuber_scabs a owl:NamedIndividual,
+        agro:Symptom ;
+    rdfs:label "Pitted Tuber Scabs"@en ;
+    agro:identifier "pitted_tuber_scabs" .
+
+agro:symptom_premature_leaf_drop a owl:NamedIndividual,
+        agro:Symptom ;
+    rdfs:label "Premature Leaf Drop"@en ;
+    agro:identifier "premature_leaf_drop" .
+
+agro:symptom_raised_tuber_scabs a owl:NamedIndividual,
+        agro:Symptom ;
+    rdfs:label "Raised Tuber Scabs"@en ;
+    agro:identifier "raised_tuber_scabs" .
+
+agro:symptom_reduced_leaf_size a owl:NamedIndividual,
+        agro:Symptom ;
+    rdfs:label "Reduced Leaf Size"@en ;
+    agro:identifier "reduced_leaf_size" .
+
+agro:symptom_rough_tuber_surface a owl:NamedIndividual,
+        agro:Symptom ;
+    rdfs:label "Rough Tuber Surface"@en ;
+    agro:identifier "rough_tuber_surface" .
+
+agro:symptom_seedling_wilting a owl:NamedIndividual,
+        agro:Symptom ;
+    rdfs:label "Seedling Wilting"@en ;
+    agro:identifier "seedling_wilting" .
+
+agro:symptom_spindle_shaped_lesions a owl:NamedIndividual,
+        agro:Symptom ;
+    rdfs:label "Spindle Shaped Lesions"@en ;
+    agro:identifier "spindle_shaped_lesions" .
+
+agro:symptom_stem_lesions a owl:NamedIndividual,
+        agro:Symptom ;
+    rdfs:label "Stem Lesions"@en ;
+    agro:identifier "stem_lesions" .
+
+agro:symptom_stunted_growth a owl:NamedIndividual,
+        agro:Symptom ;
+    rdfs:label "Stunted Growth"@en ;
+    agro:identifier "stunted_growth" .
+
+agro:symptom_sudden_wilting a owl:NamedIndividual,
+        agro:Symptom ;
+    rdfs:label "Sudden Wilting"@en ;
+    agro:identifier "sudden_wilting" .
+
+agro:symptom_sunken_fruit_lesions a owl:NamedIndividual,
+        agro:Symptom ;
+    rdfs:label "Sunken Fruit Lesions"@en ;
+    agro:identifier "sunken_fruit_lesions" .
+
+agro:symptom_vascular_discoloration a owl:NamedIndividual,
+        agro:Symptom ;
+    rdfs:label "Vascular Discoloration"@en ;
+    agro:identifier "vascular_discoloration" .
+
+agro:symptom_water_soaked_leaf_margins a owl:NamedIndividual,
+        agro:Symptom ;
+    rdfs:label "Water Soaked Leaf Margins"@en ;
+    agro:identifier "water_soaked_leaf_margins" .
+
+agro:symptom_white_powdery_growth a owl:NamedIndividual,
+        agro:Symptom ;
+    rdfs:label "White Powdery Growth"@en ;
+    agro:identifier "white_powdery_growth" .
+
+agro:symptom_yellow_leaf_patches a owl:NamedIndividual,
+        agro:Symptom ;
+    rdfs:label "Yellow Leaf Patches"@en ;
+    agro:identifier "yellow_leaf_patches" .
+
+agro:symptom_yellow_leaf_streaks a owl:NamedIndividual,
+        agro:Symptom ;
+    rdfs:label "Yellow Leaf Streaks"@en ;
+    agro:identifier "yellow_leaf_streaks" .
+
+agro:treatment_02be2d024ac73b6ad3911bae3380118de932d7eec7875bf791814999f375ad0e a owl:NamedIndividual,
+        agro:Treatment ;
+    rdfs:label "Avoid moving infected plant material to healthy areas"@en ;
+    agro:identifier "02be2d024ac73b6ad3911bae3380118de932d7eec7875bf791814999f375ad0e" .
+
+agro:treatment_0cb9714c1f8fea6eec2fe8eb2ab6cf0b1b47c470ec3d966fb9012e9721d5ec99 a owl:NamedIndividual,
+        agro:Treatment ;
+    rdfs:label "Seek prompt agricultural advice to limit disease spread"@en ;
+    agro:identifier "0cb9714c1f8fea6eec2fe8eb2ab6cf0b1b47c470ec3d966fb9012e9721d5ec99" .
+
+agro:treatment_1bf008a6b625fb142f07b7c235bc63f0a14ab91c8341477c1ef401705dfb8eb7 a owl:NamedIndividual,
+        agro:Treatment ;
+    rdfs:label "Avoid spreading contaminated soil and water"@en ;
+    agro:identifier "1bf008a6b625fb142f07b7c235bc63f0a14ab91c8341477c1ef401705dfb8eb7" .
+
+agro:treatment_1e901adc5b556ec787e0c1e4cf535d14b4931f04ac3b4c5eaf3913ac436d5c3e a owl:NamedIndividual,
+        agro:Treatment ;
+    rdfs:label "Avoid excessive nitrogen fertilizer"@en ;
+    agro:identifier "1e901adc5b556ec787e0c1e4cf535d14b4931f04ac3b4c5eaf3913ac436d5c3e" .
+
+agro:treatment_20c811eec8ab53b1c25f18e0479935d07b4f684d246220db49c988eb30c2e7bd a owl:NamedIndividual,
+        agro:Treatment ;
+    rdfs:label "Monitor affected foliage and disease progression"@en ;
+    agro:identifier "20c811eec8ab53b1c25f18e0479935d07b4f684d246220db49c988eb30c2e7bd" .
+
+agro:treatment_297c86201e085fcd84c7f4490adb5382bb752fad32172bb160aec74ed2d0edcc a owl:NamedIndividual,
+        agro:Treatment ;
+    rdfs:label "Correct nutrient deficiencies based on soil assessment"@en ;
+    agro:identifier "297c86201e085fcd84c7f4490adb5382bb752fad32172bb160aec74ed2d0edcc" .
+
+agro:treatment_325a4ebe24638a4679480699580e766d84969868c67374554b2a581855fb40d4 a owl:NamedIndividual,
+        agro:Treatment ;
+    rdfs:label "Remove infected fruits from the cultivation area"@en ;
+    agro:identifier "325a4ebe24638a4679480699580e766d84969868c67374554b2a581855fb40d4" .
+
+agro:treatment_35520e9d137e655efdd9935f98bd4b200342e00993c2093f912b22ef04caff60 a owl:NamedIndividual,
+        agro:Treatment ;
+    rdfs:label "Manage whitefly vectors using integrated pest management"@en ;
+    agro:identifier "35520e9d137e655efdd9935f98bd4b200342e00993c2093f912b22ef04caff60" .
+
+agro:treatment_5ef2cd2052f8b79f091896c6ddd82ffed92bfb3c2360ce7f1f0f08e733d02701 a owl:NamedIndividual,
+        agro:Treatment ;
+    rdfs:label "Seek agricultural advice on field water management"@en ;
+    agro:identifier "5ef2cd2052f8b79f091896c6ddd82ffed92bfb3c2360ce7f1f0f08e733d02701" .
+
+agro:treatment_65f07fb40e2295637041d8a49d2d7d6536f5c39821d0d86375e18029c11bb920 a owl:NamedIndividual,
+        agro:Treatment ;
+    rdfs:label "Seek advice on approved powdery mildew control"@en ;
+    agro:identifier "65f07fb40e2295637041d8a49d2d7d6536f5c39821d0d86375e18029c11bb920" .
+
+agro:treatment_6fdc9331157764b1c550d7b6590dee2915f90d996744feb4ff5cfea6ebe220ab a owl:NamedIndividual,
+        agro:Treatment ;
+    rdfs:label "Remove affected foliage where practical"@en ;
+    agro:identifier "6fdc9331157764b1c550d7b6590dee2915f90d996744feb4ff5cfea6ebe220ab" .
+
+agro:treatment_72a23c24694cac4a858b092b25a784bc4d9134ecc24913b4fd194cb5a544717d a owl:NamedIndividual,
+        agro:Treatment ;
+    rdfs:label "Maintain balanced crop nutrition"@en ;
+    agro:identifier "72a23c24694cac4a858b092b25a784bc4d9134ecc24913b4fd194cb5a544717d" .
+
+agro:treatment_8086566c9f161062d5c363e93cf57fa78f1e9bab555e852a17bb7c17d69a9c89 a owl:NamedIndividual,
+        agro:Treatment ;
+    rdfs:label "Remove severely infected plants following agricultural guidance"@en ;
+    agro:identifier "8086566c9f161062d5c363e93cf57fa78f1e9bab555e852a17bb7c17d69a9c89" .
+
+agro:treatment_986e05c33ee34383d29b4d2960b920ba65718473a0d6f0b3d5ae752970a5e866 a owl:NamedIndividual,
+        agro:Treatment ;
+    rdfs:label "Remove infected plants following local agricultural guidance"@en ;
+    agro:identifier "986e05c33ee34383d29b4d2960b920ba65718473a0d6f0b3d5ae752970a5e866" .
+
+agro:treatment_9b24bc13a5c228c5264a31a1707b4af988c3f358f54f2215b48c0bf44ab59544 a owl:NamedIndividual,
+        agro:Treatment ;
+    rdfs:label "Avoid excessive nitrogen application"@en ;
+    agro:identifier "9b24bc13a5c228c5264a31a1707b4af988c3f358f54f2215b48c0bf44ab59544" .
+
+agro:treatment_a5f18bf073e25de75485f0b1ba627fd8fe1941bbf657e91afef6363873503a7e a owl:NamedIndividual,
+        agro:Treatment ;
+    rdfs:label "Maintain suitable soil moisture during tuber development"@en ;
+    agro:identifier "a5f18bf073e25de75485f0b1ba627fd8fe1941bbf657e91afef6363873503a7e" .
+
+agro:treatment_b6ee87bbfb8607c29509b551f4ca2a77a9f531f65e992552948f11be439866e5 a owl:NamedIndividual,
+        agro:Treatment ;
+    rdfs:label "Assess soil pH before the next cultivation season"@en ;
+    agro:identifier "b6ee87bbfb8607c29509b551f4ca2a77a9f531f65e992552948f11be439866e5" .
+
+agro:treatment_cb3737c876f6e8bf469d9cb3ef436b2d234cd657005fff181839dc720bdc0a23 a owl:NamedIndividual,
+        agro:Treatment ;
+    rdfs:label "Avoid using infected tubers as planting material"@en ;
+    agro:identifier "cb3737c876f6e8bf469d9cb3ef436b2d234cd657005fff181839dc720bdc0a23" .
+
+agro:treatment_d7c8ffae662892abec50b6831b54b0ca8aca41e4c647f13d885be88063026227 a owl:NamedIndividual,
+        agro:Treatment ;
+    rdfs:label "Seek advice on approved disease control"@en ;
+    agro:identifier "d7c8ffae662892abec50b6831b54b0ca8aca41e4c647f13d885be88063026227" .
+
+agro:treatment_f51be723216896170a69da22d560fae91e70348a429160583ccbc5f411ba701d a owl:NamedIndividual,
+        agro:Treatment ;
+    rdfs:label "Seek urgent agricultural advice on disease containment"@en ;
+    agro:identifier "f51be723216896170a69da22d560fae91e70348a429160583ccbc5f411ba701d" .
+
+agro:treatment_f5c05c98b0bb5c2bceeedfcf0ed4171584934ea48bfffe22b2c045249433f0e0 a owl:NamedIndividual,
+        agro:Treatment ;
+    rdfs:label "Reduce crop water stress"@en ;
+    agro:identifier "f5c05c98b0bb5c2bceeedfcf0ed4171584934ea48bfffe22b2c045249433f0e0" .
+
+agro:treatment_f695113f7ceb616da85a49dd19a4e0537668e2a61efefac87049ee2d96ff7b11 a owl:NamedIndividual,
+        agro:Treatment ;
+    rdfs:label "Consult an agricultural officer about approved disease control"@en ;
+    agro:identifier "f695113f7ceb616da85a49dd19a4e0537668e2a61efefac87049ee2d96ff7b11" .
+
+agro:pathogentype_oomycete a owl:NamedIndividual,
+        agro:PathogenType ;
+    rdfs:label "Oomycete"@en ;
+    agro:identifier "oomycete" .
+
+agro:symptom_concentric_ring_spots a owl:NamedIndividual,
+        agro:Symptom ;
+    rdfs:label "Concentric Ring Spots"@en ;
+    agro:identifier "concentric_ring_spots" .
+
+agro:symptom_dark_leaf_lesions a owl:NamedIndividual,
+        agro:Symptom ;
+    rdfs:label "Dark Leaf Lesions"@en ;
+    agro:identifier "dark_leaf_lesions" .
+
+agro:symptom_dark_leaf_spots a owl:NamedIndividual,
+        agro:Symptom ;
+    rdfs:label "Dark Leaf Spots"@en ;
+    agro:identifier "dark_leaf_spots" .
+
+agro:symptom_leaf_yellowing a owl:NamedIndividual,
+        agro:Symptom ;
+    rdfs:label "Leaf Yellowing"@en ;
+    agro:identifier "leaf_yellowing" .
+
+agro:symptom_water_soaked_leaf_spots a owl:NamedIndividual,
+        agro:Symptom ;
+    rdfs:label "Water Soaked Leaf Spots"@en ;
+    agro:identifier "water_soaked_leaf_spots" .
+
+agro:symptom_white_leaf_underside_growth a owl:NamedIndividual,
+        agro:Symptom ;
+    rdfs:label "White Leaf Underside Growth"@en ;
+    agro:identifier "white_leaf_underside_growth" .
+
+agro:treatment_fdaa0ce1284d2a78dabfd6ae1466bd1c482a61476c08714399ca23db9ad3f8d1 a owl:NamedIndividual,
+        agro:Treatment ;
+    rdfs:label "Seek advice on approved fungicide treatment"@en ;
+    agro:identifier "fdaa0ce1284d2a78dabfd6ae1466bd1c482a61476c08714399ca23db9ad3f8d1" .
+
+agro:crop_chilli a owl:NamedIndividual,
+        agro:Crop ;
+    rdfs:label "Chilli"@en ;
+    agro:affectedBy agro:disease_chilli_anthracnose,
+        agro:disease_chilli_leaf_curl,
+        agro:disease_chilli_powdery_mildew ;
+    agro:cropCategory "vegetable" ;
+    agro:identifier "chilli" ;
+    agro:scientificName "Capsicum annuum" .
+
+agro:crop_potato a owl:NamedIndividual,
+        agro:Crop ;
+    rdfs:label "Potato"@en ;
+    agro:affectedBy agro:disease_potato_common_scab,
+        agro:disease_potato_early_blight,
+        agro:disease_potato_late_blight ;
+    agro:cropCategory "tuber" ;
+    agro:identifier "potato" ;
+    agro:scientificName "Solanum tuberosum" .
+
+agro:crop_rice a owl:NamedIndividual,
+        agro:Crop ;
+    rdfs:label "Rice"@en ;
+    agro:affectedBy agro:disease_rice_bacterial_leaf_blight,
+        agro:disease_rice_blast,
+        agro:disease_rice_brown_spot ;
+    agro:cropCategory "cereal" ;
+    agro:identifier "rice" ;
+    agro:scientificName "Oryza sativa" .
+
+agro:crop_tomato a owl:NamedIndividual,
+        agro:Crop ;
+    rdfs:label "Tomato"@en ;
+    agro:affectedBy agro:disease_tomato_bacterial_wilt,
+        agro:disease_tomato_early_blight,
+        agro:disease_tomato_late_blight ;
+    agro:cropCategory "vegetable" ;
+    agro:identifier "tomato" ;
+    agro:scientificName "Solanum lycopersicum" .
+
+agro:pathogentype_bacterial a owl:NamedIndividual,
+        agro:PathogenType ;
+    rdfs:label "Bacterial"@en ;
+    agro:identifier "bacterial" .
+
+agro:PathogenType a owl:Class ;
+    rdfs:label "PathogenType" .
+
+agro:pathogentype_fungal a owl:NamedIndividual,
+        agro:PathogenType ;
+    rdfs:label "Fungal"@en ;
+    agro:identifier "fungal" .
+
+agro:Crop a owl:Class ;
+    rdfs:label "Crop" .
+
+agro:Disease a owl:Class ;
+    rdfs:label "Disease" .
+
+agro:Treatment a owl:Class ;
+    rdfs:label "Treatment" .
+
+agro:Prevention a owl:Class ;
+    rdfs:label "Prevention" .
+
+agro:Symptom a owl:Class ;
+    rdfs:label "Symptom" .
+

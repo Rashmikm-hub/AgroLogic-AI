@@ -1,0 +1,260 @@
+{
+  "crops": [
+    {
+      "category":"cereal",
+      "id":"rice",
+      "name":"Rice",
+      "scientific_name":"Oryza sativa"
+    },
+    {
+      "category":"vegetable",
+      "id":"tomato",
+      "name":"Tomato",
+      "scientific_name":"Solanum lycopersicum"
+    },
+    {
+      "category":"vegetable",
+      "id":"chilli",
+      "name":"Chilli",
+      "scientific_name":"Capsicum annuum"
+    },
+    {
+      "category":"tuber",
+      "id":"potato",
+      "name":"Potato",
+      "scientific_name":"Solanum tuberosum"
+    }
+  ],
+  "diseases": [
+    {
+      "crop":"rice",
+      "id":"rice_blast",
+      "name":"Rice Blast",
+      "prevention": [
+	"Grow locally recommended resistant rice varieties",
+	"Use certified disease-free seed paddy"
+      ],
+      "symptoms": [
+	"spindle_shaped_lesions",
+	"grey_lesion_centres",
+	"brown_lesion_margins",
+	"neck_rot"
+      ],
+      "treatments": [
+	"Avoid excessive nitrogen fertilizer",
+	"Consult an agricultural officer about approved disease control"
+      ],
+      "type":"fungal"
+    },
+    {
+      "crop":"rice",
+      "id":"rice_bacterial_leaf_blight",
+      "name":"Bacterial Leaf Blight",
+      "prevention": [
+	"Select resistant rice varieties",
+	"Maintain balanced fertilizer application"
+      ],
+      "symptoms": [
+	"water_soaked_leaf_margins",
+	"yellow_leaf_streaks",
+	"leaf_tip_drying",
+	"seedling_wilting"
+      ],
+      "treatments": [
+	"Avoid excessive nitrogen application",
+	"Seek agricultural advice on field water management"
+      ],
+      "type":"bacterial"
+    },
+    {
+      "crop":"rice",
+      "id":"rice_brown_spot",
+      "name":"Brown Spot",
+      "prevention": ["Use certified healthy seed", "Maintain suitable soil fertility" ],
+      "symptoms": [
+	"circular_brown_spots",
+	"oval_leaf_lesions",
+	"dark_lesion_margins",
+	"grain_discoloration"
+      ],
+      "treatments": [
+	"Correct nutrient deficiencies based on soil assessment",
+	"Reduce crop water stress"
+      ],
+      "type":"fungal"
+    },
+    {
+      "crop":"tomato",
+      "id":"tomato_early_blight",
+      "name":"Early Blight",
+      "prevention": [
+	"Rotate crops with suitable non-host plants",
+	"Reduce prolonged leaf wetness"
+      ],
+      "symptoms": [
+	"concentric_ring_spots",
+	"dark_leaf_spots",
+	"leaf_yellowing",
+	"stem_lesions"
+      ],
+      "treatments": [
+	"Remove affected foliage where practical",
+	"Seek advice on approved fungicide treatment"
+      ],
+      "type":"fungal"
+    },
+    {
+      "crop":"tomato",
+      "id":"tomato_late_blight",
+      "name":"Late Blight",
+      "prevention": [
+	"Use healthy planting material",
+	"Monitor crops during cool and humid weather"
+      ],
+      "symptoms": [
+	"water_soaked_leaf_spots",
+	"dark_leaf_lesions",
+	"white_leaf_underside_growth",
+	"brown_fruit_lesions"
+      ],
+      "treatments": [
+	"Seek prompt agricultural advice to limit disease spread",
+	"Avoid moving infected plant material to healthy areas"
+      ],
+      "type":"oomycete"
+    },
+    {
+      "crop":"tomato",
+      "id":"tomato_bacterial_wilt",
+      "name":"Bacterial Wilt",
+      "prevention": [
+	"Grow locally recommended wilt-resistant varieties",
+	"Rotate with suitable non-host crops"
+      ],
+      "symptoms": [
+	"sudden_wilting",
+	"permanent_wilting",
+	"bacterial_ooze",
+	"vascular_discoloration"
+      ],
+      "treatments": [
+	"Remove infected plants following local agricultural guidance",
+	"Avoid spreading contaminated soil and water"
+      ],
+      "type":"bacterial"
+    },
+    {
+      "crop":"chilli",
+      "id":"chilli_anthracnose",
+      "name":"Anthracnose",
+      "prevention": [
+	"Use healthy disease-free planting material",
+	"Maintain field sanitation"
+      ],
+      "symptoms": [
+	"sunken_fruit_lesions",
+	"circular_fruit_spots",
+	"dark_fruit_lesions",
+	"fruit_rot"
+      ],
+      "treatments": [
+	"Remove infected fruits from the cultivation area",
+	"Seek advice on approved disease control"
+      ],
+      "type":"fungal"
+    },
+    {
+      "crop":"chilli",
+      "id":"chilli_leaf_curl",
+      "name":"Viral Leaf Curl",
+      "prevention": [
+	"Protect nursery seedlings with insect-proof netting",
+	"Control weed hosts and monitor whitefly populations"
+      ],
+      "symptoms": ["leaf_curling", "leaf_puckering", "reduced_leaf_size", "stunted_growth" ],
+      "treatments": [
+	"Remove severely infected plants following agricultural guidance",
+	"Manage whitefly vectors using integrated pest management"
+      ],
+      "type":"viral"
+    },
+    {
+      "crop":"chilli",
+      "id":"chilli_powdery_mildew",
+      "name":"Powdery Mildew",
+      "prevention": [
+	"Select resistant cultivars where available",
+	"Inspect foliage regularly for early symptoms"
+      ],
+      "symptoms": [
+	"white_powdery_growth",
+	"yellow_leaf_patches",
+	"brown_leaf_patches",
+	"premature_leaf_drop"
+      ],
+      "treatments": [
+	"Monitor affected foliage and disease progression",
+	"Seek advice on approved powdery mildew control"
+      ],
+      "type":"fungal"
+    },
+    {
+      "crop":"potato",
+      "id":"potato_early_blight",
+      "name":"Early Blight",
+      "prevention": ["Practise crop rotation", "Maintain balanced crop nutrition" ],
+      "symptoms": [
+	"concentric_ring_spots",
+	"dark_leaf_spots",
+	"leaf_yellowing",
+	"older_leaf_damage"
+      ],
+      "treatments": [
+	"Maintain balanced crop nutrition",
+	"Seek advice on approved fungicide treatment"
+      ],
+      "type":"fungal"
+    },
+    {
+      "crop":"potato",
+      "id":"potato_late_blight",
+      "name":"Late Blight",
+      "prevention": [
+	"Plant certified disease-free seed tubers",
+	"Select locally recommended resistant varieties"
+      ],
+      "symptoms": [
+	"water_soaked_leaf_spots",
+	"dark_leaf_lesions",
+	"white_leaf_underside_growth",
+	"brown_tuber_rot"
+      ],
+      "treatments": [
+	"Seek urgent agricultural advice on disease containment",
+	"Avoid using infected tubers as planting material"
+      ],
+      "type":"oomycete"
+    },
+    {
+      "crop":"potato",
+      "id":"potato_common_scab",
+      "name":"Common Scab",
+      "prevention": [
+	"Use disease-free seed tubers",
+	"Plan crop rotation and appropriate soil management"
+      ],
+      "symptoms": [
+	"corky_tuber_lesions",
+	"rough_tuber_surface",
+	"raised_tuber_scabs",
+	"pitted_tuber_scabs"
+      ],
+      "treatments": [
+	"Maintain suitable soil moisture during tuber development",
+	"Assess soil pH before the next cultivation season"
+      ],
+      "type":"bacterial"
+    }
+  ],
+  "system":"AgroLogic AI"
+}
