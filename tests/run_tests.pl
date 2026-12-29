@@ -17,3 +17,5 @@ run_all_tests :-
         writeln('FAIL: One or more automated tests failed.'),
         halt(1)
     ).
+
+:- ensure_loaded('test_follow_up.pl').
