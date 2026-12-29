@@ -19,3 +19,5 @@ run_all_tests :-
     ).
 
 :- ensure_loaded('test_follow_up.pl').
+
+:- ensure_loaded('test_disease_comparison.pl').
