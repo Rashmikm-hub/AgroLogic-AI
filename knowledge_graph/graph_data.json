@@ -1,0 +1,1747 @@
+{
+  "name": "AgroLogic AI Knowledge Graph",
+  "version": "1.0.0",
+  "nodes": [
+    {
+      "id": "https://example.org/agrologic-ai#crop_chilli",
+      "identifier": "chilli",
+      "label": "Chilli",
+      "type": "Crop",
+      "color": "#22c55e",
+      "size": 35,
+      "scientific_name": "Capsicum annuum",
+      "crop_category": "vegetable"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#crop_potato",
+      "identifier": "potato",
+      "label": "Potato",
+      "type": "Crop",
+      "color": "#22c55e",
+      "size": 35,
+      "scientific_name": "Solanum tuberosum",
+      "crop_category": "tuber"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#crop_rice",
+      "identifier": "rice",
+      "label": "Rice",
+      "type": "Crop",
+      "color": "#22c55e",
+      "size": 35,
+      "scientific_name": "Oryza sativa",
+      "crop_category": "cereal"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#crop_tomato",
+      "identifier": "tomato",
+      "label": "Tomato",
+      "type": "Crop",
+      "color": "#22c55e",
+      "size": 35,
+      "scientific_name": "Solanum lycopersicum",
+      "crop_category": "vegetable"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_chilli_anthracnose",
+      "identifier": "chilli_anthracnose",
+      "label": "Anthracnose",
+      "type": "Disease",
+      "color": "#ef4444",
+      "size": 28
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_chilli_leaf_curl",
+      "identifier": "chilli_leaf_curl",
+      "label": "Viral Leaf Curl",
+      "type": "Disease",
+      "color": "#ef4444",
+      "size": 28
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_chilli_powdery_mildew",
+      "identifier": "chilli_powdery_mildew",
+      "label": "Powdery Mildew",
+      "type": "Disease",
+      "color": "#ef4444",
+      "size": 28
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_potato_common_scab",
+      "identifier": "potato_common_scab",
+      "label": "Common Scab",
+      "type": "Disease",
+      "color": "#ef4444",
+      "size": 28
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_potato_early_blight",
+      "identifier": "potato_early_blight",
+      "label": "Early Blight",
+      "type": "Disease",
+      "color": "#ef4444",
+      "size": 28
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_potato_late_blight",
+      "identifier": "potato_late_blight",
+      "label": "Late Blight",
+      "type": "Disease",
+      "color": "#ef4444",
+      "size": 28
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_rice_bacterial_leaf_blight",
+      "identifier": "rice_bacterial_leaf_blight",
+      "label": "Bacterial Leaf Blight",
+      "type": "Disease",
+      "color": "#ef4444",
+      "size": 28
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_rice_blast",
+      "identifier": "rice_blast",
+      "label": "Rice Blast",
+      "type": "Disease",
+      "color": "#ef4444",
+      "size": 28
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_rice_brown_spot",
+      "identifier": "rice_brown_spot",
+      "label": "Brown Spot",
+      "type": "Disease",
+      "color": "#ef4444",
+      "size": 28
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_tomato_bacterial_wilt",
+      "identifier": "tomato_bacterial_wilt",
+      "label": "Bacterial Wilt",
+      "type": "Disease",
+      "color": "#ef4444",
+      "size": 28
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_tomato_early_blight",
+      "identifier": "tomato_early_blight",
+      "label": "Early Blight",
+      "type": "Disease",
+      "color": "#ef4444",
+      "size": 28
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_tomato_late_blight",
+      "identifier": "tomato_late_blight",
+      "label": "Late Blight",
+      "type": "Disease",
+      "color": "#ef4444",
+      "size": 28
+    },
+    {
+      "id": "https://example.org/agrologic-ai#symptom_bacterial_ooze",
+      "identifier": "bacterial_ooze",
+      "label": "Bacterial Ooze",
+      "type": "Symptom",
+      "color": "#f59e0b",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#symptom_brown_fruit_lesions",
+      "identifier": "brown_fruit_lesions",
+      "label": "Brown Fruit Lesions",
+      "type": "Symptom",
+      "color": "#f59e0b",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#symptom_brown_leaf_patches",
+      "identifier": "brown_leaf_patches",
+      "label": "Brown Leaf Patches",
+      "type": "Symptom",
+      "color": "#f59e0b",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#symptom_brown_lesion_margins",
+      "identifier": "brown_lesion_margins",
+      "label": "Brown Lesion Margins",
+      "type": "Symptom",
+      "color": "#f59e0b",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#symptom_brown_tuber_rot",
+      "identifier": "brown_tuber_rot",
+      "label": "Brown Tuber Rot",
+      "type": "Symptom",
+      "color": "#f59e0b",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#symptom_circular_brown_spots",
+      "identifier": "circular_brown_spots",
+      "label": "Circular Brown Spots",
+      "type": "Symptom",
+      "color": "#f59e0b",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#symptom_circular_fruit_spots",
+      "identifier": "circular_fruit_spots",
+      "label": "Circular Fruit Spots",
+      "type": "Symptom",
+      "color": "#f59e0b",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#symptom_concentric_ring_spots",
+      "identifier": "concentric_ring_spots",
+      "label": "Concentric Ring Spots",
+      "type": "Symptom",
+      "color": "#f59e0b",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#symptom_corky_tuber_lesions",
+      "identifier": "corky_tuber_lesions",
+      "label": "Corky Tuber Lesions",
+      "type": "Symptom",
+      "color": "#f59e0b",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#symptom_dark_fruit_lesions",
+      "identifier": "dark_fruit_lesions",
+      "label": "Dark Fruit Lesions",
+      "type": "Symptom",
+      "color": "#f59e0b",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#symptom_dark_leaf_lesions",
+      "identifier": "dark_leaf_lesions",
+      "label": "Dark Leaf Lesions",
+      "type": "Symptom",
+      "color": "#f59e0b",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#symptom_dark_leaf_spots",
+      "identifier": "dark_leaf_spots",
+      "label": "Dark Leaf Spots",
+      "type": "Symptom",
+      "color": "#f59e0b",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#symptom_dark_lesion_margins",
+      "identifier": "dark_lesion_margins",
+      "label": "Dark Lesion Margins",
+      "type": "Symptom",
+      "color": "#f59e0b",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#symptom_fruit_rot",
+      "identifier": "fruit_rot",
+      "label": "Fruit Rot",
+      "type": "Symptom",
+      "color": "#f59e0b",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#symptom_grain_discoloration",
+      "identifier": "grain_discoloration",
+      "label": "Grain Discoloration",
+      "type": "Symptom",
+      "color": "#f59e0b",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#symptom_grey_lesion_centres",
+      "identifier": "grey_lesion_centres",
+      "label": "Grey Lesion Centres",
+      "type": "Symptom",
+      "color": "#f59e0b",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#symptom_leaf_curling",
+      "identifier": "leaf_curling",
+      "label": "Leaf Curling",
+      "type": "Symptom",
+      "color": "#f59e0b",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#symptom_leaf_puckering",
+      "identifier": "leaf_puckering",
+      "label": "Leaf Puckering",
+      "type": "Symptom",
+      "color": "#f59e0b",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#symptom_leaf_tip_drying",
+      "identifier": "leaf_tip_drying",
+      "label": "Leaf Tip Drying",
+      "type": "Symptom",
+      "color": "#f59e0b",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#symptom_leaf_yellowing",
+      "identifier": "leaf_yellowing",
+      "label": "Leaf Yellowing",
+      "type": "Symptom",
+      "color": "#f59e0b",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#symptom_neck_rot",
+      "identifier": "neck_rot",
+      "label": "Neck Rot",
+      "type": "Symptom",
+      "color": "#f59e0b",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#symptom_older_leaf_damage",
+      "identifier": "older_leaf_damage",
+      "label": "Older Leaf Damage",
+      "type": "Symptom",
+      "color": "#f59e0b",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#symptom_oval_leaf_lesions",
+      "identifier": "oval_leaf_lesions",
+      "label": "Oval Leaf Lesions",
+      "type": "Symptom",
+      "color": "#f59e0b",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#symptom_permanent_wilting",
+      "identifier": "permanent_wilting",
+      "label": "Permanent Wilting",
+      "type": "Symptom",
+      "color": "#f59e0b",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#symptom_pitted_tuber_scabs",
+      "identifier": "pitted_tuber_scabs",
+      "label": "Pitted Tuber Scabs",
+      "type": "Symptom",
+      "color": "#f59e0b",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#symptom_premature_leaf_drop",
+      "identifier": "premature_leaf_drop",
+      "label": "Premature Leaf Drop",
+      "type": "Symptom",
+      "color": "#f59e0b",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#symptom_raised_tuber_scabs",
+      "identifier": "raised_tuber_scabs",
+      "label": "Raised Tuber Scabs",
+      "type": "Symptom",
+      "color": "#f59e0b",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#symptom_reduced_leaf_size",
+      "identifier": "reduced_leaf_size",
+      "label": "Reduced Leaf Size",
+      "type": "Symptom",
+      "color": "#f59e0b",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#symptom_rough_tuber_surface",
+      "identifier": "rough_tuber_surface",
+      "label": "Rough Tuber Surface",
+      "type": "Symptom",
+      "color": "#f59e0b",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#symptom_seedling_wilting",
+      "identifier": "seedling_wilting",
+      "label": "Seedling Wilting",
+      "type": "Symptom",
+      "color": "#f59e0b",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#symptom_spindle_shaped_lesions",
+      "identifier": "spindle_shaped_lesions",
+      "label": "Spindle Shaped Lesions",
+      "type": "Symptom",
+      "color": "#f59e0b",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#symptom_stem_lesions",
+      "identifier": "stem_lesions",
+      "label": "Stem Lesions",
+      "type": "Symptom",
+      "color": "#f59e0b",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#symptom_stunted_growth",
+      "identifier": "stunted_growth",
+      "label": "Stunted Growth",
+      "type": "Symptom",
+      "color": "#f59e0b",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#symptom_sudden_wilting",
+      "identifier": "sudden_wilting",
+      "label": "Sudden Wilting",
+      "type": "Symptom",
+      "color": "#f59e0b",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#symptom_sunken_fruit_lesions",
+      "identifier": "sunken_fruit_lesions",
+      "label": "Sunken Fruit Lesions",
+      "type": "Symptom",
+      "color": "#f59e0b",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#symptom_vascular_discoloration",
+      "identifier": "vascular_discoloration",
+      "label": "Vascular Discoloration",
+      "type": "Symptom",
+      "color": "#f59e0b",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#symptom_water_soaked_leaf_margins",
+      "identifier": "water_soaked_leaf_margins",
+      "label": "Water Soaked Leaf Margins",
+      "type": "Symptom",
+      "color": "#f59e0b",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#symptom_water_soaked_leaf_spots",
+      "identifier": "water_soaked_leaf_spots",
+      "label": "Water Soaked Leaf Spots",
+      "type": "Symptom",
+      "color": "#f59e0b",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#symptom_white_leaf_underside_growth",
+      "identifier": "white_leaf_underside_growth",
+      "label": "White Leaf Underside Growth",
+      "type": "Symptom",
+      "color": "#f59e0b",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#symptom_white_powdery_growth",
+      "identifier": "white_powdery_growth",
+      "label": "White Powdery Growth",
+      "type": "Symptom",
+      "color": "#f59e0b",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#symptom_yellow_leaf_patches",
+      "identifier": "yellow_leaf_patches",
+      "label": "Yellow Leaf Patches",
+      "type": "Symptom",
+      "color": "#f59e0b",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#symptom_yellow_leaf_streaks",
+      "identifier": "yellow_leaf_streaks",
+      "label": "Yellow Leaf Streaks",
+      "type": "Symptom",
+      "color": "#f59e0b",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#treatment_02be2d024ac73b6ad3911bae3380118de932d7eec7875bf791814999f375ad0e",
+      "identifier": "02be2d024ac73b6ad3911bae3380118de932d7eec7875bf791814999f375ad0e",
+      "label": "Avoid moving infected plant material to healthy areas",
+      "type": "Treatment",
+      "color": "#3b82f6",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#treatment_0cb9714c1f8fea6eec2fe8eb2ab6cf0b1b47c470ec3d966fb9012e9721d5ec99",
+      "identifier": "0cb9714c1f8fea6eec2fe8eb2ab6cf0b1b47c470ec3d966fb9012e9721d5ec99",
+      "label": "Seek prompt agricultural advice to limit disease spread",
+      "type": "Treatment",
+      "color": "#3b82f6",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#treatment_1bf008a6b625fb142f07b7c235bc63f0a14ab91c8341477c1ef401705dfb8eb7",
+      "identifier": "1bf008a6b625fb142f07b7c235bc63f0a14ab91c8341477c1ef401705dfb8eb7",
+      "label": "Avoid spreading contaminated soil and water",
+      "type": "Treatment",
+      "color": "#3b82f6",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#treatment_1e901adc5b556ec787e0c1e4cf535d14b4931f04ac3b4c5eaf3913ac436d5c3e",
+      "identifier": "1e901adc5b556ec787e0c1e4cf535d14b4931f04ac3b4c5eaf3913ac436d5c3e",
+      "label": "Avoid excessive nitrogen fertilizer",
+      "type": "Treatment",
+      "color": "#3b82f6",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#treatment_20c811eec8ab53b1c25f18e0479935d07b4f684d246220db49c988eb30c2e7bd",
+      "identifier": "20c811eec8ab53b1c25f18e0479935d07b4f684d246220db49c988eb30c2e7bd",
+      "label": "Monitor affected foliage and disease progression",
+      "type": "Treatment",
+      "color": "#3b82f6",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#treatment_297c86201e085fcd84c7f4490adb5382bb752fad32172bb160aec74ed2d0edcc",
+      "identifier": "297c86201e085fcd84c7f4490adb5382bb752fad32172bb160aec74ed2d0edcc",
+      "label": "Correct nutrient deficiencies based on soil assessment",
+      "type": "Treatment",
+      "color": "#3b82f6",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#treatment_325a4ebe24638a4679480699580e766d84969868c67374554b2a581855fb40d4",
+      "identifier": "325a4ebe24638a4679480699580e766d84969868c67374554b2a581855fb40d4",
+      "label": "Remove infected fruits from the cultivation area",
+      "type": "Treatment",
+      "color": "#3b82f6",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#treatment_35520e9d137e655efdd9935f98bd4b200342e00993c2093f912b22ef04caff60",
+      "identifier": "35520e9d137e655efdd9935f98bd4b200342e00993c2093f912b22ef04caff60",
+      "label": "Manage whitefly vectors using integrated pest management",
+      "type": "Treatment",
+      "color": "#3b82f6",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#treatment_5ef2cd2052f8b79f091896c6ddd82ffed92bfb3c2360ce7f1f0f08e733d02701",
+      "identifier": "5ef2cd2052f8b79f091896c6ddd82ffed92bfb3c2360ce7f1f0f08e733d02701",
+      "label": "Seek agricultural advice on field water management",
+      "type": "Treatment",
+      "color": "#3b82f6",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#treatment_65f07fb40e2295637041d8a49d2d7d6536f5c39821d0d86375e18029c11bb920",
+      "identifier": "65f07fb40e2295637041d8a49d2d7d6536f5c39821d0d86375e18029c11bb920",
+      "label": "Seek advice on approved powdery mildew control",
+      "type": "Treatment",
+      "color": "#3b82f6",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#treatment_6fdc9331157764b1c550d7b6590dee2915f90d996744feb4ff5cfea6ebe220ab",
+      "identifier": "6fdc9331157764b1c550d7b6590dee2915f90d996744feb4ff5cfea6ebe220ab",
+      "label": "Remove affected foliage where practical",
+      "type": "Treatment",
+      "color": "#3b82f6",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#treatment_72a23c24694cac4a858b092b25a784bc4d9134ecc24913b4fd194cb5a544717d",
+      "identifier": "72a23c24694cac4a858b092b25a784bc4d9134ecc24913b4fd194cb5a544717d",
+      "label": "Maintain balanced crop nutrition",
+      "type": "Treatment",
+      "color": "#3b82f6",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#treatment_8086566c9f161062d5c363e93cf57fa78f1e9bab555e852a17bb7c17d69a9c89",
+      "identifier": "8086566c9f161062d5c363e93cf57fa78f1e9bab555e852a17bb7c17d69a9c89",
+      "label": "Remove severely infected plants following agricultural guidance",
+      "type": "Treatment",
+      "color": "#3b82f6",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#treatment_986e05c33ee34383d29b4d2960b920ba65718473a0d6f0b3d5ae752970a5e866",
+      "identifier": "986e05c33ee34383d29b4d2960b920ba65718473a0d6f0b3d5ae752970a5e866",
+      "label": "Remove infected plants following local agricultural guidance",
+      "type": "Treatment",
+      "color": "#3b82f6",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#treatment_9b24bc13a5c228c5264a31a1707b4af988c3f358f54f2215b48c0bf44ab59544",
+      "identifier": "9b24bc13a5c228c5264a31a1707b4af988c3f358f54f2215b48c0bf44ab59544",
+      "label": "Avoid excessive nitrogen application",
+      "type": "Treatment",
+      "color": "#3b82f6",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#treatment_a5f18bf073e25de75485f0b1ba627fd8fe1941bbf657e91afef6363873503a7e",
+      "identifier": "a5f18bf073e25de75485f0b1ba627fd8fe1941bbf657e91afef6363873503a7e",
+      "label": "Maintain suitable soil moisture during tuber development",
+      "type": "Treatment",
+      "color": "#3b82f6",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#treatment_b6ee87bbfb8607c29509b551f4ca2a77a9f531f65e992552948f11be439866e5",
+      "identifier": "b6ee87bbfb8607c29509b551f4ca2a77a9f531f65e992552948f11be439866e5",
+      "label": "Assess soil pH before the next cultivation season",
+      "type": "Treatment",
+      "color": "#3b82f6",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#treatment_cb3737c876f6e8bf469d9cb3ef436b2d234cd657005fff181839dc720bdc0a23",
+      "identifier": "cb3737c876f6e8bf469d9cb3ef436b2d234cd657005fff181839dc720bdc0a23",
+      "label": "Avoid using infected tubers as planting material",
+      "type": "Treatment",
+      "color": "#3b82f6",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#treatment_d7c8ffae662892abec50b6831b54b0ca8aca41e4c647f13d885be88063026227",
+      "identifier": "d7c8ffae662892abec50b6831b54b0ca8aca41e4c647f13d885be88063026227",
+      "label": "Seek advice on approved disease control",
+      "type": "Treatment",
+      "color": "#3b82f6",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#treatment_f51be723216896170a69da22d560fae91e70348a429160583ccbc5f411ba701d",
+      "identifier": "f51be723216896170a69da22d560fae91e70348a429160583ccbc5f411ba701d",
+      "label": "Seek urgent agricultural advice on disease containment",
+      "type": "Treatment",
+      "color": "#3b82f6",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#treatment_f5c05c98b0bb5c2bceeedfcf0ed4171584934ea48bfffe22b2c045249433f0e0",
+      "identifier": "f5c05c98b0bb5c2bceeedfcf0ed4171584934ea48bfffe22b2c045249433f0e0",
+      "label": "Reduce crop water stress",
+      "type": "Treatment",
+      "color": "#3b82f6",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#treatment_f695113f7ceb616da85a49dd19a4e0537668e2a61efefac87049ee2d96ff7b11",
+      "identifier": "f695113f7ceb616da85a49dd19a4e0537668e2a61efefac87049ee2d96ff7b11",
+      "label": "Consult an agricultural officer about approved disease control",
+      "type": "Treatment",
+      "color": "#3b82f6",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#treatment_fdaa0ce1284d2a78dabfd6ae1466bd1c482a61476c08714399ca23db9ad3f8d1",
+      "identifier": "fdaa0ce1284d2a78dabfd6ae1466bd1c482a61476c08714399ca23db9ad3f8d1",
+      "label": "Seek advice on approved fungicide treatment",
+      "type": "Treatment",
+      "color": "#3b82f6",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#prevention_01c94839ff95f416e12cf61e76c9a3b4599bee077daa9127cbede3a5d437866a",
+      "identifier": "01c94839ff95f416e12cf61e76c9a3b4599bee077daa9127cbede3a5d437866a",
+      "label": "Maintain suitable soil fertility",
+      "type": "Prevention",
+      "color": "#06b6d4",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#prevention_0b1e3558c8bbe11ca48e020172ed8298cbea029e672765e6cee34fcfbab4e640",
+      "identifier": "0b1e3558c8bbe11ca48e020172ed8298cbea029e672765e6cee34fcfbab4e640",
+      "label": "Plan crop rotation and appropriate soil management",
+      "type": "Prevention",
+      "color": "#06b6d4",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#prevention_11901d92f112de5610b2f271b0089699f1fac08c27f42b7c1efe3b8aaa0589aa",
+      "identifier": "11901d92f112de5610b2f271b0089699f1fac08c27f42b7c1efe3b8aaa0589aa",
+      "label": "Rotate crops with suitable non-host plants",
+      "type": "Prevention",
+      "color": "#06b6d4",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#prevention_13413d606ef2bbde5b69ce9556c8b7d660a5a959aaeabac4a8218476493df8a8",
+      "identifier": "13413d606ef2bbde5b69ce9556c8b7d660a5a959aaeabac4a8218476493df8a8",
+      "label": "Practise crop rotation",
+      "type": "Prevention",
+      "color": "#06b6d4",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#prevention_1876adce36d8a8701135d119b8d905f1638223246d1b95c1970494d9a69e80ba",
+      "identifier": "1876adce36d8a8701135d119b8d905f1638223246d1b95c1970494d9a69e80ba",
+      "label": "Use certified healthy seed",
+      "type": "Prevention",
+      "color": "#06b6d4",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#prevention_1db938c8d690e6b6275358696c661b6f01ae71d781fdabe279949737ab0172c8",
+      "identifier": "1db938c8d690e6b6275358696c661b6f01ae71d781fdabe279949737ab0172c8",
+      "label": "Inspect foliage regularly for early symptoms",
+      "type": "Prevention",
+      "color": "#06b6d4",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#prevention_26ca590df681ad78eef0971958f7dee90c22accec0a61ebfb3fc99ed82b2e80d",
+      "identifier": "26ca590df681ad78eef0971958f7dee90c22accec0a61ebfb3fc99ed82b2e80d",
+      "label": "Use healthy planting material",
+      "type": "Prevention",
+      "color": "#06b6d4",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#prevention_3287d9c0104c761831186a36505fce863424f376e13dd690aafa3e9f0281f18c",
+      "identifier": "3287d9c0104c761831186a36505fce863424f376e13dd690aafa3e9f0281f18c",
+      "label": "Grow locally recommended wilt-resistant varieties",
+      "type": "Prevention",
+      "color": "#06b6d4",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#prevention_3a41d5936d8af04e36aad982c39590fcbe07757c4c3df598eebccdfd3d1c0283",
+      "identifier": "3a41d5936d8af04e36aad982c39590fcbe07757c4c3df598eebccdfd3d1c0283",
+      "label": "Select locally recommended resistant varieties",
+      "type": "Prevention",
+      "color": "#06b6d4",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#prevention_64c5294fab5c1edb72014b494ff6ae95ff56a42041414dcb4f0a6c2fe85d9047",
+      "identifier": "64c5294fab5c1edb72014b494ff6ae95ff56a42041414dcb4f0a6c2fe85d9047",
+      "label": "Select resistant cultivars where available",
+      "type": "Prevention",
+      "color": "#06b6d4",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#prevention_70202639a6790ee4e86e435aaf954033f0e9642e610c6d60153714cc24f509c1",
+      "identifier": "70202639a6790ee4e86e435aaf954033f0e9642e610c6d60153714cc24f509c1",
+      "label": "Use disease-free seed tubers",
+      "type": "Prevention",
+      "color": "#06b6d4",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#prevention_72a23c24694cac4a858b092b25a784bc4d9134ecc24913b4fd194cb5a544717d",
+      "identifier": "72a23c24694cac4a858b092b25a784bc4d9134ecc24913b4fd194cb5a544717d",
+      "label": "Maintain balanced crop nutrition",
+      "type": "Prevention",
+      "color": "#06b6d4",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#prevention_81772df812ad0b345d5364c39216453c7aa94e9f0058d1176a6b42aae5bb0808",
+      "identifier": "81772df812ad0b345d5364c39216453c7aa94e9f0058d1176a6b42aae5bb0808",
+      "label": "Reduce prolonged leaf wetness",
+      "type": "Prevention",
+      "color": "#06b6d4",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#prevention_87835945dd7b35c5dd391f9911e55177a50ad2d2bc29859ca49c8e689ebd91ae",
+      "identifier": "87835945dd7b35c5dd391f9911e55177a50ad2d2bc29859ca49c8e689ebd91ae",
+      "label": "Monitor crops during cool and humid weather",
+      "type": "Prevention",
+      "color": "#06b6d4",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#prevention_87ba378e6a6bdb55c9d5f50a9c3c9454248a1462b6e8dee9fc906f7bf351f340",
+      "identifier": "87ba378e6a6bdb55c9d5f50a9c3c9454248a1462b6e8dee9fc906f7bf351f340",
+      "label": "Maintain balanced fertilizer application",
+      "type": "Prevention",
+      "color": "#06b6d4",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#prevention_b5d30e74410f11379f5eef34a0295a5e11cea564968c3bd689e587be5047a8b9",
+      "identifier": "b5d30e74410f11379f5eef34a0295a5e11cea564968c3bd689e587be5047a8b9",
+      "label": "Select resistant rice varieties",
+      "type": "Prevention",
+      "color": "#06b6d4",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#prevention_b91a78280b6c84c876b9495e843e1b61d6c82b92c42e59e6aba13014a0223c9c",
+      "identifier": "b91a78280b6c84c876b9495e843e1b61d6c82b92c42e59e6aba13014a0223c9c",
+      "label": "Plant certified disease-free seed tubers",
+      "type": "Prevention",
+      "color": "#06b6d4",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#prevention_bb715a0fa33968e01b2e1c821e2850a4df5fc2e19e9ff7dbe027158d757fd7c8",
+      "identifier": "bb715a0fa33968e01b2e1c821e2850a4df5fc2e19e9ff7dbe027158d757fd7c8",
+      "label": "Rotate with suitable non-host crops",
+      "type": "Prevention",
+      "color": "#06b6d4",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#prevention_be99803557e136eb9921e11e00c0fd18b63f8e50ea582ae119055e402f155135",
+      "identifier": "be99803557e136eb9921e11e00c0fd18b63f8e50ea582ae119055e402f155135",
+      "label": "Maintain field sanitation",
+      "type": "Prevention",
+      "color": "#06b6d4",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#prevention_c5dd84b8d2c56e714dfa178a25354008a98b6994f3f1032e4b73fbc2fc403515",
+      "identifier": "c5dd84b8d2c56e714dfa178a25354008a98b6994f3f1032e4b73fbc2fc403515",
+      "label": "Protect nursery seedlings with insect-proof netting",
+      "type": "Prevention",
+      "color": "#06b6d4",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#prevention_d127fbd6a7a58b1d8715a2152b42699ceec8a55d6f9e9654f1c4c140142df6e8",
+      "identifier": "d127fbd6a7a58b1d8715a2152b42699ceec8a55d6f9e9654f1c4c140142df6e8",
+      "label": "Use healthy disease-free planting material",
+      "type": "Prevention",
+      "color": "#06b6d4",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#prevention_e873ff58b0f61d3279be7ce167e707785e10c159b69d5fa31ca6461fc0a7aef5",
+      "identifier": "e873ff58b0f61d3279be7ce167e707785e10c159b69d5fa31ca6461fc0a7aef5",
+      "label": "Use certified disease-free seed paddy",
+      "type": "Prevention",
+      "color": "#06b6d4",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#prevention_f8bc6e1907c56c8e204a74b273189eae1ce05f3746874fe8b6a47e71582fc115",
+      "identifier": "f8bc6e1907c56c8e204a74b273189eae1ce05f3746874fe8b6a47e71582fc115",
+      "label": "Grow locally recommended resistant rice varieties",
+      "type": "Prevention",
+      "color": "#06b6d4",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#prevention_f9c104e84d5383d2ba012fa55997cbcaa5d6e9c4809b11445ae553832c2149d6",
+      "identifier": "f9c104e84d5383d2ba012fa55997cbcaa5d6e9c4809b11445ae553832c2149d6",
+      "label": "Control weed hosts and monitor whitefly populations",
+      "type": "Prevention",
+      "color": "#06b6d4",
+      "size": 18
+    },
+    {
+      "id": "https://example.org/agrologic-ai#pathogentype_bacterial",
+      "identifier": "bacterial",
+      "label": "Bacterial",
+      "type": "PathogenType",
+      "color": "#a855f7",
+      "size": 24
+    },
+    {
+      "id": "https://example.org/agrologic-ai#pathogentype_fungal",
+      "identifier": "fungal",
+      "label": "Fungal",
+      "type": "PathogenType",
+      "color": "#a855f7",
+      "size": 24
+    },
+    {
+      "id": "https://example.org/agrologic-ai#pathogentype_oomycete",
+      "identifier": "oomycete",
+      "label": "Oomycete",
+      "type": "PathogenType",
+      "color": "#a855f7",
+      "size": 24
+    },
+    {
+      "id": "https://example.org/agrologic-ai#pathogentype_viral",
+      "identifier": "viral",
+      "label": "Viral",
+      "type": "PathogenType",
+      "color": "#a855f7",
+      "size": 24
+    }
+  ],
+  "edges": [
+    {
+      "id": "https://example.org/agrologic-ai#crop_chilli|affectedBy|https://example.org/agrologic-ai#disease_chilli_anthracnose",
+      "source": "https://example.org/agrologic-ai#crop_chilli",
+      "target": "https://example.org/agrologic-ai#disease_chilli_anthracnose",
+      "relationship": "affectedBy",
+      "label": "Affected by"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#crop_chilli|affectedBy|https://example.org/agrologic-ai#disease_chilli_leaf_curl",
+      "source": "https://example.org/agrologic-ai#crop_chilli",
+      "target": "https://example.org/agrologic-ai#disease_chilli_leaf_curl",
+      "relationship": "affectedBy",
+      "label": "Affected by"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#crop_chilli|affectedBy|https://example.org/agrologic-ai#disease_chilli_powdery_mildew",
+      "source": "https://example.org/agrologic-ai#crop_chilli",
+      "target": "https://example.org/agrologic-ai#disease_chilli_powdery_mildew",
+      "relationship": "affectedBy",
+      "label": "Affected by"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#crop_potato|affectedBy|https://example.org/agrologic-ai#disease_potato_common_scab",
+      "source": "https://example.org/agrologic-ai#crop_potato",
+      "target": "https://example.org/agrologic-ai#disease_potato_common_scab",
+      "relationship": "affectedBy",
+      "label": "Affected by"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#crop_potato|affectedBy|https://example.org/agrologic-ai#disease_potato_early_blight",
+      "source": "https://example.org/agrologic-ai#crop_potato",
+      "target": "https://example.org/agrologic-ai#disease_potato_early_blight",
+      "relationship": "affectedBy",
+      "label": "Affected by"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#crop_potato|affectedBy|https://example.org/agrologic-ai#disease_potato_late_blight",
+      "source": "https://example.org/agrologic-ai#crop_potato",
+      "target": "https://example.org/agrologic-ai#disease_potato_late_blight",
+      "relationship": "affectedBy",
+      "label": "Affected by"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#crop_rice|affectedBy|https://example.org/agrologic-ai#disease_rice_bacterial_leaf_blight",
+      "source": "https://example.org/agrologic-ai#crop_rice",
+      "target": "https://example.org/agrologic-ai#disease_rice_bacterial_leaf_blight",
+      "relationship": "affectedBy",
+      "label": "Affected by"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#crop_rice|affectedBy|https://example.org/agrologic-ai#disease_rice_blast",
+      "source": "https://example.org/agrologic-ai#crop_rice",
+      "target": "https://example.org/agrologic-ai#disease_rice_blast",
+      "relationship": "affectedBy",
+      "label": "Affected by"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#crop_rice|affectedBy|https://example.org/agrologic-ai#disease_rice_brown_spot",
+      "source": "https://example.org/agrologic-ai#crop_rice",
+      "target": "https://example.org/agrologic-ai#disease_rice_brown_spot",
+      "relationship": "affectedBy",
+      "label": "Affected by"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#crop_tomato|affectedBy|https://example.org/agrologic-ai#disease_tomato_bacterial_wilt",
+      "source": "https://example.org/agrologic-ai#crop_tomato",
+      "target": "https://example.org/agrologic-ai#disease_tomato_bacterial_wilt",
+      "relationship": "affectedBy",
+      "label": "Affected by"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#crop_tomato|affectedBy|https://example.org/agrologic-ai#disease_tomato_early_blight",
+      "source": "https://example.org/agrologic-ai#crop_tomato",
+      "target": "https://example.org/agrologic-ai#disease_tomato_early_blight",
+      "relationship": "affectedBy",
+      "label": "Affected by"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#crop_tomato|affectedBy|https://example.org/agrologic-ai#disease_tomato_late_blight",
+      "source": "https://example.org/agrologic-ai#crop_tomato",
+      "target": "https://example.org/agrologic-ai#disease_tomato_late_blight",
+      "relationship": "affectedBy",
+      "label": "Affected by"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_chilli_anthracnose|hasSymptom|https://example.org/agrologic-ai#symptom_circular_fruit_spots",
+      "source": "https://example.org/agrologic-ai#disease_chilli_anthracnose",
+      "target": "https://example.org/agrologic-ai#symptom_circular_fruit_spots",
+      "relationship": "hasSymptom",
+      "label": "Has symptom"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_chilli_anthracnose|hasSymptom|https://example.org/agrologic-ai#symptom_dark_fruit_lesions",
+      "source": "https://example.org/agrologic-ai#disease_chilli_anthracnose",
+      "target": "https://example.org/agrologic-ai#symptom_dark_fruit_lesions",
+      "relationship": "hasSymptom",
+      "label": "Has symptom"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_chilli_anthracnose|hasSymptom|https://example.org/agrologic-ai#symptom_fruit_rot",
+      "source": "https://example.org/agrologic-ai#disease_chilli_anthracnose",
+      "target": "https://example.org/agrologic-ai#symptom_fruit_rot",
+      "relationship": "hasSymptom",
+      "label": "Has symptom"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_chilli_anthracnose|hasSymptom|https://example.org/agrologic-ai#symptom_sunken_fruit_lesions",
+      "source": "https://example.org/agrologic-ai#disease_chilli_anthracnose",
+      "target": "https://example.org/agrologic-ai#symptom_sunken_fruit_lesions",
+      "relationship": "hasSymptom",
+      "label": "Has symptom"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_chilli_leaf_curl|hasSymptom|https://example.org/agrologic-ai#symptom_leaf_curling",
+      "source": "https://example.org/agrologic-ai#disease_chilli_leaf_curl",
+      "target": "https://example.org/agrologic-ai#symptom_leaf_curling",
+      "relationship": "hasSymptom",
+      "label": "Has symptom"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_chilli_leaf_curl|hasSymptom|https://example.org/agrologic-ai#symptom_leaf_puckering",
+      "source": "https://example.org/agrologic-ai#disease_chilli_leaf_curl",
+      "target": "https://example.org/agrologic-ai#symptom_leaf_puckering",
+      "relationship": "hasSymptom",
+      "label": "Has symptom"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_chilli_leaf_curl|hasSymptom|https://example.org/agrologic-ai#symptom_reduced_leaf_size",
+      "source": "https://example.org/agrologic-ai#disease_chilli_leaf_curl",
+      "target": "https://example.org/agrologic-ai#symptom_reduced_leaf_size",
+      "relationship": "hasSymptom",
+      "label": "Has symptom"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_chilli_leaf_curl|hasSymptom|https://example.org/agrologic-ai#symptom_stunted_growth",
+      "source": "https://example.org/agrologic-ai#disease_chilli_leaf_curl",
+      "target": "https://example.org/agrologic-ai#symptom_stunted_growth",
+      "relationship": "hasSymptom",
+      "label": "Has symptom"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_chilli_powdery_mildew|hasSymptom|https://example.org/agrologic-ai#symptom_brown_leaf_patches",
+      "source": "https://example.org/agrologic-ai#disease_chilli_powdery_mildew",
+      "target": "https://example.org/agrologic-ai#symptom_brown_leaf_patches",
+      "relationship": "hasSymptom",
+      "label": "Has symptom"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_chilli_powdery_mildew|hasSymptom|https://example.org/agrologic-ai#symptom_premature_leaf_drop",
+      "source": "https://example.org/agrologic-ai#disease_chilli_powdery_mildew",
+      "target": "https://example.org/agrologic-ai#symptom_premature_leaf_drop",
+      "relationship": "hasSymptom",
+      "label": "Has symptom"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_chilli_powdery_mildew|hasSymptom|https://example.org/agrologic-ai#symptom_white_powdery_growth",
+      "source": "https://example.org/agrologic-ai#disease_chilli_powdery_mildew",
+      "target": "https://example.org/agrologic-ai#symptom_white_powdery_growth",
+      "relationship": "hasSymptom",
+      "label": "Has symptom"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_chilli_powdery_mildew|hasSymptom|https://example.org/agrologic-ai#symptom_yellow_leaf_patches",
+      "source": "https://example.org/agrologic-ai#disease_chilli_powdery_mildew",
+      "target": "https://example.org/agrologic-ai#symptom_yellow_leaf_patches",
+      "relationship": "hasSymptom",
+      "label": "Has symptom"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_potato_common_scab|hasSymptom|https://example.org/agrologic-ai#symptom_corky_tuber_lesions",
+      "source": "https://example.org/agrologic-ai#disease_potato_common_scab",
+      "target": "https://example.org/agrologic-ai#symptom_corky_tuber_lesions",
+      "relationship": "hasSymptom",
+      "label": "Has symptom"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_potato_common_scab|hasSymptom|https://example.org/agrologic-ai#symptom_pitted_tuber_scabs",
+      "source": "https://example.org/agrologic-ai#disease_potato_common_scab",
+      "target": "https://example.org/agrologic-ai#symptom_pitted_tuber_scabs",
+      "relationship": "hasSymptom",
+      "label": "Has symptom"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_potato_common_scab|hasSymptom|https://example.org/agrologic-ai#symptom_raised_tuber_scabs",
+      "source": "https://example.org/agrologic-ai#disease_potato_common_scab",
+      "target": "https://example.org/agrologic-ai#symptom_raised_tuber_scabs",
+      "relationship": "hasSymptom",
+      "label": "Has symptom"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_potato_common_scab|hasSymptom|https://example.org/agrologic-ai#symptom_rough_tuber_surface",
+      "source": "https://example.org/agrologic-ai#disease_potato_common_scab",
+      "target": "https://example.org/agrologic-ai#symptom_rough_tuber_surface",
+      "relationship": "hasSymptom",
+      "label": "Has symptom"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_potato_early_blight|hasSymptom|https://example.org/agrologic-ai#symptom_concentric_ring_spots",
+      "source": "https://example.org/agrologic-ai#disease_potato_early_blight",
+      "target": "https://example.org/agrologic-ai#symptom_concentric_ring_spots",
+      "relationship": "hasSymptom",
+      "label": "Has symptom"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_potato_early_blight|hasSymptom|https://example.org/agrologic-ai#symptom_dark_leaf_spots",
+      "source": "https://example.org/agrologic-ai#disease_potato_early_blight",
+      "target": "https://example.org/agrologic-ai#symptom_dark_leaf_spots",
+      "relationship": "hasSymptom",
+      "label": "Has symptom"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_potato_early_blight|hasSymptom|https://example.org/agrologic-ai#symptom_leaf_yellowing",
+      "source": "https://example.org/agrologic-ai#disease_potato_early_blight",
+      "target": "https://example.org/agrologic-ai#symptom_leaf_yellowing",
+      "relationship": "hasSymptom",
+      "label": "Has symptom"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_potato_early_blight|hasSymptom|https://example.org/agrologic-ai#symptom_older_leaf_damage",
+      "source": "https://example.org/agrologic-ai#disease_potato_early_blight",
+      "target": "https://example.org/agrologic-ai#symptom_older_leaf_damage",
+      "relationship": "hasSymptom",
+      "label": "Has symptom"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_potato_late_blight|hasSymptom|https://example.org/agrologic-ai#symptom_brown_tuber_rot",
+      "source": "https://example.org/agrologic-ai#disease_potato_late_blight",
+      "target": "https://example.org/agrologic-ai#symptom_brown_tuber_rot",
+      "relationship": "hasSymptom",
+      "label": "Has symptom"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_potato_late_blight|hasSymptom|https://example.org/agrologic-ai#symptom_dark_leaf_lesions",
+      "source": "https://example.org/agrologic-ai#disease_potato_late_blight",
+      "target": "https://example.org/agrologic-ai#symptom_dark_leaf_lesions",
+      "relationship": "hasSymptom",
+      "label": "Has symptom"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_potato_late_blight|hasSymptom|https://example.org/agrologic-ai#symptom_water_soaked_leaf_spots",
+      "source": "https://example.org/agrologic-ai#disease_potato_late_blight",
+      "target": "https://example.org/agrologic-ai#symptom_water_soaked_leaf_spots",
+      "relationship": "hasSymptom",
+      "label": "Has symptom"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_potato_late_blight|hasSymptom|https://example.org/agrologic-ai#symptom_white_leaf_underside_growth",
+      "source": "https://example.org/agrologic-ai#disease_potato_late_blight",
+      "target": "https://example.org/agrologic-ai#symptom_white_leaf_underside_growth",
+      "relationship": "hasSymptom",
+      "label": "Has symptom"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_rice_bacterial_leaf_blight|hasSymptom|https://example.org/agrologic-ai#symptom_leaf_tip_drying",
+      "source": "https://example.org/agrologic-ai#disease_rice_bacterial_leaf_blight",
+      "target": "https://example.org/agrologic-ai#symptom_leaf_tip_drying",
+      "relationship": "hasSymptom",
+      "label": "Has symptom"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_rice_bacterial_leaf_blight|hasSymptom|https://example.org/agrologic-ai#symptom_seedling_wilting",
+      "source": "https://example.org/agrologic-ai#disease_rice_bacterial_leaf_blight",
+      "target": "https://example.org/agrologic-ai#symptom_seedling_wilting",
+      "relationship": "hasSymptom",
+      "label": "Has symptom"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_rice_bacterial_leaf_blight|hasSymptom|https://example.org/agrologic-ai#symptom_water_soaked_leaf_margins",
+      "source": "https://example.org/agrologic-ai#disease_rice_bacterial_leaf_blight",
+      "target": "https://example.org/agrologic-ai#symptom_water_soaked_leaf_margins",
+      "relationship": "hasSymptom",
+      "label": "Has symptom"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_rice_bacterial_leaf_blight|hasSymptom|https://example.org/agrologic-ai#symptom_yellow_leaf_streaks",
+      "source": "https://example.org/agrologic-ai#disease_rice_bacterial_leaf_blight",
+      "target": "https://example.org/agrologic-ai#symptom_yellow_leaf_streaks",
+      "relationship": "hasSymptom",
+      "label": "Has symptom"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_rice_blast|hasSymptom|https://example.org/agrologic-ai#symptom_brown_lesion_margins",
+      "source": "https://example.org/agrologic-ai#disease_rice_blast",
+      "target": "https://example.org/agrologic-ai#symptom_brown_lesion_margins",
+      "relationship": "hasSymptom",
+      "label": "Has symptom"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_rice_blast|hasSymptom|https://example.org/agrologic-ai#symptom_grey_lesion_centres",
+      "source": "https://example.org/agrologic-ai#disease_rice_blast",
+      "target": "https://example.org/agrologic-ai#symptom_grey_lesion_centres",
+      "relationship": "hasSymptom",
+      "label": "Has symptom"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_rice_blast|hasSymptom|https://example.org/agrologic-ai#symptom_neck_rot",
+      "source": "https://example.org/agrologic-ai#disease_rice_blast",
+      "target": "https://example.org/agrologic-ai#symptom_neck_rot",
+      "relationship": "hasSymptom",
+      "label": "Has symptom"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_rice_blast|hasSymptom|https://example.org/agrologic-ai#symptom_spindle_shaped_lesions",
+      "source": "https://example.org/agrologic-ai#disease_rice_blast",
+      "target": "https://example.org/agrologic-ai#symptom_spindle_shaped_lesions",
+      "relationship": "hasSymptom",
+      "label": "Has symptom"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_rice_brown_spot|hasSymptom|https://example.org/agrologic-ai#symptom_circular_brown_spots",
+      "source": "https://example.org/agrologic-ai#disease_rice_brown_spot",
+      "target": "https://example.org/agrologic-ai#symptom_circular_brown_spots",
+      "relationship": "hasSymptom",
+      "label": "Has symptom"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_rice_brown_spot|hasSymptom|https://example.org/agrologic-ai#symptom_dark_lesion_margins",
+      "source": "https://example.org/agrologic-ai#disease_rice_brown_spot",
+      "target": "https://example.org/agrologic-ai#symptom_dark_lesion_margins",
+      "relationship": "hasSymptom",
+      "label": "Has symptom"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_rice_brown_spot|hasSymptom|https://example.org/agrologic-ai#symptom_grain_discoloration",
+      "source": "https://example.org/agrologic-ai#disease_rice_brown_spot",
+      "target": "https://example.org/agrologic-ai#symptom_grain_discoloration",
+      "relationship": "hasSymptom",
+      "label": "Has symptom"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_rice_brown_spot|hasSymptom|https://example.org/agrologic-ai#symptom_oval_leaf_lesions",
+      "source": "https://example.org/agrologic-ai#disease_rice_brown_spot",
+      "target": "https://example.org/agrologic-ai#symptom_oval_leaf_lesions",
+      "relationship": "hasSymptom",
+      "label": "Has symptom"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_tomato_bacterial_wilt|hasSymptom|https://example.org/agrologic-ai#symptom_bacterial_ooze",
+      "source": "https://example.org/agrologic-ai#disease_tomato_bacterial_wilt",
+      "target": "https://example.org/agrologic-ai#symptom_bacterial_ooze",
+      "relationship": "hasSymptom",
+      "label": "Has symptom"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_tomato_bacterial_wilt|hasSymptom|https://example.org/agrologic-ai#symptom_permanent_wilting",
+      "source": "https://example.org/agrologic-ai#disease_tomato_bacterial_wilt",
+      "target": "https://example.org/agrologic-ai#symptom_permanent_wilting",
+      "relationship": "hasSymptom",
+      "label": "Has symptom"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_tomato_bacterial_wilt|hasSymptom|https://example.org/agrologic-ai#symptom_sudden_wilting",
+      "source": "https://example.org/agrologic-ai#disease_tomato_bacterial_wilt",
+      "target": "https://example.org/agrologic-ai#symptom_sudden_wilting",
+      "relationship": "hasSymptom",
+      "label": "Has symptom"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_tomato_bacterial_wilt|hasSymptom|https://example.org/agrologic-ai#symptom_vascular_discoloration",
+      "source": "https://example.org/agrologic-ai#disease_tomato_bacterial_wilt",
+      "target": "https://example.org/agrologic-ai#symptom_vascular_discoloration",
+      "relationship": "hasSymptom",
+      "label": "Has symptom"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_tomato_early_blight|hasSymptom|https://example.org/agrologic-ai#symptom_concentric_ring_spots",
+      "source": "https://example.org/agrologic-ai#disease_tomato_early_blight",
+      "target": "https://example.org/agrologic-ai#symptom_concentric_ring_spots",
+      "relationship": "hasSymptom",
+      "label": "Has symptom"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_tomato_early_blight|hasSymptom|https://example.org/agrologic-ai#symptom_dark_leaf_spots",
+      "source": "https://example.org/agrologic-ai#disease_tomato_early_blight",
+      "target": "https://example.org/agrologic-ai#symptom_dark_leaf_spots",
+      "relationship": "hasSymptom",
+      "label": "Has symptom"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_tomato_early_blight|hasSymptom|https://example.org/agrologic-ai#symptom_leaf_yellowing",
+      "source": "https://example.org/agrologic-ai#disease_tomato_early_blight",
+      "target": "https://example.org/agrologic-ai#symptom_leaf_yellowing",
+      "relationship": "hasSymptom",
+      "label": "Has symptom"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_tomato_early_blight|hasSymptom|https://example.org/agrologic-ai#symptom_stem_lesions",
+      "source": "https://example.org/agrologic-ai#disease_tomato_early_blight",
+      "target": "https://example.org/agrologic-ai#symptom_stem_lesions",
+      "relationship": "hasSymptom",
+      "label": "Has symptom"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_tomato_late_blight|hasSymptom|https://example.org/agrologic-ai#symptom_brown_fruit_lesions",
+      "source": "https://example.org/agrologic-ai#disease_tomato_late_blight",
+      "target": "https://example.org/agrologic-ai#symptom_brown_fruit_lesions",
+      "relationship": "hasSymptom",
+      "label": "Has symptom"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_tomato_late_blight|hasSymptom|https://example.org/agrologic-ai#symptom_dark_leaf_lesions",
+      "source": "https://example.org/agrologic-ai#disease_tomato_late_blight",
+      "target": "https://example.org/agrologic-ai#symptom_dark_leaf_lesions",
+      "relationship": "hasSymptom",
+      "label": "Has symptom"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_tomato_late_blight|hasSymptom|https://example.org/agrologic-ai#symptom_water_soaked_leaf_spots",
+      "source": "https://example.org/agrologic-ai#disease_tomato_late_blight",
+      "target": "https://example.org/agrologic-ai#symptom_water_soaked_leaf_spots",
+      "relationship": "hasSymptom",
+      "label": "Has symptom"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_tomato_late_blight|hasSymptom|https://example.org/agrologic-ai#symptom_white_leaf_underside_growth",
+      "source": "https://example.org/agrologic-ai#disease_tomato_late_blight",
+      "target": "https://example.org/agrologic-ai#symptom_white_leaf_underside_growth",
+      "relationship": "hasSymptom",
+      "label": "Has symptom"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_chilli_anthracnose|hasTreatment|https://example.org/agrologic-ai#treatment_325a4ebe24638a4679480699580e766d84969868c67374554b2a581855fb40d4",
+      "source": "https://example.org/agrologic-ai#disease_chilli_anthracnose",
+      "target": "https://example.org/agrologic-ai#treatment_325a4ebe24638a4679480699580e766d84969868c67374554b2a581855fb40d4",
+      "relationship": "hasTreatment",
+      "label": "Has treatment"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_chilli_anthracnose|hasTreatment|https://example.org/agrologic-ai#treatment_d7c8ffae662892abec50b6831b54b0ca8aca41e4c647f13d885be88063026227",
+      "source": "https://example.org/agrologic-ai#disease_chilli_anthracnose",
+      "target": "https://example.org/agrologic-ai#treatment_d7c8ffae662892abec50b6831b54b0ca8aca41e4c647f13d885be88063026227",
+      "relationship": "hasTreatment",
+      "label": "Has treatment"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_chilli_leaf_curl|hasTreatment|https://example.org/agrologic-ai#treatment_35520e9d137e655efdd9935f98bd4b200342e00993c2093f912b22ef04caff60",
+      "source": "https://example.org/agrologic-ai#disease_chilli_leaf_curl",
+      "target": "https://example.org/agrologic-ai#treatment_35520e9d137e655efdd9935f98bd4b200342e00993c2093f912b22ef04caff60",
+      "relationship": "hasTreatment",
+      "label": "Has treatment"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_chilli_leaf_curl|hasTreatment|https://example.org/agrologic-ai#treatment_8086566c9f161062d5c363e93cf57fa78f1e9bab555e852a17bb7c17d69a9c89",
+      "source": "https://example.org/agrologic-ai#disease_chilli_leaf_curl",
+      "target": "https://example.org/agrologic-ai#treatment_8086566c9f161062d5c363e93cf57fa78f1e9bab555e852a17bb7c17d69a9c89",
+      "relationship": "hasTreatment",
+      "label": "Has treatment"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_chilli_powdery_mildew|hasTreatment|https://example.org/agrologic-ai#treatment_20c811eec8ab53b1c25f18e0479935d07b4f684d246220db49c988eb30c2e7bd",
+      "source": "https://example.org/agrologic-ai#disease_chilli_powdery_mildew",
+      "target": "https://example.org/agrologic-ai#treatment_20c811eec8ab53b1c25f18e0479935d07b4f684d246220db49c988eb30c2e7bd",
+      "relationship": "hasTreatment",
+      "label": "Has treatment"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_chilli_powdery_mildew|hasTreatment|https://example.org/agrologic-ai#treatment_65f07fb40e2295637041d8a49d2d7d6536f5c39821d0d86375e18029c11bb920",
+      "source": "https://example.org/agrologic-ai#disease_chilli_powdery_mildew",
+      "target": "https://example.org/agrologic-ai#treatment_65f07fb40e2295637041d8a49d2d7d6536f5c39821d0d86375e18029c11bb920",
+      "relationship": "hasTreatment",
+      "label": "Has treatment"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_potato_common_scab|hasTreatment|https://example.org/agrologic-ai#treatment_a5f18bf073e25de75485f0b1ba627fd8fe1941bbf657e91afef6363873503a7e",
+      "source": "https://example.org/agrologic-ai#disease_potato_common_scab",
+      "target": "https://example.org/agrologic-ai#treatment_a5f18bf073e25de75485f0b1ba627fd8fe1941bbf657e91afef6363873503a7e",
+      "relationship": "hasTreatment",
+      "label": "Has treatment"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_potato_common_scab|hasTreatment|https://example.org/agrologic-ai#treatment_b6ee87bbfb8607c29509b551f4ca2a77a9f531f65e992552948f11be439866e5",
+      "source": "https://example.org/agrologic-ai#disease_potato_common_scab",
+      "target": "https://example.org/agrologic-ai#treatment_b6ee87bbfb8607c29509b551f4ca2a77a9f531f65e992552948f11be439866e5",
+      "relationship": "hasTreatment",
+      "label": "Has treatment"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_potato_early_blight|hasTreatment|https://example.org/agrologic-ai#treatment_72a23c24694cac4a858b092b25a784bc4d9134ecc24913b4fd194cb5a544717d",
+      "source": "https://example.org/agrologic-ai#disease_potato_early_blight",
+      "target": "https://example.org/agrologic-ai#treatment_72a23c24694cac4a858b092b25a784bc4d9134ecc24913b4fd194cb5a544717d",
+      "relationship": "hasTreatment",
+      "label": "Has treatment"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_potato_early_blight|hasTreatment|https://example.org/agrologic-ai#treatment_fdaa0ce1284d2a78dabfd6ae1466bd1c482a61476c08714399ca23db9ad3f8d1",
+      "source": "https://example.org/agrologic-ai#disease_potato_early_blight",
+      "target": "https://example.org/agrologic-ai#treatment_fdaa0ce1284d2a78dabfd6ae1466bd1c482a61476c08714399ca23db9ad3f8d1",
+      "relationship": "hasTreatment",
+      "label": "Has treatment"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_potato_late_blight|hasTreatment|https://example.org/agrologic-ai#treatment_cb3737c876f6e8bf469d9cb3ef436b2d234cd657005fff181839dc720bdc0a23",
+      "source": "https://example.org/agrologic-ai#disease_potato_late_blight",
+      "target": "https://example.org/agrologic-ai#treatment_cb3737c876f6e8bf469d9cb3ef436b2d234cd657005fff181839dc720bdc0a23",
+      "relationship": "hasTreatment",
+      "label": "Has treatment"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_potato_late_blight|hasTreatment|https://example.org/agrologic-ai#treatment_f51be723216896170a69da22d560fae91e70348a429160583ccbc5f411ba701d",
+      "source": "https://example.org/agrologic-ai#disease_potato_late_blight",
+      "target": "https://example.org/agrologic-ai#treatment_f51be723216896170a69da22d560fae91e70348a429160583ccbc5f411ba701d",
+      "relationship": "hasTreatment",
+      "label": "Has treatment"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_rice_bacterial_leaf_blight|hasTreatment|https://example.org/agrologic-ai#treatment_5ef2cd2052f8b79f091896c6ddd82ffed92bfb3c2360ce7f1f0f08e733d02701",
+      "source": "https://example.org/agrologic-ai#disease_rice_bacterial_leaf_blight",
+      "target": "https://example.org/agrologic-ai#treatment_5ef2cd2052f8b79f091896c6ddd82ffed92bfb3c2360ce7f1f0f08e733d02701",
+      "relationship": "hasTreatment",
+      "label": "Has treatment"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_rice_bacterial_leaf_blight|hasTreatment|https://example.org/agrologic-ai#treatment_9b24bc13a5c228c5264a31a1707b4af988c3f358f54f2215b48c0bf44ab59544",
+      "source": "https://example.org/agrologic-ai#disease_rice_bacterial_leaf_blight",
+      "target": "https://example.org/agrologic-ai#treatment_9b24bc13a5c228c5264a31a1707b4af988c3f358f54f2215b48c0bf44ab59544",
+      "relationship": "hasTreatment",
+      "label": "Has treatment"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_rice_blast|hasTreatment|https://example.org/agrologic-ai#treatment_1e901adc5b556ec787e0c1e4cf535d14b4931f04ac3b4c5eaf3913ac436d5c3e",
+      "source": "https://example.org/agrologic-ai#disease_rice_blast",
+      "target": "https://example.org/agrologic-ai#treatment_1e901adc5b556ec787e0c1e4cf535d14b4931f04ac3b4c5eaf3913ac436d5c3e",
+      "relationship": "hasTreatment",
+      "label": "Has treatment"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_rice_blast|hasTreatment|https://example.org/agrologic-ai#treatment_f695113f7ceb616da85a49dd19a4e0537668e2a61efefac87049ee2d96ff7b11",
+      "source": "https://example.org/agrologic-ai#disease_rice_blast",
+      "target": "https://example.org/agrologic-ai#treatment_f695113f7ceb616da85a49dd19a4e0537668e2a61efefac87049ee2d96ff7b11",
+      "relationship": "hasTreatment",
+      "label": "Has treatment"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_rice_brown_spot|hasTreatment|https://example.org/agrologic-ai#treatment_297c86201e085fcd84c7f4490adb5382bb752fad32172bb160aec74ed2d0edcc",
+      "source": "https://example.org/agrologic-ai#disease_rice_brown_spot",
+      "target": "https://example.org/agrologic-ai#treatment_297c86201e085fcd84c7f4490adb5382bb752fad32172bb160aec74ed2d0edcc",
+      "relationship": "hasTreatment",
+      "label": "Has treatment"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_rice_brown_spot|hasTreatment|https://example.org/agrologic-ai#treatment_f5c05c98b0bb5c2bceeedfcf0ed4171584934ea48bfffe22b2c045249433f0e0",
+      "source": "https://example.org/agrologic-ai#disease_rice_brown_spot",
+      "target": "https://example.org/agrologic-ai#treatment_f5c05c98b0bb5c2bceeedfcf0ed4171584934ea48bfffe22b2c045249433f0e0",
+      "relationship": "hasTreatment",
+      "label": "Has treatment"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_tomato_bacterial_wilt|hasTreatment|https://example.org/agrologic-ai#treatment_1bf008a6b625fb142f07b7c235bc63f0a14ab91c8341477c1ef401705dfb8eb7",
+      "source": "https://example.org/agrologic-ai#disease_tomato_bacterial_wilt",
+      "target": "https://example.org/agrologic-ai#treatment_1bf008a6b625fb142f07b7c235bc63f0a14ab91c8341477c1ef401705dfb8eb7",
+      "relationship": "hasTreatment",
+      "label": "Has treatment"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_tomato_bacterial_wilt|hasTreatment|https://example.org/agrologic-ai#treatment_986e05c33ee34383d29b4d2960b920ba65718473a0d6f0b3d5ae752970a5e866",
+      "source": "https://example.org/agrologic-ai#disease_tomato_bacterial_wilt",
+      "target": "https://example.org/agrologic-ai#treatment_986e05c33ee34383d29b4d2960b920ba65718473a0d6f0b3d5ae752970a5e866",
+      "relationship": "hasTreatment",
+      "label": "Has treatment"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_tomato_early_blight|hasTreatment|https://example.org/agrologic-ai#treatment_6fdc9331157764b1c550d7b6590dee2915f90d996744feb4ff5cfea6ebe220ab",
+      "source": "https://example.org/agrologic-ai#disease_tomato_early_blight",
+      "target": "https://example.org/agrologic-ai#treatment_6fdc9331157764b1c550d7b6590dee2915f90d996744feb4ff5cfea6ebe220ab",
+      "relationship": "hasTreatment",
+      "label": "Has treatment"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_tomato_early_blight|hasTreatment|https://example.org/agrologic-ai#treatment_fdaa0ce1284d2a78dabfd6ae1466bd1c482a61476c08714399ca23db9ad3f8d1",
+      "source": "https://example.org/agrologic-ai#disease_tomato_early_blight",
+      "target": "https://example.org/agrologic-ai#treatment_fdaa0ce1284d2a78dabfd6ae1466bd1c482a61476c08714399ca23db9ad3f8d1",
+      "relationship": "hasTreatment",
+      "label": "Has treatment"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_tomato_late_blight|hasTreatment|https://example.org/agrologic-ai#treatment_02be2d024ac73b6ad3911bae3380118de932d7eec7875bf791814999f375ad0e",
+      "source": "https://example.org/agrologic-ai#disease_tomato_late_blight",
+      "target": "https://example.org/agrologic-ai#treatment_02be2d024ac73b6ad3911bae3380118de932d7eec7875bf791814999f375ad0e",
+      "relationship": "hasTreatment",
+      "label": "Has treatment"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_tomato_late_blight|hasTreatment|https://example.org/agrologic-ai#treatment_0cb9714c1f8fea6eec2fe8eb2ab6cf0b1b47c470ec3d966fb9012e9721d5ec99",
+      "source": "https://example.org/agrologic-ai#disease_tomato_late_blight",
+      "target": "https://example.org/agrologic-ai#treatment_0cb9714c1f8fea6eec2fe8eb2ab6cf0b1b47c470ec3d966fb9012e9721d5ec99",
+      "relationship": "hasTreatment",
+      "label": "Has treatment"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_chilli_anthracnose|hasPrevention|https://example.org/agrologic-ai#prevention_be99803557e136eb9921e11e00c0fd18b63f8e50ea582ae119055e402f155135",
+      "source": "https://example.org/agrologic-ai#disease_chilli_anthracnose",
+      "target": "https://example.org/agrologic-ai#prevention_be99803557e136eb9921e11e00c0fd18b63f8e50ea582ae119055e402f155135",
+      "relationship": "hasPrevention",
+      "label": "Has prevention"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_chilli_anthracnose|hasPrevention|https://example.org/agrologic-ai#prevention_d127fbd6a7a58b1d8715a2152b42699ceec8a55d6f9e9654f1c4c140142df6e8",
+      "source": "https://example.org/agrologic-ai#disease_chilli_anthracnose",
+      "target": "https://example.org/agrologic-ai#prevention_d127fbd6a7a58b1d8715a2152b42699ceec8a55d6f9e9654f1c4c140142df6e8",
+      "relationship": "hasPrevention",
+      "label": "Has prevention"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_chilli_leaf_curl|hasPrevention|https://example.org/agrologic-ai#prevention_c5dd84b8d2c56e714dfa178a25354008a98b6994f3f1032e4b73fbc2fc403515",
+      "source": "https://example.org/agrologic-ai#disease_chilli_leaf_curl",
+      "target": "https://example.org/agrologic-ai#prevention_c5dd84b8d2c56e714dfa178a25354008a98b6994f3f1032e4b73fbc2fc403515",
+      "relationship": "hasPrevention",
+      "label": "Has prevention"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_chilli_leaf_curl|hasPrevention|https://example.org/agrologic-ai#prevention_f9c104e84d5383d2ba012fa55997cbcaa5d6e9c4809b11445ae553832c2149d6",
+      "source": "https://example.org/agrologic-ai#disease_chilli_leaf_curl",
+      "target": "https://example.org/agrologic-ai#prevention_f9c104e84d5383d2ba012fa55997cbcaa5d6e9c4809b11445ae553832c2149d6",
+      "relationship": "hasPrevention",
+      "label": "Has prevention"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_chilli_powdery_mildew|hasPrevention|https://example.org/agrologic-ai#prevention_1db938c8d690e6b6275358696c661b6f01ae71d781fdabe279949737ab0172c8",
+      "source": "https://example.org/agrologic-ai#disease_chilli_powdery_mildew",
+      "target": "https://example.org/agrologic-ai#prevention_1db938c8d690e6b6275358696c661b6f01ae71d781fdabe279949737ab0172c8",
+      "relationship": "hasPrevention",
+      "label": "Has prevention"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_chilli_powdery_mildew|hasPrevention|https://example.org/agrologic-ai#prevention_64c5294fab5c1edb72014b494ff6ae95ff56a42041414dcb4f0a6c2fe85d9047",
+      "source": "https://example.org/agrologic-ai#disease_chilli_powdery_mildew",
+      "target": "https://example.org/agrologic-ai#prevention_64c5294fab5c1edb72014b494ff6ae95ff56a42041414dcb4f0a6c2fe85d9047",
+      "relationship": "hasPrevention",
+      "label": "Has prevention"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_potato_common_scab|hasPrevention|https://example.org/agrologic-ai#prevention_0b1e3558c8bbe11ca48e020172ed8298cbea029e672765e6cee34fcfbab4e640",
+      "source": "https://example.org/agrologic-ai#disease_potato_common_scab",
+      "target": "https://example.org/agrologic-ai#prevention_0b1e3558c8bbe11ca48e020172ed8298cbea029e672765e6cee34fcfbab4e640",
+      "relationship": "hasPrevention",
+      "label": "Has prevention"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_potato_common_scab|hasPrevention|https://example.org/agrologic-ai#prevention_70202639a6790ee4e86e435aaf954033f0e9642e610c6d60153714cc24f509c1",
+      "source": "https://example.org/agrologic-ai#disease_potato_common_scab",
+      "target": "https://example.org/agrologic-ai#prevention_70202639a6790ee4e86e435aaf954033f0e9642e610c6d60153714cc24f509c1",
+      "relationship": "hasPrevention",
+      "label": "Has prevention"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_potato_early_blight|hasPrevention|https://example.org/agrologic-ai#prevention_13413d606ef2bbde5b69ce9556c8b7d660a5a959aaeabac4a8218476493df8a8",
+      "source": "https://example.org/agrologic-ai#disease_potato_early_blight",
+      "target": "https://example.org/agrologic-ai#prevention_13413d606ef2bbde5b69ce9556c8b7d660a5a959aaeabac4a8218476493df8a8",
+      "relationship": "hasPrevention",
+      "label": "Has prevention"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_potato_early_blight|hasPrevention|https://example.org/agrologic-ai#prevention_72a23c24694cac4a858b092b25a784bc4d9134ecc24913b4fd194cb5a544717d",
+      "source": "https://example.org/agrologic-ai#disease_potato_early_blight",
+      "target": "https://example.org/agrologic-ai#prevention_72a23c24694cac4a858b092b25a784bc4d9134ecc24913b4fd194cb5a544717d",
+      "relationship": "hasPrevention",
+      "label": "Has prevention"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_potato_late_blight|hasPrevention|https://example.org/agrologic-ai#prevention_3a41d5936d8af04e36aad982c39590fcbe07757c4c3df598eebccdfd3d1c0283",
+      "source": "https://example.org/agrologic-ai#disease_potato_late_blight",
+      "target": "https://example.org/agrologic-ai#prevention_3a41d5936d8af04e36aad982c39590fcbe07757c4c3df598eebccdfd3d1c0283",
+      "relationship": "hasPrevention",
+      "label": "Has prevention"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_potato_late_blight|hasPrevention|https://example.org/agrologic-ai#prevention_b91a78280b6c84c876b9495e843e1b61d6c82b92c42e59e6aba13014a0223c9c",
+      "source": "https://example.org/agrologic-ai#disease_potato_late_blight",
+      "target": "https://example.org/agrologic-ai#prevention_b91a78280b6c84c876b9495e843e1b61d6c82b92c42e59e6aba13014a0223c9c",
+      "relationship": "hasPrevention",
+      "label": "Has prevention"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_rice_bacterial_leaf_blight|hasPrevention|https://example.org/agrologic-ai#prevention_87ba378e6a6bdb55c9d5f50a9c3c9454248a1462b6e8dee9fc906f7bf351f340",
+      "source": "https://example.org/agrologic-ai#disease_rice_bacterial_leaf_blight",
+      "target": "https://example.org/agrologic-ai#prevention_87ba378e6a6bdb55c9d5f50a9c3c9454248a1462b6e8dee9fc906f7bf351f340",
+      "relationship": "hasPrevention",
+      "label": "Has prevention"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_rice_bacterial_leaf_blight|hasPrevention|https://example.org/agrologic-ai#prevention_b5d30e74410f11379f5eef34a0295a5e11cea564968c3bd689e587be5047a8b9",
+      "source": "https://example.org/agrologic-ai#disease_rice_bacterial_leaf_blight",
+      "target": "https://example.org/agrologic-ai#prevention_b5d30e74410f11379f5eef34a0295a5e11cea564968c3bd689e587be5047a8b9",
+      "relationship": "hasPrevention",
+      "label": "Has prevention"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_rice_blast|hasPrevention|https://example.org/agrologic-ai#prevention_e873ff58b0f61d3279be7ce167e707785e10c159b69d5fa31ca6461fc0a7aef5",
+      "source": "https://example.org/agrologic-ai#disease_rice_blast",
+      "target": "https://example.org/agrologic-ai#prevention_e873ff58b0f61d3279be7ce167e707785e10c159b69d5fa31ca6461fc0a7aef5",
+      "relationship": "hasPrevention",
+      "label": "Has prevention"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_rice_blast|hasPrevention|https://example.org/agrologic-ai#prevention_f8bc6e1907c56c8e204a74b273189eae1ce05f3746874fe8b6a47e71582fc115",
+      "source": "https://example.org/agrologic-ai#disease_rice_blast",
+      "target": "https://example.org/agrologic-ai#prevention_f8bc6e1907c56c8e204a74b273189eae1ce05f3746874fe8b6a47e71582fc115",
+      "relationship": "hasPrevention",
+      "label": "Has prevention"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_rice_brown_spot|hasPrevention|https://example.org/agrologic-ai#prevention_01c94839ff95f416e12cf61e76c9a3b4599bee077daa9127cbede3a5d437866a",
+      "source": "https://example.org/agrologic-ai#disease_rice_brown_spot",
+      "target": "https://example.org/agrologic-ai#prevention_01c94839ff95f416e12cf61e76c9a3b4599bee077daa9127cbede3a5d437866a",
+      "relationship": "hasPrevention",
+      "label": "Has prevention"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_rice_brown_spot|hasPrevention|https://example.org/agrologic-ai#prevention_1876adce36d8a8701135d119b8d905f1638223246d1b95c1970494d9a69e80ba",
+      "source": "https://example.org/agrologic-ai#disease_rice_brown_spot",
+      "target": "https://example.org/agrologic-ai#prevention_1876adce36d8a8701135d119b8d905f1638223246d1b95c1970494d9a69e80ba",
+      "relationship": "hasPrevention",
+      "label": "Has prevention"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_tomato_bacterial_wilt|hasPrevention|https://example.org/agrologic-ai#prevention_3287d9c0104c761831186a36505fce863424f376e13dd690aafa3e9f0281f18c",
+      "source": "https://example.org/agrologic-ai#disease_tomato_bacterial_wilt",
+      "target": "https://example.org/agrologic-ai#prevention_3287d9c0104c761831186a36505fce863424f376e13dd690aafa3e9f0281f18c",
+      "relationship": "hasPrevention",
+      "label": "Has prevention"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_tomato_bacterial_wilt|hasPrevention|https://example.org/agrologic-ai#prevention_bb715a0fa33968e01b2e1c821e2850a4df5fc2e19e9ff7dbe027158d757fd7c8",
+      "source": "https://example.org/agrologic-ai#disease_tomato_bacterial_wilt",
+      "target": "https://example.org/agrologic-ai#prevention_bb715a0fa33968e01b2e1c821e2850a4df5fc2e19e9ff7dbe027158d757fd7c8",
+      "relationship": "hasPrevention",
+      "label": "Has prevention"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_tomato_early_blight|hasPrevention|https://example.org/agrologic-ai#prevention_11901d92f112de5610b2f271b0089699f1fac08c27f42b7c1efe3b8aaa0589aa",
+      "source": "https://example.org/agrologic-ai#disease_tomato_early_blight",
+      "target": "https://example.org/agrologic-ai#prevention_11901d92f112de5610b2f271b0089699f1fac08c27f42b7c1efe3b8aaa0589aa",
+      "relationship": "hasPrevention",
+      "label": "Has prevention"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_tomato_early_blight|hasPrevention|https://example.org/agrologic-ai#prevention_81772df812ad0b345d5364c39216453c7aa94e9f0058d1176a6b42aae5bb0808",
+      "source": "https://example.org/agrologic-ai#disease_tomato_early_blight",
+      "target": "https://example.org/agrologic-ai#prevention_81772df812ad0b345d5364c39216453c7aa94e9f0058d1176a6b42aae5bb0808",
+      "relationship": "hasPrevention",
+      "label": "Has prevention"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_tomato_late_blight|hasPrevention|https://example.org/agrologic-ai#prevention_26ca590df681ad78eef0971958f7dee90c22accec0a61ebfb3fc99ed82b2e80d",
+      "source": "https://example.org/agrologic-ai#disease_tomato_late_blight",
+      "target": "https://example.org/agrologic-ai#prevention_26ca590df681ad78eef0971958f7dee90c22accec0a61ebfb3fc99ed82b2e80d",
+      "relationship": "hasPrevention",
+      "label": "Has prevention"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_tomato_late_blight|hasPrevention|https://example.org/agrologic-ai#prevention_87835945dd7b35c5dd391f9911e55177a50ad2d2bc29859ca49c8e689ebd91ae",
+      "source": "https://example.org/agrologic-ai#disease_tomato_late_blight",
+      "target": "https://example.org/agrologic-ai#prevention_87835945dd7b35c5dd391f9911e55177a50ad2d2bc29859ca49c8e689ebd91ae",
+      "relationship": "hasPrevention",
+      "label": "Has prevention"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_chilli_anthracnose|hasPathogenType|https://example.org/agrologic-ai#pathogentype_fungal",
+      "source": "https://example.org/agrologic-ai#disease_chilli_anthracnose",
+      "target": "https://example.org/agrologic-ai#pathogentype_fungal",
+      "relationship": "hasPathogenType",
+      "label": "Has pathogen type"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_chilli_leaf_curl|hasPathogenType|https://example.org/agrologic-ai#pathogentype_viral",
+      "source": "https://example.org/agrologic-ai#disease_chilli_leaf_curl",
+      "target": "https://example.org/agrologic-ai#pathogentype_viral",
+      "relationship": "hasPathogenType",
+      "label": "Has pathogen type"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_chilli_powdery_mildew|hasPathogenType|https://example.org/agrologic-ai#pathogentype_fungal",
+      "source": "https://example.org/agrologic-ai#disease_chilli_powdery_mildew",
+      "target": "https://example.org/agrologic-ai#pathogentype_fungal",
+      "relationship": "hasPathogenType",
+      "label": "Has pathogen type"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_potato_common_scab|hasPathogenType|https://example.org/agrologic-ai#pathogentype_bacterial",
+      "source": "https://example.org/agrologic-ai#disease_potato_common_scab",
+      "target": "https://example.org/agrologic-ai#pathogentype_bacterial",
+      "relationship": "hasPathogenType",
+      "label": "Has pathogen type"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_potato_early_blight|hasPathogenType|https://example.org/agrologic-ai#pathogentype_fungal",
+      "source": "https://example.org/agrologic-ai#disease_potato_early_blight",
+      "target": "https://example.org/agrologic-ai#pathogentype_fungal",
+      "relationship": "hasPathogenType",
+      "label": "Has pathogen type"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_potato_late_blight|hasPathogenType|https://example.org/agrologic-ai#pathogentype_oomycete",
+      "source": "https://example.org/agrologic-ai#disease_potato_late_blight",
+      "target": "https://example.org/agrologic-ai#pathogentype_oomycete",
+      "relationship": "hasPathogenType",
+      "label": "Has pathogen type"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_rice_bacterial_leaf_blight|hasPathogenType|https://example.org/agrologic-ai#pathogentype_bacterial",
+      "source": "https://example.org/agrologic-ai#disease_rice_bacterial_leaf_blight",
+      "target": "https://example.org/agrologic-ai#pathogentype_bacterial",
+      "relationship": "hasPathogenType",
+      "label": "Has pathogen type"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_rice_blast|hasPathogenType|https://example.org/agrologic-ai#pathogentype_fungal",
+      "source": "https://example.org/agrologic-ai#disease_rice_blast",
+      "target": "https://example.org/agrologic-ai#pathogentype_fungal",
+      "relationship": "hasPathogenType",
+      "label": "Has pathogen type"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_rice_brown_spot|hasPathogenType|https://example.org/agrologic-ai#pathogentype_fungal",
+      "source": "https://example.org/agrologic-ai#disease_rice_brown_spot",
+      "target": "https://example.org/agrologic-ai#pathogentype_fungal",
+      "relationship": "hasPathogenType",
+      "label": "Has pathogen type"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_tomato_bacterial_wilt|hasPathogenType|https://example.org/agrologic-ai#pathogentype_bacterial",
+      "source": "https://example.org/agrologic-ai#disease_tomato_bacterial_wilt",
+      "target": "https://example.org/agrologic-ai#pathogentype_bacterial",
+      "relationship": "hasPathogenType",
+      "label": "Has pathogen type"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_tomato_early_blight|hasPathogenType|https://example.org/agrologic-ai#pathogentype_fungal",
+      "source": "https://example.org/agrologic-ai#disease_tomato_early_blight",
+      "target": "https://example.org/agrologic-ai#pathogentype_fungal",
+      "relationship": "hasPathogenType",
+      "label": "Has pathogen type"
+    },
+    {
+      "id": "https://example.org/agrologic-ai#disease_tomato_late_blight|hasPathogenType|https://example.org/agrologic-ai#pathogentype_oomycete",
+      "source": "https://example.org/agrologic-ai#disease_tomato_late_blight",
+      "target": "https://example.org/agrologic-ai#pathogentype_oomycete",
+      "relationship": "hasPathogenType",
+      "label": "Has pathogen type"
+    }
+  ],
+  "statistics": {
+    "total_nodes": 109,
+    "total_edges": 120,
+    "node_categories": {
+      "Crop": 4,
+      "Disease": 12,
+      "Symptom": 42,
+      "Treatment": 23,
+      "Prevention": 24,
+      "PathogenType": 4
+    },
+    "relationship_categories": {
+      "affectedBy": 12,
+      "hasSymptom": 48,
+      "hasTreatment": 24,
+      "hasPrevention": 24,
+      "hasPathogenType": 12
+    }
+  }
+}
