@@ -1,0 +1,170 @@
+﻿{
+  "spindle_shaped_lesions": {
+    "en": "Look for elongated leaf spots that are wider in the middle and narrow at both ends.",
+    "si": "පත්‍ර මත මැදින් පළල් වූ දෙකෙළවර සිහින් දිගටි ලප තිබේද බලන්න."
+  },
+  "grey_lesion_centres": {
+    "en": "Look for spots with a grey or ash-coloured centre.",
+    "si": "ලපවල මැද කොටස අළු පැහැයක් ගෙන තිබේද බලන්න."
+  },
+  "brown_lesion_margins": {
+    "en": "Look for brown borders surrounding damaged areas on the leaf.",
+    "si": "පත්‍රයේ හානි වූ ලප වටා දුඹුරු පැහැති දාර තිබේද බලන්න."
+  },
+  "neck_rot": {
+    "en": "Check whether the neck below the rice panicle appears damaged, darkened or rotten.",
+    "si": "වී කරලට පහළින් ඇති ගෙල කොටස කළු පැහැ වී හෝ කුණු වී තිබේද බලන්න."
+  },
+  "water_soaked_leaf_margins": {
+    "en": "Look for leaf edges that appear unusually wet or water-soaked.",
+    "si": "පත්‍ර දාර ජලයෙන් තෙත් වූවාක් මෙන් පෙනේද බලන්න."
+  },
+  "yellow_leaf_streaks": {
+    "en": "Look for long yellow streaks running along the leaves.",
+    "si": "පත්‍ර දිගේ දිගටි කහ පැහැති ඉරි තිබේද බලන්න."
+  },
+  "leaf_tip_drying": {
+    "en": "Check whether the tips of the leaves are drying out.",
+    "si": "පත්‍රවල අග කොටස් වියළී තිබේද බලන්න."
+  },
+  "seedling_wilting": {
+    "en": "Look for young seedlings that have become limp or drooping.",
+    "si": "කුඩා පැළ මැලවී පහළට නැමී තිබේද බලන්න."
+  },
+  "circular_brown_spots": {
+    "en": "Look for round brown spots on the plant leaves.",
+    "si": "ශාකයේ පත්‍ර මත වටකුරු දුඹුරු පැහැති ලප තිබේද බලන්න."
+  },
+  "oval_leaf_lesions": {
+    "en": "Look for oval-shaped damaged areas on the leaves.",
+    "si": "පත්‍ර මත බිත්තරයක හැඩයට සමාන දිගටි ලප තිබේද බලන්න."
+  },
+  "dark_lesion_margins": {
+    "en": "Check whether the borders of leaf spots are darker than their centres.",
+    "si": "ලපවල මැද කොටසට වඩා දාර තද පැහැයක් ගෙන තිබේද බලන්න."
+  },
+  "grain_discoloration": {
+    "en": "Look for grains that have changed from their normal colour.",
+    "si": "වී ඇටවල සාමාන්‍ය පැහැය වෙනස් වී තිබේද බලන්න."
+  },
+  "concentric_ring_spots": {
+    "en": "Look for spots containing several rings arranged around the same centre, resembling a target.",
+    "si": "ඉලක්කයක හැඩයට සමානව එකම මධ්‍යයක් වටා වළලු කිහිපයක් සහිත ලප තිබේද බලන්න."
+  },
+  "dark_leaf_spots": {
+    "en": "Look for dark brown or blackish spots on the leaves.",
+    "si": "පත්‍ර මත තද දුඹුරු හෝ කළු පැහැයට ආසන්න ලප තිබේද බලන්න."
+  },
+  "leaf_yellowing": {
+    "en": "Check whether normally green leaves are turning yellow.",
+    "si": "සාමාන්‍යයෙන් කොළ පැහැති පත්‍ර කහ පැහැයට හැරී තිබේද බලන්න."
+  },
+  "stem_lesions": {
+    "en": "Look for damaged or discoloured patches on the plant stem.",
+    "si": "ශාකයේ කඳ මත හානි වූ හෝ පැහැය වෙනස් වූ ලප තිබේද බලන්න."
+  },
+  "water_soaked_leaf_spots": {
+    "en": "Look for leaf spots that appear wet or soaked with water.",
+    "si": "පත්‍ර මත ජලයෙන් තෙත් වූවාක් මෙන් පෙනෙන ලප තිබේද බලන්න."
+  },
+  "dark_leaf_lesions": {
+    "en": "Look for dark damaged patches on the leaves.",
+    "si": "පත්‍ර මත තද පැහැති හානි වූ පැල්ලම් තිබේද බලන්න."
+  },
+  "white_leaf_underside_growth": {
+    "en": "Inspect the underside of affected leaves for visible white growth.",
+    "si": "හානි වූ පත්‍රවල යටි පැත්තේ සුදු පැහැති වර්ධනයක් තිබේද බලන්න."
+  },
+  "brown_fruit_lesions": {
+    "en": "Look for brown damaged patches on the fruit surface.",
+    "si": "ගෙඩි මතුපිට දුඹුරු පැහැති හානි වූ ලප තිබේද බලන්න."
+  },
+  "sudden_wilting": {
+    "en": "Check whether the plant has become limp or wilted over a short period.",
+    "si": "ශාකය කෙටි කාලයක් තුළ හදිසියේ මැලවී තිබේද බලන්න."
+  },
+  "permanent_wilting": {
+    "en": "Check whether the plant remains wilted without recovering.",
+    "si": "මැලවුණු ශාකය නැවත යථා තත්ත්වයට පත් නොවී පවතීද බලන්න."
+  },
+  "bacterial_ooze": {
+    "en": "Look for unusual cloudy or milky fluid emerging from damaged plant tissue. Ask an agricultural officer to confirm its cause.",
+    "si": "හානි වූ ශාක පටකවලින් කිරි පැහැයට සමාන දියරයක් පිටවන්නේද බලන්න. එහි හේතුව කෘෂිකර්ම නිලධාරියෙකු මඟින් තහවුරු කරගන්න."
+  },
+  "vascular_discoloration": {
+    "en": "Look for unusual browning of internal water-conducting tissues if already visible in a damaged stem.",
+    "si": "හානි වූ කඳක ඇතුළත පටක දැනටමත් පෙනේ නම් ජලය ගෙනයන පටක දුඹුරු පැහැ වී තිබේද බලන්න."
+  },
+  "sunken_fruit_lesions": {
+    "en": "Look for damaged fruit spots that sink below the surrounding surface.",
+    "si": "ගෙඩියේ සාමාන්‍ය මතුපිටට වඩා ඇතුළට ගිලුණු ලප තිබේද බලන්න."
+  },
+  "circular_fruit_spots": {
+    "en": "Look for round spots on the fruit surface.",
+    "si": "ගෙඩි මතුපිට වටකුරු ලප තිබේද බලන්න."
+  },
+  "dark_fruit_lesions": {
+    "en": "Look for dark damaged areas on the fruit.",
+    "si": "ගෙඩි මත තද පැහැති හානි වූ කොටස් තිබේද බලන්න."
+  },
+  "fruit_rot": {
+    "en": "Check whether parts of the fruit are decaying, softening or breaking down.",
+    "si": "ගෙඩියේ කොටස් කුණු වී හෝ මෘදු වී විනාශ වෙමින් පවතීද බලන්න."
+  },
+  "leaf_curling": {
+    "en": "Look for leaves that curl inward or outward instead of remaining flat.",
+    "si": "පත්‍ර පැතලිව නොපවතින අතර ඇතුළට හෝ පිටතට රෝල් වී තිබේද බලන්න."
+  },
+  "leaf_puckering": {
+    "en": "Look for leaves with a wrinkled or uneven surface.",
+    "si": "පත්‍ර මතුපිට හැකිළී රැලි වැටී තිබේද බලන්න."
+  },
+  "reduced_leaf_size": {
+    "en": "Compare leaves with healthy plants of a similar age and check whether they are unusually small.",
+    "si": "සමාන වයසේ නිරෝගී ශාක සමඟ සසඳන විට පත්‍ර අසාමාන්‍ය ලෙස කුඩාද බලන්න."
+  },
+  "stunted_growth": {
+    "en": "Check whether the plant is growing less than comparable healthy plants.",
+    "si": "සමාන තත්ත්වවල නිරෝගී ශාකවලට වඩා මෙම ශාකයේ වර්ධනය අඩුද බලන්න."
+  },
+  "white_powdery_growth": {
+    "en": "Look for white powder-like material on the plant surface.",
+    "si": "ශාක මතුපිට සුදු පිටි වැනි ආවරණයක් තිබේද බලන්න."
+  },
+  "yellow_leaf_patches": {
+    "en": "Look for distinct yellow patches on otherwise green leaves.",
+    "si": "කොළ පැහැති පත්‍ර මත වෙන්ව පෙනෙන කහ පැහැති පැල්ලම් තිබේද බලන්න."
+  },
+  "brown_leaf_patches": {
+    "en": "Look for brown patches on the leaf surface.",
+    "si": "පත්‍ර මතුපිට දුඹුරු පැහැති පැල්ලම් තිබේද බලන්න."
+  },
+  "premature_leaf_drop": {
+    "en": "Check whether leaves are falling earlier than expected for the plant's growth stage.",
+    "si": "ශාකයේ වර්ධන අවධිය අනුව බලාපොරොත්තු වන කාලයට පෙර පත්‍ර හැලෙනවාද බලන්න."
+  },
+  "older_leaf_damage": {
+    "en": "Inspect older leaves for spots, drying or other visible damage.",
+    "si": "පැරණි පත්‍රවල ලප, වියළීම හෝ වෙනත් දෘශ්‍ය හානි තිබේද බලන්න."
+  },
+  "brown_tuber_rot": {
+    "en": "Look for brown decaying areas in affected potato tubers.",
+    "si": "අර්තාපල් අලවල දුඹුරු පැහැති කුණු වූ කොටස් තිබේද බලන්න."
+  },
+  "corky_tuber_lesions": {
+    "en": "Look for dry, rough, cork-like patches on the potato skin.",
+    "si": "අර්තාපල් පොත්ත මත වියළි, රළු, කිරළ වැනි ලප තිබේද බලන්න."
+  },
+  "rough_tuber_surface": {
+    "en": "Check whether the potato skin has an unusually rough surface.",
+    "si": "අර්තාපල් පොත්ත අසාමාන්‍ය ලෙස රළු වී තිබේද බලන්න."
+  },
+  "raised_tuber_scabs": {
+    "en": "Look for rough scab-like patches raised above the potato surface.",
+    "si": "අර්තාපල් මතුපිටින් ඉහළට නෙරා ඇති රළු කැළැල් තිබේද බලන්න."
+  },
+  "pitted_tuber_scabs": {
+    "en": "Look for scab-like patches forming small depressions in the potato surface.",
+    "si": "අර්තාපල් මතුපිට කුඩා වළවල් මෙන් ඇතුළට ගිලුණු කැළැල් තිබේද බලන්න."
+  }
+}

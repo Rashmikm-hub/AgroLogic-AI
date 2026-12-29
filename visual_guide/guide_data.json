@@ -1,0 +1,1247 @@
+{
+  "system": "AgroLogic AI",
+  "schema_version": "1.0.0",
+  "languages": [
+    "en",
+    "si"
+  ],
+  "educational_only": true,
+  "statistics": {
+    "crops": 4,
+    "diseases": 12,
+    "symptoms": 42,
+    "image_slots": 58,
+    "available_images": 16,
+    "missing_images": 42
+  },
+  "crops": [
+    {
+      "id": "rice",
+      "name": {
+        "en": "Rice",
+        "si": "වී"
+      },
+      "diseases": [
+        "rice_blast",
+        "rice_bacterial_leaf_blight",
+        "rice_brown_spot"
+      ],
+      "image": {
+        "local_path": "assets/images/crops/rice.jpg",
+        "author": "Trevor Glenn",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Oryza_sativa%28Asian_Rice%29.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "caption": {
+          "en": "Rice",
+          "si": "වී"
+        },
+        "width": 4032,
+        "height": 2268,
+        "verification_status": "pending",
+        "educational_reference": true
+      }
+    },
+    {
+      "id": "tomato",
+      "name": {
+        "en": "Tomato",
+        "si": "තක්කාලි"
+      },
+      "diseases": [
+        "tomato_early_blight",
+        "tomato_late_blight",
+        "tomato_bacterial_wilt"
+      ],
+      "image": {
+        "local_path": "assets/images/crops/tomato.jpg",
+        "author": "Shixart1985",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ripe_tomato_on_the_plant.jpg",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "caption": {
+          "en": "Tomato",
+          "si": "තක්කාලි"
+        },
+        "width": 4387,
+        "height": 2929,
+        "verification_status": "pending",
+        "educational_reference": true
+      }
+    },
+    {
+      "id": "chilli",
+      "name": {
+        "en": "Chilli",
+        "si": "මිරිස්"
+      },
+      "diseases": [
+        "chilli_anthracnose",
+        "chilli_leaf_curl",
+        "chilli_powdery_mildew"
+      ],
+      "image": {
+        "local_path": "assets/images/crops/chilli.jpg",
+        "author": "Forest & Kim Starr",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Starr_070730-7843_Capsicum_annuum.jpg",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "caption": {
+          "en": "Chilli",
+          "si": "මිරිස්"
+        },
+        "width": 2112,
+        "height": 2816,
+        "verification_status": "pending",
+        "educational_reference": true
+      }
+    },
+    {
+      "id": "potato",
+      "name": {
+        "en": "Potato",
+        "si": "අර්තාපල්"
+      },
+      "diseases": [
+        "potato_early_blight",
+        "potato_late_blight",
+        "potato_common_scab"
+      ],
+      "image": {
+        "local_path": "assets/images/crops/potato.jpg",
+        "author": "PROPOLI87",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Patate_appena_raccolte.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "caption": {
+          "en": "Potato",
+          "si": "අර්තාපල්"
+        },
+        "width": 4624,
+        "height": 3468,
+        "verification_status": "pending",
+        "educational_reference": true
+      }
+    }
+  ],
+  "diseases": [
+    {
+      "id": "rice_blast",
+      "crop_id": "rice",
+      "name": {
+        "en": "Rice Blast",
+        "si": "වී බ්ලාස්ට් රෝගය"
+      },
+      "symptoms": [
+        "spindle_shaped_lesions",
+        "grey_lesion_centres",
+        "brown_lesion_margins",
+        "neck_rot"
+      ],
+      "image": {
+        "local_path": "assets/images/diseases/rice/rice_blast.jpg",
+        "author": "Yulin Jia, USDA Agricultural Research Service",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Rice_blast_Magnaporthe_grisea.jpg",
+        "license": "Public domain (USDA)",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Rice_blast_Magnaporthe_grisea.jpg",
+        "caption": {
+          "en": "Rice Blast",
+          "si": "වී බ්ලාස්ට් රෝගය"
+        },
+        "width": 640,
+        "height": 475,
+        "verification_status": "pending",
+        "educational_reference": true
+      }
+    },
+    {
+      "id": "rice_bacterial_leaf_blight",
+      "crop_id": "rice",
+      "name": {
+        "en": "Bacterial Leaf Blight",
+        "si": "වී බැක්ටීරියා පත්‍ර අංගමාරය"
+      },
+      "symptoms": [
+        "water_soaked_leaf_margins",
+        "yellow_leaf_streaks",
+        "leaf_tip_drying",
+        "seedling_wilting"
+      ],
+      "image": {
+        "local_path": "assets/images/diseases/rice/rice_bacterial_leaf_blight.jpg",
+        "author": "Donald Groth, Louisiana State University AgCenter, Bugwood.org",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bacterial_blight_of_rice.jpeg",
+        "license": "CC BY 3.0 US",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/us/",
+        "caption": {
+          "en": "Bacterial Leaf Blight",
+          "si": "වී බැක්ටීරියා පත්‍ර අංගමාරය"
+        },
+        "width": 3071,
+        "height": 2138,
+        "verification_status": "pending",
+        "educational_reference": true
+      }
+    },
+    {
+      "id": "rice_brown_spot",
+      "crop_id": "rice",
+      "name": {
+        "en": "Brown Spot",
+        "si": "වී දුඹුරු ලප රෝගය"
+      },
+      "symptoms": [
+        "circular_brown_spots",
+        "oval_leaf_lesions",
+        "dark_lesion_margins",
+        "grain_discoloration"
+      ],
+      "image": {
+        "local_path": "assets/images/diseases/rice/rice_brown_spot.jpg",
+        "author": "William M. Brown Jr., Bugwood.org",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Helminthosporium_oryzae_at_Oryza_sativa_%2801%29.jpg",
+        "license": "CC BY 3.0 US",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/us/",
+        "caption": {
+          "en": "Brown Spot",
+          "si": "වී දුඹුරු ලප රෝගය"
+        },
+        "width": 2022,
+        "height": 3071,
+        "verification_status": "pending",
+        "educational_reference": true
+      }
+    },
+    {
+      "id": "tomato_early_blight",
+      "crop_id": "tomato",
+      "name": {
+        "en": "Early Blight",
+        "si": "තක්කාලි මුල් අංගමාරය"
+      },
+      "symptoms": [
+        "concentric_ring_spots",
+        "dark_leaf_spots",
+        "leaf_yellowing",
+        "stem_lesions"
+      ],
+      "image": {
+        "local_path": "assets/images/diseases/tomato/tomato_early_blight.jpg",
+        "author": "Dwight Sipler",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Early_blight_on_tomato_leaves_%287871930010%29.jpg",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "caption": {
+          "en": "Early Blight",
+          "si": "තක්කාලි මුල් අංගමාරය"
+        },
+        "width": 3872,
+        "height": 2592,
+        "verification_status": "pending",
+        "educational_reference": true
+      }
+    },
+    {
+      "id": "tomato_late_blight",
+      "crop_id": "tomato",
+      "name": {
+        "en": "Late Blight",
+        "si": "තක්කාලි පසු අංගමාරය"
+      },
+      "symptoms": [
+        "water_soaked_leaf_spots",
+        "dark_leaf_lesions",
+        "white_leaf_underside_growth",
+        "brown_fruit_lesions"
+      ],
+      "image": {
+        "local_path": "assets/images/diseases/tomato/tomato_late_blight.jpg",
+        "author": "Scot Nelson",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Tomato_late_blight_foliar_lesions_%285816740026%29.jpg",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "caption": {
+          "en": "Late Blight",
+          "si": "තක්කාලි පසු අංගමාරය"
+        },
+        "width": 2784,
+        "height": 1856,
+        "verification_status": "pending",
+        "educational_reference": true
+      }
+    },
+    {
+      "id": "tomato_bacterial_wilt",
+      "crop_id": "tomato",
+      "name": {
+        "en": "Bacterial Wilt",
+        "si": "තක්කාලි බැක්ටීරියා මැලවීමේ රෝගය"
+      },
+      "symptoms": [
+        "sudden_wilting",
+        "permanent_wilting",
+        "bacterial_ooze",
+        "vascular_discoloration"
+      ],
+      "image": {
+        "local_path": "assets/images/diseases/tomato/tomato_bacterial_wilt.jpg",
+        "author": "Clemson University - USDA Cooperative Extension Slide Series, Bugwood.org",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ralstonis_wilt_symptom.jpg",
+        "license": "Public domain (USDA)",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Ralstonis_wilt_symptom.jpg",
+        "caption": {
+          "en": "Bacterial Wilt",
+          "si": "තක්කාලි බැක්ටීරියා මැලවීමේ රෝගය"
+        },
+        "width": 2464,
+        "height": 3072,
+        "verification_status": "pending",
+        "educational_reference": true
+      }
+    },
+    {
+      "id": "chilli_anthracnose",
+      "crop_id": "chilli",
+      "name": {
+        "en": "Anthracnose",
+        "si": "මිරිස් ඇන්ත්‍රැක්නෝස් රෝගය"
+      },
+      "symptoms": [
+        "sunken_fruit_lesions",
+        "circular_fruit_spots",
+        "dark_fruit_lesions",
+        "fruit_rot"
+      ],
+      "image": {
+        "local_path": "assets/images/diseases/chilli/chilli_anthracnose.jpg",
+        "author": "F. Liu et al. (2016), Scientific Reports 6:32761, Fig. 1",
+        "source_url": "https://www.nature.com/articles/srep32761/figures/1",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "caption": {
+          "en": "Anthracnose",
+          "si": "මිරිස් ඇන්ත්‍රැක්නෝස් රෝගය"
+        },
+        "width": 1395,
+        "height": 2287,
+        "verification_status": "pending",
+        "educational_reference": true
+      }
+    },
+    {
+      "id": "chilli_leaf_curl",
+      "crop_id": "chilli",
+      "name": {
+        "en": "Viral Leaf Curl",
+        "si": "මිරිස් වෛරස් පත්‍ර රැලි වීමේ රෝගය"
+      },
+      "symptoms": [
+        "leaf_curling",
+        "leaf_puckering",
+        "reduced_leaf_size",
+        "stunted_growth"
+      ],
+      "image": {
+        "local_path": "assets/images/diseases/chilli/chilli_leaf_curl.jpg",
+        "author": "Philarium at English Wikipedia",
+        "source_url": "https://commons.wikimedia.org/wiki/File:SequoiaBio_Leaf_Curl.jpg",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "caption": {
+          "en": "Viral Leaf Curl",
+          "si": "මිරිස් වෛරස් පත්‍ර රැලි වීමේ රෝගය"
+        },
+        "width": 640,
+        "height": 480,
+        "verification_status": "pending",
+        "educational_reference": true
+      }
+    },
+    {
+      "id": "chilli_powdery_mildew",
+      "crop_id": "chilli",
+      "name": {
+        "en": "Powdery Mildew",
+        "si": "මිරිස් පිටි පුස් රෝගය"
+      },
+      "symptoms": [
+        "white_powdery_growth",
+        "yellow_leaf_patches",
+        "brown_leaf_patches",
+        "premature_leaf_drop"
+      ],
+      "image": {
+        "local_path": "assets/images/diseases/chilli/chilli_powdery_mildew.jpg",
+        "author": "Dr. Parthasarathy Seethapathy, Amrita School of Agricultural Sciences, Bugwood.org",
+        "source_url": "https://commons.wikimedia.org/wiki/File:5573619-PPT-powdery_mildew_%28Leveillula_taurica%29.jpg",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "caption": {
+          "en": "Powdery Mildew",
+          "si": "මිරිස් පිටි පුස් රෝගය"
+        },
+        "width": 1536,
+        "height": 864,
+        "verification_status": "pending",
+        "educational_reference": true
+      }
+    },
+    {
+      "id": "potato_early_blight",
+      "crop_id": "potato",
+      "name": {
+        "en": "Early Blight",
+        "si": "අර්තාපල් මුල් අංගමාරය"
+      },
+      "symptoms": [
+        "concentric_ring_spots",
+        "dark_leaf_spots",
+        "leaf_yellowing",
+        "older_leaf_damage"
+      ],
+      "image": {
+        "local_path": "assets/images/diseases/potato/potato_early_blight.jpg",
+        "author": "PlantVillage - David P. Hughes and Marcel Salathé",
+        "source_url": "https://github.com/spMohanty/PlantVillage-Dataset/blob/master/raw/color/Potato___Early_blight/001187a0-57ab-4329-baff-e7246a9edeb0___RS_Early.B%208178.JPG",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "caption": {
+          "en": "Early Blight",
+          "si": "අර්තාපල් මුල් අංගමාරය"
+        },
+        "width": 256,
+        "height": 256,
+        "verification_status": "pending",
+        "educational_reference": true
+      }
+    },
+    {
+      "id": "potato_late_blight",
+      "crop_id": "potato",
+      "name": {
+        "en": "Late Blight",
+        "si": "අර්තාපල් පසු අංගමාරය"
+      },
+      "symptoms": [
+        "water_soaked_leaf_spots",
+        "dark_leaf_lesions",
+        "white_leaf_underside_growth",
+        "brown_tuber_rot"
+      ],
+      "image": {
+        "local_path": "assets/images/diseases/potato/potato_late_blight.jpg",
+        "author": "Björn Andersson (SLU)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Potato_Late_Blight.JPG",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "caption": {
+          "en": "Late Blight",
+          "si": "අර්තාපල් පසු අංගමාරය"
+        },
+        "width": 2048,
+        "height": 1536,
+        "verification_status": "pending",
+        "educational_reference": true
+      }
+    },
+    {
+      "id": "potato_common_scab",
+      "crop_id": "potato",
+      "name": {
+        "en": "Common Scab",
+        "si": "අර්තාපල් පොතු කැළැල් රෝගය"
+      },
+      "symptoms": [
+        "corky_tuber_lesions",
+        "rough_tuber_surface",
+        "raised_tuber_scabs",
+        "pitted_tuber_scabs"
+      ],
+      "image": {
+        "local_path": "assets/images/diseases/potato/potato_common_scab.jpg",
+        "author": "JasonG1313",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Streptomyces_Scabies.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "caption": {
+          "en": "Common Scab",
+          "si": "අර්තාපල් පොතු කැළැල් රෝගය"
+        },
+        "width": 1623,
+        "height": 1593,
+        "verification_status": "pending",
+        "educational_reference": true
+      }
+    }
+  ],
+  "symptoms": [
+    {
+      "id": "bacterial_ooze",
+      "name": {
+        "en": "Bacterial ooze",
+        "si": "බැක්ටීරියාමය දියර පිටවීම"
+      },
+      "description": {
+        "en": "Look for unusual cloudy or milky fluid emerging from damaged plant tissue. Ask an agricultural officer to confirm its cause.",
+        "si": "හානි වූ ශාක පටකවලින් කිරි පැහැයට සමාන දියරයක් පිටවන්නේද බලන්න. එහි හේතුව කෘෂිකර්ම නිලධාරියෙකු මඟින් තහවුරු කරගන්න."
+      },
+      "related_diseases": [
+        "tomato_bacterial_wilt"
+      ],
+      "related_crops": [
+        "tomato"
+      ],
+      "image": null
+    },
+    {
+      "id": "brown_fruit_lesions",
+      "name": {
+        "en": "Brown fruit lesions",
+        "si": "ගෙඩි මත දුඹුරු රෝගී ලප"
+      },
+      "description": {
+        "en": "Look for brown damaged patches on the fruit surface.",
+        "si": "ගෙඩි මතුපිට දුඹුරු පැහැති හානි වූ ලප තිබේද බලන්න."
+      },
+      "related_diseases": [
+        "tomato_late_blight"
+      ],
+      "related_crops": [
+        "tomato"
+      ],
+      "image": null
+    },
+    {
+      "id": "brown_leaf_patches",
+      "name": {
+        "en": "Brown leaf patches",
+        "si": "පත්‍ර මත දුඹුරු පැහැති පැල්ලම්"
+      },
+      "description": {
+        "en": "Look for brown patches on the leaf surface.",
+        "si": "පත්‍ර මතුපිට දුඹුරු පැහැති පැල්ලම් තිබේද බලන්න."
+      },
+      "related_diseases": [
+        "chilli_powdery_mildew"
+      ],
+      "related_crops": [
+        "chilli"
+      ],
+      "image": null
+    },
+    {
+      "id": "brown_lesion_margins",
+      "name": {
+        "en": "Brown lesion margins",
+        "si": "ලපවල දාර දුඹුරු පැහැ වීම"
+      },
+      "description": {
+        "en": "Look for brown borders surrounding damaged areas on the leaf.",
+        "si": "පත්‍රයේ හානි වූ ලප වටා දුඹුරු පැහැති දාර තිබේද බලන්න."
+      },
+      "related_diseases": [
+        "rice_blast"
+      ],
+      "related_crops": [
+        "rice"
+      ],
+      "image": null
+    },
+    {
+      "id": "brown_tuber_rot",
+      "name": {
+        "en": "Brown tuber rot",
+        "si": "අලවල දුඹුරු පැහැති කුණුවීම"
+      },
+      "description": {
+        "en": "Look for brown decaying areas in affected potato tubers.",
+        "si": "අර්තාපල් අලවල දුඹුරු පැහැති කුණු වූ කොටස් තිබේද බලන්න."
+      },
+      "related_diseases": [
+        "potato_late_blight"
+      ],
+      "related_crops": [
+        "potato"
+      ],
+      "image": null
+    },
+    {
+      "id": "circular_brown_spots",
+      "name": {
+        "en": "Circular brown spots",
+        "si": "වටකුරු දුඹුරු ලප"
+      },
+      "description": {
+        "en": "Look for round brown spots on the plant leaves.",
+        "si": "ශාකයේ පත්‍ර මත වටකුරු දුඹුරු පැහැති ලප තිබේද බලන්න."
+      },
+      "related_diseases": [
+        "rice_brown_spot"
+      ],
+      "related_crops": [
+        "rice"
+      ],
+      "image": null
+    },
+    {
+      "id": "circular_fruit_spots",
+      "name": {
+        "en": "Circular fruit spots",
+        "si": "ගෙඩි මත වටකුරු ලප"
+      },
+      "description": {
+        "en": "Look for round spots on the fruit surface.",
+        "si": "ගෙඩි මතුපිට වටකුරු ලප තිබේද බලන්න."
+      },
+      "related_diseases": [
+        "chilli_anthracnose"
+      ],
+      "related_crops": [
+        "chilli"
+      ],
+      "image": null
+    },
+    {
+      "id": "concentric_ring_spots",
+      "name": {
+        "en": "Concentric ring spots",
+        "si": "එකම මධ්‍යයක් වටා වළලු සහිත ලප"
+      },
+      "description": {
+        "en": "Look for spots containing several rings arranged around the same centre, resembling a target.",
+        "si": "ඉලක්කයක හැඩයට සමානව එකම මධ්‍යයක් වටා වළලු කිහිපයක් සහිත ලප තිබේද බලන්න."
+      },
+      "related_diseases": [
+        "tomato_early_blight",
+        "potato_early_blight"
+      ],
+      "related_crops": [
+        "potato",
+        "tomato"
+      ],
+      "image": null
+    },
+    {
+      "id": "corky_tuber_lesions",
+      "name": {
+        "en": "Corky tuber lesions",
+        "si": "අල මත කිරළ වැනි රළු ලප"
+      },
+      "description": {
+        "en": "Look for dry, rough, cork-like patches on the potato skin.",
+        "si": "අර්තාපල් පොත්ත මත වියළි, රළු, කිරළ වැනි ලප තිබේද බලන්න."
+      },
+      "related_diseases": [
+        "potato_common_scab"
+      ],
+      "related_crops": [
+        "potato"
+      ],
+      "image": null
+    },
+    {
+      "id": "dark_fruit_lesions",
+      "name": {
+        "en": "Dark fruit lesions",
+        "si": "ගෙඩි මත තද පැහැති රෝගී ලප"
+      },
+      "description": {
+        "en": "Look for dark damaged areas on the fruit.",
+        "si": "ගෙඩි මත තද පැහැති හානි වූ කොටස් තිබේද බලන්න."
+      },
+      "related_diseases": [
+        "chilli_anthracnose"
+      ],
+      "related_crops": [
+        "chilli"
+      ],
+      "image": null
+    },
+    {
+      "id": "dark_leaf_lesions",
+      "name": {
+        "en": "Dark leaf lesions",
+        "si": "පත්‍ර මත තද පැහැති රෝගී පැල්ලම්"
+      },
+      "description": {
+        "en": "Look for dark damaged patches on the leaves.",
+        "si": "පත්‍ර මත තද පැහැති හානි වූ පැල්ලම් තිබේද බලන්න."
+      },
+      "related_diseases": [
+        "tomato_late_blight",
+        "potato_late_blight"
+      ],
+      "related_crops": [
+        "potato",
+        "tomato"
+      ],
+      "image": null
+    },
+    {
+      "id": "dark_leaf_spots",
+      "name": {
+        "en": "Dark leaf spots",
+        "si": "පත්‍ර මත තද පැහැති ලප"
+      },
+      "description": {
+        "en": "Look for dark brown or blackish spots on the leaves.",
+        "si": "පත්‍ර මත තද දුඹුරු හෝ කළු පැහැයට ආසන්න ලප තිබේද බලන්න."
+      },
+      "related_diseases": [
+        "tomato_early_blight",
+        "potato_early_blight"
+      ],
+      "related_crops": [
+        "potato",
+        "tomato"
+      ],
+      "image": null
+    },
+    {
+      "id": "dark_lesion_margins",
+      "name": {
+        "en": "Dark lesion margins",
+        "si": "ලපවල දාර තද පැහැ වීම"
+      },
+      "description": {
+        "en": "Check whether the borders of leaf spots are darker than their centres.",
+        "si": "ලපවල මැද කොටසට වඩා දාර තද පැහැයක් ගෙන තිබේද බලන්න."
+      },
+      "related_diseases": [
+        "rice_brown_spot"
+      ],
+      "related_crops": [
+        "rice"
+      ],
+      "image": null
+    },
+    {
+      "id": "fruit_rot",
+      "name": {
+        "en": "Fruit rot",
+        "si": "ගෙඩි කුණු වීම"
+      },
+      "description": {
+        "en": "Check whether parts of the fruit are decaying, softening or breaking down.",
+        "si": "ගෙඩියේ කොටස් කුණු වී හෝ මෘදු වී විනාශ වෙමින් පවතීද බලන්න."
+      },
+      "related_diseases": [
+        "chilli_anthracnose"
+      ],
+      "related_crops": [
+        "chilli"
+      ],
+      "image": null
+    },
+    {
+      "id": "grain_discoloration",
+      "name": {
+        "en": "Grain discoloration",
+        "si": "ධාන්‍යවල පැහැය වෙනස් වීම"
+      },
+      "description": {
+        "en": "Look for grains that have changed from their normal colour.",
+        "si": "වී ඇටවල සාමාන්‍ය පැහැය වෙනස් වී තිබේද බලන්න."
+      },
+      "related_diseases": [
+        "rice_brown_spot"
+      ],
+      "related_crops": [
+        "rice"
+      ],
+      "image": null
+    },
+    {
+      "id": "grey_lesion_centres",
+      "name": {
+        "en": "Grey lesion centres",
+        "si": "ලපවල මැද අළු පැහැ වීම"
+      },
+      "description": {
+        "en": "Look for spots with a grey or ash-coloured centre.",
+        "si": "ලපවල මැද කොටස අළු පැහැයක් ගෙන තිබේද බලන්න."
+      },
+      "related_diseases": [
+        "rice_blast"
+      ],
+      "related_crops": [
+        "rice"
+      ],
+      "image": null
+    },
+    {
+      "id": "leaf_curling",
+      "name": {
+        "en": "Leaf curling",
+        "si": "පත්‍ර රෝල් වීම"
+      },
+      "description": {
+        "en": "Look for leaves that curl inward or outward instead of remaining flat.",
+        "si": "පත්‍ර පැතලිව නොපවතින අතර ඇතුළට හෝ පිටතට රෝල් වී තිබේද බලන්න."
+      },
+      "related_diseases": [
+        "chilli_leaf_curl"
+      ],
+      "related_crops": [
+        "chilli"
+      ],
+      "image": null
+    },
+    {
+      "id": "leaf_puckering",
+      "name": {
+        "en": "Leaf puckering",
+        "si": "පත්‍ර හැකිළී රැලි වැටීම"
+      },
+      "description": {
+        "en": "Look for leaves with a wrinkled or uneven surface.",
+        "si": "පත්‍ර මතුපිට හැකිළී රැලි වැටී තිබේද බලන්න."
+      },
+      "related_diseases": [
+        "chilli_leaf_curl"
+      ],
+      "related_crops": [
+        "chilli"
+      ],
+      "image": null
+    },
+    {
+      "id": "leaf_tip_drying",
+      "name": {
+        "en": "Leaf tip drying",
+        "si": "පත්‍ර අග වියළීම"
+      },
+      "description": {
+        "en": "Check whether the tips of the leaves are drying out.",
+        "si": "පත්‍රවල අග කොටස් වියළී තිබේද බලන්න."
+      },
+      "related_diseases": [
+        "rice_bacterial_leaf_blight"
+      ],
+      "related_crops": [
+        "rice"
+      ],
+      "image": null
+    },
+    {
+      "id": "leaf_yellowing",
+      "name": {
+        "en": "Leaf yellowing",
+        "si": "පත්‍ර කහ පැහැ වීම"
+      },
+      "description": {
+        "en": "Check whether normally green leaves are turning yellow.",
+        "si": "සාමාන්‍යයෙන් කොළ පැහැති පත්‍ර කහ පැහැයට හැරී තිබේද බලන්න."
+      },
+      "related_diseases": [
+        "tomato_early_blight",
+        "potato_early_blight"
+      ],
+      "related_crops": [
+        "potato",
+        "tomato"
+      ],
+      "image": null
+    },
+    {
+      "id": "neck_rot",
+      "name": {
+        "en": "Neck rot",
+        "si": "කරලේ ගෙල කොටස කුණු වීම"
+      },
+      "description": {
+        "en": "Check whether the neck below the rice panicle appears damaged, darkened or rotten.",
+        "si": "වී කරලට පහළින් ඇති ගෙල කොටස කළු පැහැ වී හෝ කුණු වී තිබේද බලන්න."
+      },
+      "related_diseases": [
+        "rice_blast"
+      ],
+      "related_crops": [
+        "rice"
+      ],
+      "image": null
+    },
+    {
+      "id": "older_leaf_damage",
+      "name": {
+        "en": "Older leaf damage",
+        "si": "පැරණි පත්‍රවල හානි"
+      },
+      "description": {
+        "en": "Inspect older leaves for spots, drying or other visible damage.",
+        "si": "පැරණි පත්‍රවල ලප, වියළීම හෝ වෙනත් දෘශ්‍ය හානි තිබේද බලන්න."
+      },
+      "related_diseases": [
+        "potato_early_blight"
+      ],
+      "related_crops": [
+        "potato"
+      ],
+      "image": null
+    },
+    {
+      "id": "oval_leaf_lesions",
+      "name": {
+        "en": "Oval leaf lesions",
+        "si": "පත්‍ර මත ඕවලාකාර ලප"
+      },
+      "description": {
+        "en": "Look for oval-shaped damaged areas on the leaves.",
+        "si": "පත්‍ර මත බිත්තරයක හැඩයට සමාන දිගටි ලප තිබේද බලන්න."
+      },
+      "related_diseases": [
+        "rice_brown_spot"
+      ],
+      "related_crops": [
+        "rice"
+      ],
+      "image": null
+    },
+    {
+      "id": "permanent_wilting",
+      "name": {
+        "en": "Permanent wilting",
+        "si": "යථා තත්ත්වයට නොපැමිණෙන මැලවීම"
+      },
+      "description": {
+        "en": "Check whether the plant remains wilted without recovering.",
+        "si": "මැලවුණු ශාකය නැවත යථා තත්ත්වයට පත් නොවී පවතීද බලන්න."
+      },
+      "related_diseases": [
+        "tomato_bacterial_wilt"
+      ],
+      "related_crops": [
+        "tomato"
+      ],
+      "image": null
+    },
+    {
+      "id": "pitted_tuber_scabs",
+      "name": {
+        "en": "Pitted tuber scabs",
+        "si": "අල මතුපිට ඇතුළට ගිලුණු කැළැල්"
+      },
+      "description": {
+        "en": "Look for scab-like patches forming small depressions in the potato surface.",
+        "si": "අර්තාපල් මතුපිට කුඩා වළවල් මෙන් ඇතුළට ගිලුණු කැළැල් තිබේද බලන්න."
+      },
+      "related_diseases": [
+        "potato_common_scab"
+      ],
+      "related_crops": [
+        "potato"
+      ],
+      "image": null
+    },
+    {
+      "id": "premature_leaf_drop",
+      "name": {
+        "en": "Premature leaf drop",
+        "si": "නියමිත කාලයට පෙර පත්‍ර හැලීම"
+      },
+      "description": {
+        "en": "Check whether leaves are falling earlier than expected for the plant's growth stage.",
+        "si": "ශාකයේ වර්ධන අවධිය අනුව බලාපොරොත්තු වන කාලයට පෙර පත්‍ර හැලෙනවාද බලන්න."
+      },
+      "related_diseases": [
+        "chilli_powdery_mildew"
+      ],
+      "related_crops": [
+        "chilli"
+      ],
+      "image": null
+    },
+    {
+      "id": "raised_tuber_scabs",
+      "name": {
+        "en": "Raised tuber scabs",
+        "si": "අල මතුපිට ඉහළට නෙරා ඇති කැළැල්"
+      },
+      "description": {
+        "en": "Look for rough scab-like patches raised above the potato surface.",
+        "si": "අර්තාපල් මතුපිටින් ඉහළට නෙරා ඇති රළු කැළැල් තිබේද බලන්න."
+      },
+      "related_diseases": [
+        "potato_common_scab"
+      ],
+      "related_crops": [
+        "potato"
+      ],
+      "image": null
+    },
+    {
+      "id": "reduced_leaf_size",
+      "name": {
+        "en": "Reduced leaf size",
+        "si": "පත්‍ර ප්‍රමාණයෙන් කුඩා වීම"
+      },
+      "description": {
+        "en": "Compare leaves with healthy plants of a similar age and check whether they are unusually small.",
+        "si": "සමාන වයසේ නිරෝගී ශාක සමඟ සසඳන විට පත්‍ර අසාමාන්‍ය ලෙස කුඩාද බලන්න."
+      },
+      "related_diseases": [
+        "chilli_leaf_curl"
+      ],
+      "related_crops": [
+        "chilli"
+      ],
+      "image": null
+    },
+    {
+      "id": "rough_tuber_surface",
+      "name": {
+        "en": "Rough tuber surface",
+        "si": "අල මතුපිට රළු වීම"
+      },
+      "description": {
+        "en": "Check whether the potato skin has an unusually rough surface.",
+        "si": "අර්තාපල් පොත්ත අසාමාන්‍ය ලෙස රළු වී තිබේද බලන්න."
+      },
+      "related_diseases": [
+        "potato_common_scab"
+      ],
+      "related_crops": [
+        "potato"
+      ],
+      "image": null
+    },
+    {
+      "id": "seedling_wilting",
+      "name": {
+        "en": "Seedling wilting",
+        "si": "පැළ මැලවීම"
+      },
+      "description": {
+        "en": "Look for young seedlings that have become limp or drooping.",
+        "si": "කුඩා පැළ මැලවී පහළට නැමී තිබේද බලන්න."
+      },
+      "related_diseases": [
+        "rice_bacterial_leaf_blight"
+      ],
+      "related_crops": [
+        "rice"
+      ],
+      "image": null
+    },
+    {
+      "id": "spindle_shaped_lesions",
+      "name": {
+        "en": "Spindle shaped lesions",
+        "si": "ඉද්දක හැඩය ගත් ලප"
+      },
+      "description": {
+        "en": "Look for elongated leaf spots that are wider in the middle and narrow at both ends.",
+        "si": "පත්‍ර මත මැදින් පළල් වූ දෙකෙළවර සිහින් දිගටි ලප තිබේද බලන්න."
+      },
+      "related_diseases": [
+        "rice_blast"
+      ],
+      "related_crops": [
+        "rice"
+      ],
+      "image": null
+    },
+    {
+      "id": "stem_lesions",
+      "name": {
+        "en": "Stem lesions",
+        "si": "කඳ මත රෝගී ලප"
+      },
+      "description": {
+        "en": "Look for damaged or discoloured patches on the plant stem.",
+        "si": "ශාකයේ කඳ මත හානි වූ හෝ පැහැය වෙනස් වූ ලප තිබේද බලන්න."
+      },
+      "related_diseases": [
+        "tomato_early_blight"
+      ],
+      "related_crops": [
+        "tomato"
+      ],
+      "image": null
+    },
+    {
+      "id": "stunted_growth",
+      "name": {
+        "en": "Stunted growth",
+        "si": "ශාක වර්ධනය අඩාල වීම"
+      },
+      "description": {
+        "en": "Check whether the plant is growing less than comparable healthy plants.",
+        "si": "සමාන තත්ත්වවල නිරෝගී ශාකවලට වඩා මෙම ශාකයේ වර්ධනය අඩුද බලන්න."
+      },
+      "related_diseases": [
+        "chilli_leaf_curl"
+      ],
+      "related_crops": [
+        "chilli"
+      ],
+      "image": null
+    },
+    {
+      "id": "sudden_wilting",
+      "name": {
+        "en": "Sudden wilting",
+        "si": "හදිසියේ මැලවීම"
+      },
+      "description": {
+        "en": "Check whether the plant has become limp or wilted over a short period.",
+        "si": "ශාකය කෙටි කාලයක් තුළ හදිසියේ මැලවී තිබේද බලන්න."
+      },
+      "related_diseases": [
+        "tomato_bacterial_wilt"
+      ],
+      "related_crops": [
+        "tomato"
+      ],
+      "image": null
+    },
+    {
+      "id": "sunken_fruit_lesions",
+      "name": {
+        "en": "Sunken fruit lesions",
+        "si": "ගෙඩි මත ඇතුළට ගිලුණු ලප"
+      },
+      "description": {
+        "en": "Look for damaged fruit spots that sink below the surrounding surface.",
+        "si": "ගෙඩියේ සාමාන්‍ය මතුපිටට වඩා ඇතුළට ගිලුණු ලප තිබේද බලන්න."
+      },
+      "related_diseases": [
+        "chilli_anthracnose"
+      ],
+      "related_crops": [
+        "chilli"
+      ],
+      "image": null
+    },
+    {
+      "id": "vascular_discoloration",
+      "name": {
+        "en": "Vascular discoloration",
+        "si": "වාහිනී පටකවල පැහැය වෙනස් වීම"
+      },
+      "description": {
+        "en": "Look for unusual browning of internal water-conducting tissues if already visible in a damaged stem.",
+        "si": "හානි වූ කඳක ඇතුළත පටක දැනටමත් පෙනේ නම් ජලය ගෙනයන පටක දුඹුරු පැහැ වී තිබේද බලන්න."
+      },
+      "related_diseases": [
+        "tomato_bacterial_wilt"
+      ],
+      "related_crops": [
+        "tomato"
+      ],
+      "image": null
+    },
+    {
+      "id": "water_soaked_leaf_margins",
+      "name": {
+        "en": "Water soaked leaf margins",
+        "si": "පත්‍ර දාර ජලයෙන් තෙත් වූ ආකාරයක් ගැනීම"
+      },
+      "description": {
+        "en": "Look for leaf edges that appear unusually wet or water-soaked.",
+        "si": "පත්‍ර දාර ජලයෙන් තෙත් වූවාක් මෙන් පෙනේද බලන්න."
+      },
+      "related_diseases": [
+        "rice_bacterial_leaf_blight"
+      ],
+      "related_crops": [
+        "rice"
+      ],
+      "image": null
+    },
+    {
+      "id": "water_soaked_leaf_spots",
+      "name": {
+        "en": "Water soaked leaf spots",
+        "si": "ජලයෙන් තෙත් වූ ආකාරයේ පත්‍ර ලප"
+      },
+      "description": {
+        "en": "Look for leaf spots that appear wet or soaked with water.",
+        "si": "පත්‍ර මත ජලයෙන් තෙත් වූවාක් මෙන් පෙනෙන ලප තිබේද බලන්න."
+      },
+      "related_diseases": [
+        "tomato_late_blight",
+        "potato_late_blight"
+      ],
+      "related_crops": [
+        "potato",
+        "tomato"
+      ],
+      "image": null
+    },
+    {
+      "id": "white_leaf_underside_growth",
+      "name": {
+        "en": "White leaf underside growth",
+        "si": "පත්‍ර යටි පැත්තේ සුදු පැහැති වර්ධනයක්"
+      },
+      "description": {
+        "en": "Inspect the underside of affected leaves for visible white growth.",
+        "si": "හානි වූ පත්‍රවල යටි පැත්තේ සුදු පැහැති වර්ධනයක් තිබේද බලන්න."
+      },
+      "related_diseases": [
+        "tomato_late_blight",
+        "potato_late_blight"
+      ],
+      "related_crops": [
+        "potato",
+        "tomato"
+      ],
+      "image": null
+    },
+    {
+      "id": "white_powdery_growth",
+      "name": {
+        "en": "White powdery growth",
+        "si": "සුදු පිටි වැනි වර්ධනයක්"
+      },
+      "description": {
+        "en": "Look for white powder-like material on the plant surface.",
+        "si": "ශාක මතුපිට සුදු පිටි වැනි ආවරණයක් තිබේද බලන්න."
+      },
+      "related_diseases": [
+        "chilli_powdery_mildew"
+      ],
+      "related_crops": [
+        "chilli"
+      ],
+      "image": null
+    },
+    {
+      "id": "yellow_leaf_patches",
+      "name": {
+        "en": "Yellow leaf patches",
+        "si": "පත්‍ර මත කහ පැහැති පැල්ලම්"
+      },
+      "description": {
+        "en": "Look for distinct yellow patches on otherwise green leaves.",
+        "si": "කොළ පැහැති පත්‍ර මත වෙන්ව පෙනෙන කහ පැහැති පැල්ලම් තිබේද බලන්න."
+      },
+      "related_diseases": [
+        "chilli_powdery_mildew"
+      ],
+      "related_crops": [
+        "chilli"
+      ],
+      "image": null
+    },
+    {
+      "id": "yellow_leaf_streaks",
+      "name": {
+        "en": "Yellow leaf streaks",
+        "si": "පත්‍ර මත කහ පැහැති ඉරි"
+      },
+      "description": {
+        "en": "Look for long yellow streaks running along the leaves.",
+        "si": "පත්‍ර දිගේ දිගටි කහ පැහැති ඉරි තිබේද බලන්න."
+      },
+      "related_diseases": [
+        "rice_bacterial_leaf_blight"
+      ],
+      "related_crops": [
+        "rice"
+      ],
+      "image": null
+    }
+  ]
+}
