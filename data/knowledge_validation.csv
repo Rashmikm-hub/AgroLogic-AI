@@ -1,0 +1,13 @@
+crop_id,disease_id,required_symptoms_count,required_symptoms,has_treatments,treatment_count,has_prevention,prevention_count,status
+rice,rice_blast,2,spindle_shaped_lesions;grey_lesion_centres,yes,2,yes,2,PASS
+rice,rice_bacterial_leaf_blight,2,water_soaked_leaf_margins;yellow_leaf_streaks,yes,2,yes,2,PASS
+rice,rice_brown_spot,2,circular_brown_spots;dark_lesion_margins,yes,2,yes,2,PASS
+tomato,tomato_early_blight,2,concentric_ring_spots;dark_leaf_spots,yes,2,yes,2,PASS
+tomato,tomato_late_blight,2,water_soaked_leaf_spots;white_leaf_underside_growth,yes,2,yes,2,PASS
+tomato,tomato_bacterial_wilt,2,sudden_wilting;bacterial_ooze,yes,2,yes,2,PASS
+chilli,chilli_anthracnose,2,sunken_fruit_lesions;circular_fruit_spots,yes,2,yes,2,PASS
+chilli,chilli_leaf_curl,2,leaf_curling;stunted_growth,yes,2,yes,2,PASS
+chilli,chilli_powdery_mildew,2,white_powdery_growth;yellow_leaf_patches,yes,2,yes,2,PASS
+potato,potato_early_blight,2,concentric_ring_spots;older_leaf_damage,yes,2,yes,2,PASS
+potato,potato_late_blight,2,water_soaked_leaf_spots;white_leaf_underside_growth,yes,2,yes,2,PASS
+potato,potato_common_scab,2,corky_tuber_lesions;rough_tuber_surface,yes,2,yes,2,PASS
