@@ -82,7 +82,7 @@ def get_crop_symptoms(crop_id: str) -> list[dict[str, str]]:
         "use_module(library(http/json)), "
         f"findall(S, (disease({crop}, D), diagnosis_rule({crop}, D, Req), member(S, Req)), Raw), "
         "sort(Raw, Unique), "
-        "findall(_{id:S, name:N}, (member(S, Unique), symptom(S, N)), Out), "
+        "findall(_{id:S, name:S}, member(S, Unique), Out), "
         "json_write_dict(current_output, Out)"
     )
     return run_prolog_json(goal, files=KB_FILES)
@@ -116,7 +116,7 @@ def diagnose(
     uncertain_symptoms: list[str] | None = None,
     language: str = "en",
 ) -> dict[str, Any]:
-    """Run Prolog diagnosis for a crop and symptom evidence."""
+    """Run Prolog diagnosis for a crop and symptom evidence (exact + partial matches)."""
     crop = validate_identifier(crop_id, "crop_id")
     confirmed = validate_identifier_list(confirmed_symptoms, "confirmed_symptom")
     absent = validate_identifier_list(absent_symptoms, "absent_symptom")
@@ -136,21 +136,39 @@ def diagnose(
 
     goal = (
         "use_module(library(http/json)), "
+        # 1. Exact rule matches (all required symptoms confirmed)
         f"findall(_{{"
         "disease:D, "
         "name:D, "
         "required:Req, "
         "matched:Matched, "
-        "coverage:Cov"
+        "missing:[], "
+        "coverage:100"
         f"}}, ("
         f"  diagnosis_rule({crop}, D, Req), "
         f"  disease({crop}, D), "
         f"  subset(Req, {c_list}), "
+        f"  findall(S, (member(S, Req), memberchk(S, {c_list})), Matched)"
+        "), Matches), "
+        # 2. Partial matches (at least 1 symptom matched, but not all)
+        f"findall(_{{"
+        "disease:D, "
+        "name:D, "
+        "required:Req, "
+        "matched:Matched, "
+        "missing:Missing, "
+        "coverage:Cov"
+        f"}}, ("
+        f"  diagnosis_rule({crop}, D, Req), "
+        f"  disease({crop}, D), "
         f"  findall(S, (member(S, Req), memberchk(S, {c_list})), Matched), "
+        "  Matched \\= [], "
+        f"  findall(M, (member(M, Req), \\+ memberchk(M, {c_list})), Missing), "
+        "  Missing \\= [], "
         "  length(Req, TotalCount), "
         "  length(Matched, MatchedCount), "
         "  (TotalCount > 0 -> Cov is round((MatchedCount / TotalCount) * 100) ; Cov is 0)"
-        "), Matches), "
+        "), Partials), "
         "(Matches = [] -> Status = insufficient_evidence ; Status = possible_diseases_found), "
         f"json_write_dict(current_output, _{{"
         f"crop:{crop}, "
@@ -159,7 +177,8 @@ def diagnose(
         f"confirmed_symptoms:{c_list}, "
         f"absent_symptoms:{a_list}, "
         f"uncertain_symptoms:{u_list}, "
-        "possible_diseases:Matches"
+        "possible_diseases:Matches, "
+        "partial_matches:Partials"
         "})"
     )
     return run_prolog_json(goal, files=KB_FILES)

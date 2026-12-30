@@ -5,8 +5,12 @@ CCS2582 Knowledge Representation - Group 02
 
 from __future__ import annotations
 
+from pathlib import Path
+
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import FileResponse
+from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
 from backend.diagnosis_service import (
@@ -30,6 +34,13 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
+FRONTEND_DIR = Path(__file__).resolve().parent.parent / "frontend"
+FRONTEND_INDEX = FRONTEND_DIR / "index.html"
+IMAGES_DIR = FRONTEND_DIR / "images"
+IMAGES_DIR.mkdir(parents=True, exist_ok=True)
+
+app.mount("/images", StaticFiles(directory=IMAGES_DIR), name="images")
+
 
 class DiagnoseRequest(BaseModel):
     crop_id: str = Field(..., examples=["rice"])
@@ -43,8 +54,8 @@ class DiagnoseRequest(BaseModel):
 
 
 @app.get("/")
-def health_check():
-    return {"status": "ok", "service": "AgroLogic AI API"}
+def serve_frontend():
+    return FileResponse(FRONTEND_INDEX)
 
 
 @app.get("/api/crops")

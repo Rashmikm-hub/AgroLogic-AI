@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AgroLogic AI — Crop Disease Diagnosis</title>
+  <style>
+    :root {
+      --card: rgba(255, 255, 255, 0.54);
+      --card-inner: rgba(255, 255, 255, 0.68);
+      --primary: #14532d;
+      --primary-light: rgba(232, 245, 233, 0.85);
+      --accent: #2e7d32;
+      --text: #0f172a;
+      --muted: #1e293b;
+      --border: rgba(255, 255, 255, 0.65);
+      --warn-bg: rgba(255, 248, 225, 0.82);
+      --warn-border: #ffe082;
+      --warn-text: #7c5800;
+      --err-bg: rgba(253, 236, 234, 0.88);
+      --err-text: #b71c1c;
+    }
+
+    /* Dynamic Crop Background Images */
+    body.theme-default {
+      background:
+        linear-gradient(rgba(0, 0, 0, 0.14), rgba(0, 0, 0, 0.24)),
+        url('/images/default.jpg') center / cover no-repeat fixed;
+    }
+
+    body.theme-rice {
+      --primary: #14532d;
+      --primary-light: rgba(233, 245, 225, 0.88);
+      --accent: #2e7d32;
+      background:
+        linear-gradient(rgba(0, 0, 0, 0.12), rgba(0, 0, 0, 0.22)),
+        url('/images/rice.jpeg') center / cover no-repeat fixed;
+    }
+
+    body.theme-tomato {
+      --primary: #7f1d1d;
+      --primary-light: rgba(255, 235, 238, 0.88);
+      --accent: #dc2626;
+      background:
+        linear-gradient(rgba(0, 0, 0, 0.14), rgba(0, 0, 0, 0.26)),
+        url('/images/tomato.jpeg') center / cover no-repeat fixed;
+    }
+
+    body.theme-chilli {
+      --primary: #7c2d12;
+      --primary-light: rgba(251, 233, 231, 0.88);
+      --accent: #ea580c;
+      background:
+        linear-gradient(rgba(0, 0, 0, 0.14), rgba(0, 0, 0, 0.26)),
+        url('/images/chilli.jpeg') center / cover no-repeat fixed;
+    }
+
+    body.theme-potato {
+      --primary: #3e2723;
+      --primary-light: rgba(239, 235, 233, 0.88);
+      --accent: #6d4c41;
+      background:
+        linear-gradient(rgba(0, 0, 0, 0.14), rgba(0, 0, 0, 0.26)),
+        url('/images/potato.jpeg') center / cover no-repeat fixed;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      color: var(--text);
+      line-height: 1.5;
+      padding: 28px 16px 52px;
+      min-height: 100vh;
+      background-color: #1f2937;
+      transition: background 0.45s ease;
+    }
+
+    .container { max-width: 860px; margin: 0 auto; }
+
+    header, .card {
+      background: var(--card);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 255, 255, 0.55);
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.18);
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 24px;
+      border-radius: 18px;
+      padding: 24px 24px;
+    }
+
+    .crop-pill {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 5px 14px;
+      border-radius: 999px;
+      background: var(--primary-light);
+      color: var(--primary);
+      font-size: 0.84rem;
+      font-weight: 700;
+      border: 1px solid rgba(255, 255, 255, 0.7);
+      transition: background 0.3s ease, color 0.3s ease;
+    }
+
+    header h1 {
+      color: var(--primary);
+      font-size: 2.15rem;
+      font-weight: 800;
+      margin-bottom: 4px;
+      text-shadow: 0 1px 12px rgba(255, 255, 255, 0.65);
+      transition: color 0.3s ease;
+    }
+
+    header p {
+      color: var(--muted);
+      font-size: 0.96rem;
+      font-weight: 500;
+    }
+
+    .card {
+      border-radius: 16px;
+      padding: 22px;
+      margin-bottom: 18px;
+    }
+
+    .card-header-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      gap: 10px;
+    }
+
+    .card h2 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 12px;
+      text-shadow: 0 1px 8px rgba(255, 255, 255, 0.55);
+      transition: color 0.3s ease;
+    }
+
+    .card-header-row h2 { margin-bottom: 0; }
+
+    label.field-label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 6px;
+      font-size: 0.92rem;
+    }
+
+    select {
+      width: 100%;
+      padding: 11px 12px;
+      border: 1px solid rgba(255, 255, 255, 0.8);
+      border-radius: 10px;
+      font-size: 0.98rem;
+      font-weight: 500;
+      background: rgba(255, 255, 255, 0.78);
+      backdrop-filter: blur(4px);
+    }
+
+    .symptoms-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 10px;
+      margin-top: 8px;
+    }
+
+    .symptom-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      padding: 11px 12px;
+      border: 1px solid rgba(255, 255, 255, 0.75);
+      border-radius: 10px;
+      background: var(--card-inner);
+      cursor: pointer;
+      transition: border-color 0.15s, background 0.15s, transform 0.1s;
+      font-size: 0.93rem;
+      font-weight: 500;
+    }
+
+    .symptom-item:hover {
+      border-color: var(--accent);
+      background: rgba(255, 255, 255, 0.9);
+      transform: translateY(-1px);
+    }
+
+    .symptom-item input {
+      margin-top: 3px;
+      accent-color: var(--primary);
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 16px;
+    }
+
+    button {
+      padding: 10px 18px;
+      border: none;
+      border-radius: 10px;
+      font-size: 0.94rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.2s ease, transform 0.1s ease;
+    }
+
+    button:active { transform: scale(0.98); }
+
+    .btn-primary { background: var(--primary); color: #fff; }
+    .btn-primary:hover { background: var(--accent); }
+    .btn-primary:disabled { background: rgba(156, 163, 175, 0.85); cursor: not-allowed; }
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.75);
+      color: var(--text);
+      border: 1px solid rgba(255, 255, 255, 0.9);
+    }
+    .btn-secondary:hover { background: rgba(255, 255, 255, 0.92); }
+    .btn-outline {
+      background: rgba(255, 255, 255, 0.82);
+      color: var(--primary);
+      border: 1px solid var(--primary);
+      padding: 6px 12px;
+      font-size: 0.85rem;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      background: var(--primary-light);
+      color: var(--primary);
+    }
+
+    .badge.partial {
+      background: var(--warn-bg);
+      color: var(--warn-text);
+      border: 1px solid var(--warn-border);
+    }
+
+    .result-disease {
+      border: 1px solid rgba(255, 255, 255, 0.8);
+      background: rgba(255, 255, 255, 0.72);
+      border-radius: 12px;
+      padding: 16px;
+      margin-top: 12px;
+    }
+
+    .result-disease.partial-card {
+      border-color: var(--warn-border);
+      background: rgba(255, 253, 245, 0.8);
+    }
+
+    .result-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .result-title {
+      font-size: 1.2rem;
+      font-weight: 800;
+      color: var(--primary);
+    }
+
+    .partial-card .result-title { color: #7c5800; }
+
+    .progress-bar {
+      width: 100%;
+      height: 8px;
+      background: rgba(0, 0, 0, 0.1);
+      border-radius: 999px;
+      overflow: hidden;
+      margin: 6px 0 12px;
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: var(--accent);
+      border-radius: 999px;
+    }
+
+    .partial-card .progress-fill { background: #fbc02d; }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    .info-box {
+      padding: 12px;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.8);
+      background: rgba(255, 255, 255, 0.78);
+    }
+
+    .info-box.treat { border-left: 4px solid #1565c0; }
+    .info-box.prevent { border-left: 4px solid var(--accent); }
+
+    .info-box h4 {
+      font-size: 0.9rem;
+      margin-bottom: 6px;
+      color: #0f172a;
+    }
+
+    .info-box ul, .result-disease ul {
+      padding-left: 18px;
+      font-size: 0.91rem;
+    }
+
+    .notice {
+      padding: 12px 14px;
+      border-radius: 10px;
+      font-size: 0.92rem;
+    }
+
+    .notice.warn { background: var(--warn-bg); color: var(--warn-text); border: 1px solid var(--warn-border); }
+    .notice.err  { background: var(--err-bg);  color: var(--err-text); }
+    .muted { color: var(--muted); font-size: 0.9rem; }
+
+    .section-divider {
+      margin-top: 18px;
+      padding-top: 14px;
+      border-top: 1px dashed rgba(15, 23, 42, 0.25);
+    }
+
+    @media print {
+      body { background: #fff !important; padding: 0; }
+      header, .card { box-shadow: none; border: 1px solid #ccc; background: #fff; }
+      .actions, #printBtn, header p, .crop-pill { display: none !important; }
+    }
+  </style>
+</head>
+<body class="theme-default">
+  <div class="container">
+    <header>
+      <h1>AgroLogic AI</h1>
+      <p>Prolog-Powered Crop Disease Diagnosis &amp; Advisory System (CCS2582 — Group 02)</p>
+      <div id="cropBadge" class="crop-pill">Select a crop to begin</div>
+    </header>
+
+    <div class="card">
+      <h2>1. Select Crop</h2>
+      <label class="field-label" for="cropSelect">Crop</label>
+      <select id="cropSelect">
+        <option value="">Loading crops from Prolog KB...</option>
+      </select>
+    </div>
+
+    <div class="card">
+      <h2>2. Select Observed Symptoms</h2>
+      <div id="symptomsContainer" class="muted">Choose a crop above to load its symptoms.</div>
+
+      <div class="actions">
+        <button id="diagnoseBtn" class="btn-primary" disabled>Run Diagnosis</button>
+        <button id="clearBtn" class="btn-secondary">Clear Selection</button>
+      </div>
+    </div>
+
+    <div id="resultCard" class="card" style="display: none;">
+      <div class="card-header-row">
+        <h2>3. Diagnosis Result</h2>
+        <button id="printBtn" class="btn-outline" onclick="window.print()">Print / Save PDF</button>
+      </div>
+      <div id="resultBody"></div>
+    </div>
+  </div>
+
+  <script>
+    const API_BASE = "";
+
+    const cropSelect = document.getElementById("cropSelect");
+    const cropBadge = document.getElementById("cropBadge");
+    const symptomsContainer = document.getElementById("symptomsContainer");
+    const diagnoseBtn = document.getElementById("diagnoseBtn");
+    const clearBtn = document.getElementById("clearBtn");
+    const resultCard = document.getElementById("resultCard");
+    const resultBody = document.getElementById("resultBody");
+
+    const CROP_META = {
+      rice:   { theme: "theme-rice",   label: "🌾 Rice — Paddy Field Mode" },
+      tomato: { theme: "theme-tomato", label: "🍅 Tomato — Garden Mode" },
+      chilli: { theme: "theme-chilli", label: "🌶️ Chilli — Spice Crop Mode" },
+      potato: { theme: "theme-potato", label: "🥔 Potato — Harvest Mode" },
+    };
+
+    function applyCropTheme(cropId) {
+      document.body.className = "";
+      const meta = CROP_META[cropId];
+      if (meta) {
+        document.body.classList.add(meta.theme);
+        cropBadge.textContent = meta.label;
+      } else {
+        document.body.classList.add("theme-default");
+        cropBadge.textContent = "Select a crop to begin";
+      }
+    }
+
+    function formatLabel(atom) {
+      return String(atom)
+        .replace(/_/g, " ")
+        .replace(/\b\w/g, (c) => c.toUpperCase());
+    }
+
+    async function loadCrops() {
+      try {
+        const res = await fetch(`${API_BASE}/api/crops`);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+
+        cropSelect.innerHTML = `<option value="">-- Choose a crop --</option>`;
+        for (const crop of data.crops) {
+          const opt = document.createElement("option");
+          opt.value = crop.id;
+          opt.textContent = formatLabel(crop.name);
+          cropSelect.appendChild(opt);
+        }
+      } catch (err) {
+        cropSelect.innerHTML = `<option value="">Failed to connect to API</option>`;
+        symptomsContainer.innerHTML = `
+          <div class="notice err">
+            Could not reach FastAPI. Make sure Uvicorn is running at <strong>http://127.0.0.1:8000</strong>.
+          </div>`;
+      }
+    }
+
+    async function loadSymptoms(cropId) {
+      applyCropTheme(cropId);
+      resultCard.style.display = "none";
+      diagnoseBtn.disabled = true;
+
+      if (!cropId) {
+        symptomsContainer.innerHTML = `<span class="muted">Choose a crop above to load its symptoms.</span>`;
+        return;
+      }
+
+      symptomsContainer.innerHTML = `<span class="muted">Loading symptoms for ${formatLabel(cropId)}...</span>`;
+
+      try {
+        const res = await fetch(`${API_BASE}/api/crops/${cropId}/symptoms`);
+        const data = await res.json();
+        if (!res.ok) throw new Error(data.detail || `HTTP ${res.status}`);
+
+        if (!data.symptoms.length) {
+          symptomsContainer.innerHTML = `<div class="notice warn">No symptoms found for this crop.</div>`;
+          return;
+        }
+
+        const grid = document.createElement("div");
+        grid.className = "symptoms-grid";
+
+        for (const sym of data.symptoms) {
+          const label = document.createElement("label");
+          label.className = "symptom-item";
+          label.innerHTML = `
+            <input type="checkbox" value="${sym.id}" />
+            <span>${formatLabel(sym.name || sym.id)}</span>
+          `;
+          grid.appendChild(label);
+        }
+
+        symptomsContainer.innerHTML = "";
+        symptomsContainer.appendChild(grid);
+        diagnoseBtn.disabled = false;
+      } catch (err) {
+        symptomsContainer.innerHTML = `<div class="notice err">Error loading symptoms: ${err.message}</div>`;
+      }
+    }
+
+    async function fetchProfile(diseaseId) {
+      try {
+        const res = await fetch(`${API_BASE}/api/diseases/${diseaseId}`);
+        if (res.ok) return await res.json();
+      } catch (_) {}
+      return null;
+    }
+
+    async function runDiagnosis() {
+      const cropId = cropSelect.value;
+      const checked = Array.from(
+        symptomsContainer.querySelectorAll('input[type="checkbox"]:checked')
+      ).map((cb) => cb.value);
+
+      if (!cropId) return;
+      if (!checked.length) {
+        resultCard.style.display = "block";
+        resultBody.innerHTML = `<div class="notice warn">Please select at least one symptom before running diagnosis.</div>`;
+        return;
+      }
+
+      diagnoseBtn.disabled = true;
+      diagnoseBtn.textContent = "Diagnosing...";
+      resultCard.style.display = "block";
+      resultBody.innerHTML = `<p class="muted">Querying SWI-Prolog inference engine...</p>`;
+
+      try {
+        const res = await fetch(`${API_BASE}/api/diagnose`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            crop_id: cropId,
+            confirmed_symptoms: checked,
+            absent_symptoms: [],
+            uncertain_symptoms: [],
+            language: "en",
+          }),
+        });
+        const data = await res.json();
+        if (!res.ok) throw new Error(data.detail || `HTTP ${res.status}`);
+
+        let html = "";
+
+        if (data.possible_diseases && data.possible_diseases.length > 0) {
+          html += `<p class="muted">Found <strong>${data.possible_diseases.length}</strong> confirmed match(es) for <strong>${formatLabel(cropId)}</strong>:</p>`;
+
+          for (const d of data.possible_diseases) {
+            const profile = await fetchProfile(d.disease);
+            const treatmentsHtml = profile && profile.treatments?.length
+              ? `<ul>${profile.treatments.map((t) => `<li>${formatLabel(t)}</li>`).join("")}</ul>`
+              : `<p class="muted">No treatments recorded.</p>`;
+            const preventionHtml = profile && profile.prevention?.length
+              ? `<ul>${profile.prevention.map((p) => `<li>${formatLabel(p)}</li>`).join("")}</ul>`
+              : `<p class="muted">No prevention steps recorded.</p>`;
+
+            html += `
+              <div class="result-disease">
+                <div class="result-header">
+                  <span class="result-title">${formatLabel(d.name || d.disease)}</span>
+                  <span class="badge">${d.coverage}% rule match (${d.matched.length}/${d.required.length})</span>
+                </div>
+                <div class="progress-bar"><div class="progress-fill" style="width:${d.coverage}%"></div></div>
+                <h4>Matched Symptoms</h4>
+                <ul>${d.matched.map((s) => `<li>${formatLabel(s)}</li>`).join("")}</ul>
+                <div class="two-col">
+                  <div class="info-box treat">
+                    <h4>Recommended Treatments</h4>
+                    ${treatmentsHtml}
+                  </div>
+                  <div class="info-box prevent">
+                    <h4>Prevention Steps</h4>
+                    ${preventionHtml}
+                  </div>
+                </div>
+              </div>`;
+          }
+        } else {
+          html += `
+            <div class="notice warn">
+              <strong>No exact rule match yet:</strong> The selected symptoms do not fully satisfy any single diagnosis rule for <strong>${formatLabel(cropId)}</strong>.
+            </div>`;
+        }
+
+        const partials = (data.partial_matches || []).sort((a, b) => b.coverage - a.coverage);
+        if (partials.length > 0) {
+          html += `<div class="section-divider"><p class="muted"><strong>Possible related diseases (check missing symptoms):</strong></p>`;
+          for (const p of partials) {
+            html += `
+              <div class="result-disease partial-card">
+                <div class="result-header">
+                  <span class="result-title">${formatLabel(p.name || p.disease)}</span>
+                  <span class="badge partial">${p.coverage}% match (${p.matched.length}/${p.required.length})</span>
+                </div>
+                <div class="progress-bar"><div class="progress-fill" style="width:${p.coverage}%"></div></div>
+                <p style="font-size:0.9rem;"><strong>Matched:</strong> ${p.matched.map(formatLabel).join(", ")}</p>
+                <p style="font-size:0.9rem; margin-top:4px;"><strong>Check next (missing):</strong> ${p.missing.map(formatLabel).join(", ")}</p>
+              </div>`;
+          }
+          html += `</div>`;
+        }
+
+        resultBody.innerHTML = html;
+      } catch (err) {
+        resultBody.innerHTML = `<div class="notice err">Diagnosis failed: ${err.message}</div>`;
+      } finally {
+        diagnoseBtn.disabled = false;
+        diagnoseBtn.textContent = "Run Diagnosis";
+      }
+    }
+
+    cropSelect.addEventListener("change", (e) => loadSymptoms(e.target.value));
+    diagnoseBtn.addEventListener("click", runDiagnosis);
+    clearBtn.addEventListener("click", () => {
+      symptomsContainer
+        .querySelectorAll('input[type="checkbox"]')
+        .forEach((cb) => (cb.checked = false));
+      resultCard.style.display = "none";
+    });
+
+    loadCrops();
+  </script>
+</body>
+</html>
